@@ -1,0 +1,73 @@
+[
+  {
+    "id": "psychology",
+    "name": "Qwen3-1.7B Q8_0",
+    "source": "Qwen/Qwen3-1.7B-GGUF",
+    "files": [
+      "Qwen3-1.7B-Q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "1.83 GB",
+    "ram": "8 GB recommended",
+    "runtime": "llama.cpp",
+    "use": "Reflective journaling, summarization, emotion-label suggestions and structured text extraction. General-purpose model, not clinically validated; not for diagnosis or crisis decisions."
+  },
+  {
+    "id": "coder",
+    "name": "Qwen2.5-Coder-1.5B-Instruct Q8_0",
+    "source": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-coder-1.5b-instruct-q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "1.89 GB",
+    "ram": "8 GB recommended",
+    "runtime": "llama.cpp",
+    "use": "Code generation, explanation, unit test drafts, debugging and refactoring. Review generated code before execution."
+  },
+  {
+    "id": "whisper",
+    "name": "Whisper Base Multilingual",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-base.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "148 MB",
+    "ram": "2 GB recommended",
+    "runtime": "whisper.cpp",
+    "use": "Offline speech transcription, captions, voice notes and multilingual speech-to-English translation. Accuracy varies with noise and language."
+  },
+  {
+    "id": "vision",
+    "name": "Qwen2.5-VL-3B-Instruct Q4_K_M",
+    "source": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
+    "files": [
+      "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+      "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/resolve/main/LICENSE",
+    "size": "2.78 GB",
+    "ram": "8 GB minimum planning target; 16 GB recommended",
+    "runtime": "llama.cpp (multimodal)",
+    "use": "Image descriptions, visual question answering, OCR and document/image extraction. Not reliable for medical or safety-critical image interpretation."
+  },
+  {
+    "id": "translation",
+    "name": "Qwen2.5-1.5B-Instruct Q4_K_M",
+    "source": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "1.12 GB",
+    "ram": "4–8 GB recommended",
+    "runtime": "llama.cpp",
+    "use": "Draft translation, multilingual rewriting and summarization. General instruction model; verify translations with a qualified reviewer for important documents."
+  }
+]
