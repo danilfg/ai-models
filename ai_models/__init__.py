@@ -3,7 +3,7 @@ import hashlib
 import pathlib
 import subprocess
 
-IDS = ("qwen3-1.7b-q8-0", "qwen2.5-coder-1.5b-instruct-q8-0", "whisper-base-multilingual", "qwen2.5-vl-3b-instruct-q4-k-m", "qwen2.5-1.5b-instruct-q4-k-m")
+IDS = ("qwen3-1.7b-q8-0","qwen2.5-coder-1.5b-instruct-q8-0","whisper-base-multilingual","qwen2.5-vl-3b-instruct-q4-k-m","qwen2.5-1.5b-instruct-q4-k-m","qwen2.5-coder-7b-q4-k-m","qwen2.5-7b-q4-k-m","qwen3-4b-q4-k-m","qwen3-8b-q4-k-m")
 REGISTRY = "ghcr.io/danilfg/ai-models"
 
 def pull(model, output=None, version="latest"):
