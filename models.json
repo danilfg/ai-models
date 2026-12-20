@@ -134,5 +134,133 @@
     "use": "Multilingual text generation and reasoning",
     "category": "General",
     "memory": 16
+  },
+  {
+    "id": "whisper-tiny",
+    "name": "Whisper Tiny",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-tiny.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "category": "Speech recognition",
+    "memory": 8
+  },
+  {
+    "id": "whisper-small",
+    "name": "Whisper Small",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-small.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "category": "Speech recognition",
+    "memory": 8
+  },
+  {
+    "id": "whisper-medium",
+    "name": "Whisper Medium",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-medium.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "category": "Speech recognition",
+    "memory": 8
+  },
+  {
+    "id": "whisper-large-v3-turbo",
+    "name": "Whisper Large V3 Turbo",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-large-v3-turbo.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "category": "Speech recognition",
+    "memory": 8
+  },
+  {
+    "id": "qwen3-0.6b",
+    "name": "Qwen3-0.6B",
+    "source": "Qwen/Qwen3-0.6B-GGUF",
+    "files": [
+      "Qwen3-0.6B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "category": "General",
+    "memory": 8
+  },
+  {
+    "id": "qwen3-14b",
+    "name": "Qwen3-14B",
+    "source": "Qwen/Qwen3-14B-GGUF",
+    "files": [
+      "Qwen3-14B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "16 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "category": "General",
+    "memory": 16
+  },
+  {
+    "id": "qwen3-32b",
+    "name": "Qwen3-32B",
+    "source": "Qwen/Qwen3-32B-GGUF",
+    "files": [
+      "Qwen3-32B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "32 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "category": "General",
+    "memory": 32
+  },
+  {
+    "id": "qwen3-30b-a3b",
+    "name": "Qwen3-30B-A3B",
+    "source": "Qwen/Qwen3-30B-A3B-GGUF",
+    "files": [
+      "Qwen3-30B-A3B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "32 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "category": "General",
+    "memory": 32
   }
 ]
