@@ -6,23 +6,23 @@ An independent fallback mirror for situations where Hugging Face is unavailable 
 
 | ID | Model | Approximate download | License | Source |
 |---|---|---|---|---|
-| psychology | Qwen3-1.7B Q8_0 | 1.83 GB | apache-2.0 | [Hugging Face](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF) |
-| coder | Qwen2.5-Coder-1.5B-Instruct Q8_0 | 1.89 GB | apache-2.0 | [Hugging Face](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF) |
-| whisper | Whisper Base Multilingual | 148 MB | mit | [Hugging Face](https://huggingface.co/ggerganov/whisper.cpp) |
-| vision | Qwen2.5-VL-3B-Instruct Q4_K_M | 2.78 GB | apache-2.0 | [Hugging Face](https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF) |
-| translation | Qwen2.5-1.5B-Instruct Q4_K_M | 1.12 GB | apache-2.0 | [Hugging Face](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) |
+| qwen3-1.7b-q8-0 | Qwen3-1.7B Q8_0 | 1.83 GB | apache-2.0 | [Hugging Face](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF) |
+| qwen2.5-coder-1.5b-instruct-q8-0 | Qwen2.5-Coder-1.5B-Instruct Q8_0 | 1.89 GB | apache-2.0 | [Hugging Face](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF) |
+| whisper-base-multilingual | Whisper Base Multilingual | 148 MB | mit | [Hugging Face](https://huggingface.co/ggerganov/whisper.cpp) |
+| qwen2.5-vl-3b-instruct-q4-k-m | Qwen2.5-VL-3B-Instruct Q4_K_M | 2.78 GB | apache-2.0 | [Hugging Face](https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF) |
+| qwen2.5-1.5b-instruct-q4-k-m | Qwen2.5-1.5B-Instruct Q4_K_M | 1.12 GB | apache-2.0 | [Hugging Face](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) |
 
-### Qwen3-1.7B Q8_0 — `psychology`
+### Qwen3-1.7B Q8_0 — `qwen3-1.7b-q8-0`
 
-Reflective journaling, summarization, emotion-label suggestions and structured text extraction. General-purpose model, not clinically validated; not for diagnosis or crisis decisions.
+A general-purpose multilingual language model for text generation, question answering, reasoning, summarization, translation, information extraction, conversational assistants and instruction following. Supports thinking and non-thinking modes; output quality depends on the task and runtime configuration.
 
 - Runtime: llama.cpp
 - Files: `Qwen3-1.7B-Q8_0.gguf`
 - Memory planning estimate: 8 GB recommended
 - Upstream: https://huggingface.co/Qwen/Qwen3-1.7B-GGUF
-- Registry: `ghcr.io/danilfg/ai-models/psychology:latest`
+- Registry: `ghcr.io/danilfg/ai-models/qwen3-1.7b-q8-0:latest`
 
-### Qwen2.5-Coder-1.5B-Instruct Q8_0 — `coder`
+### Qwen2.5-Coder-1.5B-Instruct Q8_0 — `qwen2.5-coder-1.5b-instruct-q8-0`
 
 Code generation, explanation, unit test drafts, debugging and refactoring. Review generated code before execution.
 
@@ -30,9 +30,9 @@ Code generation, explanation, unit test drafts, debugging and refactoring. Revie
 - Files: `qwen2.5-coder-1.5b-instruct-q8_0.gguf`
 - Memory planning estimate: 8 GB recommended
 - Upstream: https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF
-- Registry: `ghcr.io/danilfg/ai-models/coder:latest`
+- Registry: `ghcr.io/danilfg/ai-models/qwen2.5-coder-1.5b-instruct-q8-0:latest`
 
-### Whisper Base Multilingual — `whisper`
+### Whisper Base Multilingual — `whisper-base-multilingual`
 
 Offline speech transcription, captions, voice notes and multilingual speech-to-English translation. Accuracy varies with noise and language.
 
@@ -40,9 +40,9 @@ Offline speech transcription, captions, voice notes and multilingual speech-to-E
 - Files: `ggml-base.bin`
 - Memory planning estimate: 2 GB recommended
 - Upstream: https://huggingface.co/ggerganov/whisper.cpp
-- Registry: `ghcr.io/danilfg/ai-models/whisper:latest`
+- Registry: `ghcr.io/danilfg/ai-models/whisper-base-multilingual:latest`
 
-### Qwen2.5-VL-3B-Instruct Q4_K_M — `vision`
+### Qwen2.5-VL-3B-Instruct Q4_K_M — `qwen2.5-vl-3b-instruct-q4-k-m`
 
 Image descriptions, visual question answering, OCR and document/image extraction. Not reliable for medical or safety-critical image interpretation.
 
@@ -50,9 +50,9 @@ Image descriptions, visual question answering, OCR and document/image extraction
 - Files: `Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf`, `mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf`
 - Memory planning estimate: 8 GB minimum planning target; 16 GB recommended
 - Upstream: https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF
-- Registry: `ghcr.io/danilfg/ai-models/vision:latest`
+- Registry: `ghcr.io/danilfg/ai-models/qwen2.5-vl-3b-instruct-q4-k-m:latest`
 
-### Qwen2.5-1.5B-Instruct Q4_K_M — `translation`
+### Qwen2.5-1.5B-Instruct Q4_K_M — `qwen2.5-1.5b-instruct-q4-k-m`
 
 Draft translation, multilingual rewriting and summarization. General instruction model; verify translations with a qualified reviewer for important documents.
 
@@ -60,7 +60,7 @@ Draft translation, multilingual rewriting and summarization. General instruction
 - Files: `qwen2.5-1.5b-instruct-q4_k_m.gguf`
 - Memory planning estimate: 4–8 GB recommended
 - Upstream: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF
-- Registry: `ghcr.io/danilfg/ai-models/translation:latest`
+- Registry: `ghcr.io/danilfg/ai-models/qwen2.5-1.5b-instruct-q4-k-m:latest`
 
 Memory recommendations are general engineering estimates, not measured requirements or guarantees. Actual RAM depends on context length, runtime, batch size and hardware. CPU inference is supported by the respective runtimes; acceleration is optional. Allow at least twice the download size in free disk space during installation.
 
@@ -69,7 +69,7 @@ Memory recommendations are general engineering estimates, not measured requireme
 Install [ORAS](https://oras.land/docs/installation/) (no Docker daemon required). After initial publication and public visibility setup:
 
 ```sh
-oras pull ghcr.io/danilfg/ai-models/psychology:latest -o ./models/psychology
+oras pull ghcr.io/danilfg/ai-models/qwen3-1.7b-q8-0:latest -o ./models/qwen3-1.7b-q8-0
 ```
 
 All five IDs use the same command. For reproducible deployment use the digest references in [Releases](https://github.com/danilfg/ai-models/releases), not the mutable latest tag.
@@ -79,12 +79,12 @@ Alternatively, use the included Python CLI (Python 3.10+ and ORAS):
 ```sh
 pip install git+https://github.com/danilfg/ai-models.git
 ai-models list
-ai-models pull psychology --output ./models/psychology
+ai-models pull qwen3-1.7b-q8-0 --output ./models/qwen3-1.7b-q8-0
 ```
 
 ```python
 from ai_models import pull
-path = pull("coder", "./models/coder")
+path = pull("qwen2.5-coder-1.5b-instruct-q8-0", "./models/qwen2.5-coder-1.5b-instruct-q8-0")
 ```
 
 The client verifies the SHA-256 manifest after download. See [runtime examples](examples/README.md).

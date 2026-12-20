@@ -1,6 +1,6 @@
 [
   {
-    "id": "psychology",
+    "id": "qwen3-1.7b-q8-0",
     "name": "Qwen3-1.7B Q8_0",
     "source": "Qwen/Qwen3-1.7B-GGUF",
     "files": [
@@ -11,10 +11,10 @@
     "size": "1.83 GB",
     "ram": "8 GB recommended",
     "runtime": "llama.cpp",
-    "use": "Reflective journaling, summarization, emotion-label suggestions and structured text extraction. General-purpose model, not clinically validated; not for diagnosis or crisis decisions."
+    "use": "A general-purpose multilingual language model for text generation, question answering, reasoning, summarization, translation, information extraction, conversational assistants and instruction following. Supports thinking and non-thinking modes; output quality depends on the task and runtime configuration."
   },
   {
-    "id": "coder",
+    "id": "qwen2.5-coder-1.5b-instruct-q8-0",
     "name": "Qwen2.5-Coder-1.5B-Instruct Q8_0",
     "source": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
     "files": [
@@ -28,7 +28,7 @@
     "use": "Code generation, explanation, unit test drafts, debugging and refactoring. Review generated code before execution."
   },
   {
-    "id": "whisper",
+    "id": "whisper-base-multilingual",
     "name": "Whisper Base Multilingual",
     "source": "ggerganov/whisper.cpp",
     "files": [
@@ -42,7 +42,7 @@
     "use": "Offline speech transcription, captions, voice notes and multilingual speech-to-English translation. Accuracy varies with noise and language."
   },
   {
-    "id": "vision",
+    "id": "qwen2.5-vl-3b-instruct-q4-k-m",
     "name": "Qwen2.5-VL-3B-Instruct Q4_K_M",
     "source": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
     "files": [
@@ -57,7 +57,7 @@
     "use": "Image descriptions, visual question answering, OCR and document/image extraction. Not reliable for medical or safety-critical image interpretation."
   },
   {
-    "id": "translation",
+    "id": "qwen2.5-1.5b-instruct-q4-k-m",
     "name": "Qwen2.5-1.5B-Instruct Q4_K_M",
     "source": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
     "files": [
