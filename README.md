@@ -2,6 +2,24 @@
 
 An independent fallback mirror for situations where Hugging Face is unavailable or model downloads fail. Model weights are distributed exclusively as OCI artifacts through GitHub Container Registry (GHCR). This project is not affiliated with the original model publishers. No weights are committed to Git or attached to GitHub Releases.
 
+## Browse and download models
+
+Browse the [searchable catalog](https://danilfg.github.io/ai-models/) (requires GitHub Pages to be enabled), or use the table below. Every mirrored model links to its original Hugging Face repository.
+
+| Model | Original files (direct download) | Mirror |
+|---|---|---|
+| Qwen3-1.7B Q8_0 | [Qwen3-1.7B-Q8_0.gguf](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q8_0.gguf) | [GHCR packages](https://github.com/danilfg/ai-models/pkgs/container/ai-models%2Fqwen3-1.7b-q8-0) |
+| Qwen2.5-Coder-1.5B-Instruct Q8_0 | [qwen2.5-coder-1.5b-instruct-q8_0.gguf](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/resolve/main/qwen2.5-coder-1.5b-instruct-q8_0.gguf) | [GHCR packages](https://github.com/danilfg/ai-models/pkgs/container/ai-models%2Fqwen2.5-coder-1.5b-instruct-q8-0) |
+| Whisper Base Multilingual | [ggml-base.bin](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin) | [GHCR packages](https://github.com/danilfg/ai-models/pkgs/container/ai-models%2Fwhisper-base-multilingual) |
+| Qwen2.5-VL-3B-Instruct Q4_K_M | [Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf](https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/main/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf), [mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf](https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/main/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf) | [GHCR packages](https://github.com/danilfg/ai-models/pkgs/container/ai-models%2Fqwen2.5-vl-3b-instruct-q4-k-m) |
+| Qwen2.5-1.5B-Instruct Q4_K_M | [qwen2.5-1.5b-instruct-q4_k_m.gguf](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf) | [GHCR packages](https://github.com/danilfg/ai-models/pkgs/container/ai-models%2Fqwen2.5-1.5b-instruct-q4-k-m) |
+
+Direct links above download from Hugging Face, not the fallback mirror. For fallback downloads use ORAS or the Python CLI below. GitHub Packages does not expose ordinary anonymous direct weight-file URLs; a separate download gateway would be required.
+
+### Formats and categories
+
+GGUF is preferred for compatible language and vision models; Safetensors for image, video, audio and music models; ONNX, MLX, Core ML and LiteRT where supported upstream; GGML for compatible Whisper runtimes. Formats are listed only when available. The catalog separates image understanding, generation and editing; video understanding, generation and editing; audio understanding, generation and enhancement; speech recognition, understanding and synthesis; music, coding, translation and web agents. Memory tiers are planning estimates, not measured requirements.
+
 ## Catalog
 
 | ID | Model | Approximate download | License | Source |
