@@ -91,11 +91,12 @@
     "name": "Qwen2.5-7B-Instruct Q4_K_M",
     "source": "Qwen/Qwen2.5-7B-Instruct-GGUF",
     "files": [
-      "qwen2.5-7b-instruct-q4_k_m.gguf"
+      "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+      "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf"
     ],
     "license": "apache-2.0",
     "licenseUrl": null,
-    "size": "See upstream",
+    "size": "4.68 GB",
     "ram": "8 GB planning estimate",
     "runtime": "llama.cpp",
     "use": "Multilingual text generation and reasoning",
