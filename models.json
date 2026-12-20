@@ -69,5 +69,69 @@
     "ram": "4–8 GB recommended",
     "runtime": "llama.cpp",
     "use": "Draft translation, multilingual rewriting and summarization. General instruction model; verify translations with a qualified reviewer for important documents."
+  },
+  {
+    "id": "qwen2.5-coder-7b-q4-k-m",
+    "name": "Qwen2.5-Coder-7B-Instruct Q4_K_M",
+    "source": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-coder-7b-instruct-q4_k_m.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Code generation and analysis",
+    "category": "Coding",
+    "memory": 8
+  },
+  {
+    "id": "qwen2.5-7b-q4-k-m",
+    "name": "Qwen2.5-7B-Instruct Q4_K_M",
+    "source": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-7b-instruct-q4_k_m.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Multilingual text generation and reasoning",
+    "category": "General",
+    "memory": 8
+  },
+  {
+    "id": "qwen3-4b-q4-k-m",
+    "name": "Qwen3-4B Q4_K_M",
+    "source": "Qwen/Qwen3-4B-GGUF",
+    "files": [
+      "Qwen3-4B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Multilingual text generation and reasoning",
+    "category": "General",
+    "memory": 8
+  },
+  {
+    "id": "qwen3-8b-q4-k-m",
+    "name": "Qwen3-8B Q4_K_M",
+    "source": "Qwen/Qwen3-8B-GGUF",
+    "files": [
+      "Qwen3-8B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": null,
+    "size": "See upstream",
+    "ram": "16 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Multilingual text generation and reasoning",
+    "category": "General",
+    "memory": 16
   }
 ]
