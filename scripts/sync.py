@@ -28,6 +28,18 @@ def sync(model):
         raise ValueError(f"Unexpected upstream license: {license_id}")
     revision = info.sha
     entries = {s.rfilename: s for s in info.siblings}
+    model = dict(model)
+    resolved = []
+    for filename in model["files"]:
+        if filename in entries:
+            resolved.append(filename)
+            continue
+        stem = filename.removesuffix(".gguf").lower()
+        matches = sorted(n for n in entries if n.lower().startswith(stem + "-") and n.lower().endswith(".gguf"))
+        if not matches:
+            raise ValueError(f"Missing upstream file: {filename}")
+        resolved.extend(matches)
+    model["files"] = resolved
     base = f'{REGISTRY}/{model["id"]}'
     version = base + ":" + revision
     try:
