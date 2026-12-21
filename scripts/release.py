@@ -28,7 +28,7 @@ lines=["# Model registry snapshot","",f"Catalog: https://danilfg.github.io/ai-mo
 for m in models:
     s=status.get(m["id"],{})
     state=s.get("state","pending") if m["mirror"] else "upstream only"
-    lines += [f"### {m['name']} — {state}",f"- Hugging Face: https://huggingface.co/{m['source']}"]
+    lines += [f"### {m['name']} — {state}",f"- Hugging Face: https://huggingface.co/{m['source']}",f"- License: {m['license']} ({m.get('licensePage', 'see upstream')})",f"- License review: {m.get('licenseNote', 'See upstream terms')}"]
     if s.get("ref") and m["mirror"]:
         lines += [f"- Registry: `{s['ref']}`",f"- Download: `ai-models pull {m['id']} --version {s['ref'].split('@')[1]}`",f"- Anonymous access: {s.get('public')}"]
     lines.append("")

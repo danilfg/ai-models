@@ -22,7 +22,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2025,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen2.5-coder-1.5b-instruct-q8-0",
@@ -45,7 +50,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2024,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "whisper-base-multilingual",
@@ -68,7 +78,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2023,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "qwen2.5-vl-3b-instruct-q4-k-m",
@@ -94,7 +109,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2024,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen2.5-1.5b-instruct-q4-k-m",
@@ -119,7 +139,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2024,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen2.5-coder-7b-q4-k-m",
@@ -142,7 +167,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2024,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen2.5-7b-q4-k-m",
@@ -168,7 +198,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2024,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-4b-q4-k-m",
@@ -193,7 +228,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2025,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-8b-q4-k-m",
@@ -218,7 +258,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2025,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "whisper-tiny",
@@ -241,7 +286,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2023,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "whisper-small",
@@ -264,7 +314,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2023,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "whisper-medium",
@@ -287,7 +342,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2023,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "whisper-large-v3-turbo",
@@ -310,7 +370,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2023,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "qwen3-0.6b",
@@ -334,7 +399,12 @@
     "format": "GGUF",
     "mirror": true,
     "hardware": "RAM / unified memory",
-    "year": 2025
+    "year": 2025,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-14b",
@@ -359,7 +429,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2025,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-32b",
@@ -384,7 +459,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2025,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-30b-a3b",
@@ -409,7 +489,12 @@
     "mirror": true,
     "hardware": "RAM / unified memory",
     "year": 2025,
-    "legacy": true
+    "legacy": true,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen4-35b-a3b",
@@ -440,7 +525,12 @@
     ],
     "licenseSource": "Qwen/Qwen4-35B-A3B",
     "size": "~33.5 GB",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3.8-27b",
@@ -462,7 +552,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3.5-4b",
@@ -489,7 +584,12 @@
       "mmproj-Qwen3.5-4B-Q8_0.gguf"
     ],
     "licenseSource": "Qwen/Qwen3.5-4B",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3.5-9b",
@@ -511,7 +611,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3.5-27b",
@@ -533,7 +638,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3.5-122b-a10b",
@@ -555,7 +665,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-coder-next",
@@ -578,7 +693,12 @@
       "Qwen3-Coder-Next-Q4_K_M.gguf"
     ],
     "size": "48.4 GB",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-coder-30b",
@@ -597,7 +717,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "devstral-small-2",
@@ -616,7 +741,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "gemma-4-12b",
@@ -636,7 +766,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "minicpm-v-4.6",
@@ -656,7 +791,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "muse-glimmer",
@@ -676,7 +816,12 @@
     "year": 2026,
     "hardware": "RAM / unified memory",
     "quant": "Q4_K_M",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "molmo3-4b",
@@ -696,7 +841,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "molmo3-8b",
@@ -716,7 +866,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "molmoweb2-2b",
@@ -735,7 +890,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "molmoweb2-4b",
@@ -754,7 +914,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "cohere-transcribe-2-nano",
@@ -771,7 +936,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "cohere-transcribe-2",
@@ -788,7 +958,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-asr-0.6b",
@@ -805,7 +980,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-asr-1.7b",
@@ -822,7 +1002,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-tts-0.6b",
@@ -840,7 +1025,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "kokoro-82m",
@@ -857,7 +1047,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "chatterbox",
@@ -875,7 +1070,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/LICENSE"
+    "licenseUrl": "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/LICENSE",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/LICENSE",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "longcat-audiodit2-ar",
@@ -892,7 +1092,12 @@
     "license": "mit",
     "mirror": true,
     "year": 2026,
-    "hardware": "GPU / unified memory (runtime-dependent)"
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "longcat-audiodit2-nar",
@@ -909,7 +1114,12 @@
     "license": "mit",
     "mirror": true,
     "year": 2026,
-    "hardware": "GPU / unified memory (runtime-dependent)"
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
   },
   {
     "id": "qwen2-audio",
@@ -928,7 +1138,12 @@
     "mirror": true,
     "year": 2024,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "z-image-turbo",
@@ -945,7 +1160,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "flux2-klein-4b",
@@ -963,7 +1183,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen-image",
@@ -980,7 +1205,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen-image-edit",
@@ -997,7 +1227,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "wan2.1-1.3b",
@@ -1014,7 +1249,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "wan2.2-5b",
@@ -1031,7 +1271,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "sana-video-2.5",
@@ -1048,7 +1293,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "ace-step-1.5",
@@ -1065,7 +1315,13 @@
     "license": "mit",
     "mirror": true,
     "year": 2026,
-    "hardware": "GPU / unified memory (runtime-dependent)"
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/ACE-Music/Ace-Step1.5",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "licenseUrl": "https://raw.githubusercontent.com/ace-step/ACE-Step-1.5/main/LICENSE"
   },
   {
     "id": "ace-step-v1",
@@ -1083,7 +1339,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "index-translate-2b",
@@ -1100,7 +1361,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-embedding-0.6b",
@@ -1118,7 +1384,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-embedding-8b",
@@ -1136,7 +1407,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-reranker-0.6b",
@@ -1154,7 +1430,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "qwen3-reranker-8b",
@@ -1172,7 +1453,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "paddleocr-vl",
@@ -1191,7 +1477,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "deepseek-ocr",
@@ -1209,13 +1500,19 @@
     "license": "mit",
     "mirror": true,
     "year": 2026,
-    "hardware": "GPU / unified memory (runtime-dependent)"
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/deepseek-ai/DeepSeek-OCR",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "licenseUrl": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/main/LICENSE"
   },
   {
     "id": "qwen3.8-flash-next",
     "name": "Qwen3.8 Flash Next",
     "source": "Qwen/Qwen3.8-Flash-Next",
-    "memory": 96,
+    "memory": 448,
     "tasks": [
       "text",
       "code",
@@ -1226,10 +1523,17 @@
     "runtime": "Upstream runtime",
     "use": "Upstream checkpoint; see model card for details.",
     "license": "qwen-community-1.0",
-    "mirror": false,
+    "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "conditional",
+    "licenseNote": "Redistribution permitted with original license and copyright. Special licensing for commercial model-as-a-service or AI work-assistant businesses; prominent model attribution at specified scale.",
+    "licenseNoteRu": "Перераспространение разрешено с лицензией и авторством. Отдельная лицензия для коммерческих MaaS/AI Work Assistant; указание модели при достижении порогов.",
+    "licensePage": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE",
+    "licenseRevision": "34567a4712bc9766c4449e2e98e4468bfa24d915",
+    "licenseFile": "LICENSE",
+    "size": "360 GB"
   },
   {
     "id": "devstral-2",
@@ -1243,11 +1547,17 @@
     "format": "Safetensors",
     "runtime": "Upstream runtime",
     "use": "Upstream checkpoint; see model card for details.",
-    "license": "other",
+    "license": "mistral-modified-mit",
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution permitted with attribution, but the distributor's company or employer must not exceed USD 20M in preceding monthly consolidated revenue; no anonymous blanket permission.",
+    "licenseReviewed": "2026-12-21",
+    "upstreamLicense": "other",
+    "licensePolicy": "owner-confirmation",
+    "licenseNote": "Redistribution permitted with attribution, but the distributor's company or employer must not exceed USD 20M in preceding monthly consolidated revenue; no anonymous blanket permission.",
+    "licenseNoteRu": "Разрешено с атрибуцией, но выручка компании или работодателя за предыдущий месяц не должна превышать $20 млн. Нужна проверка владельцем.",
+    "licensePage": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512/blob/main/LICENSE"
   },
   {
     "id": "flux2-dev",
@@ -1265,7 +1575,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Noncommercial weight redistribution subject to exact license, notices and safety conditions. Original gated checkpoint; no automatic mirroring.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "gated",
+    "licenseNote": "Noncommercial weight redistribution subject to exact license, notices and safety conditions. Original gated checkpoint; no automatic mirroring.",
+    "licenseNoteRu": "Веса распространяются для некоммерческих целей с сохранением условий и уведомлений. Оригинал требует принятия условий.",
+    "licensePage": "https://huggingface.co/black-forest-labs/FLUX.2-dev/blob/main/LICENSE.md"
   },
   {
     "id": "flux3-klein",
@@ -1283,7 +1598,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Noncommercial redistribution only under the license and mandatory notices; limited commercial output exception is not a general commercial distribution right.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "purpose-confirmation",
+    "licenseNote": "Noncommercial redistribution only under the license and mandatory notices; limited commercial output exception is not a general commercial distribution right.",
+    "licenseNoteRu": "Некоммерческое распространение с обязательными уведомлениями; исключение для коммерческих результатов не означает право коммерческой раздачи весов.",
+    "licensePage": "https://huggingface.co/unsloth/flux-3-image-klein-FP8/blob/main/LICENSE.md"
   },
   {
     "id": "ideogram-4.6",
@@ -1300,7 +1620,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Noncommercial and qualifying small-business use subject to license; redistribution has mandatory notices, original gated.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "gated",
+    "licenseNote": "Noncommercial and qualifying small-business use subject to license; redistribution has mandatory notices, original gated.",
+    "licenseNoteRu": "Некоммерческое и ограниченное коммерческое использование; обязательные условия распространения. Оригинал закрыт соглашением.",
+    "licensePage": "https://ideogram.ai/legal/ideogram-4-6-non-commercial-model-agreement/"
   },
   {
     "id": "qwen-image-2.1",
@@ -1317,7 +1642,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution for research/evaluation only with license and exact notice. Commercial redistribution requires a separate license.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "purpose-confirmation",
+    "licenseNote": "Redistribution for research/evaluation only with license and exact notice. Commercial redistribution requires a separate license.",
+    "licenseNoteRu": "Только исследовательское распространение/оценка, с лицензией и обязательным уведомлением. Коммерческое — по отдельной лицензии.",
+    "licensePage": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/main/LICENSE"
   },
   {
     "id": "ltx-2.5",
@@ -1335,7 +1665,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Gated source. Redistribution requires providing agreement and enforceable use restrictions; commercial transferees may require paid licensing.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "gated",
+    "licenseNote": "Gated source. Redistribution requires providing agreement and enforceable use restrictions; commercial transferees may require paid licensing.",
+    "licenseNoteRu": "Оригинал требует принятия условий. Передача с обязательными условиями использования; коммерческому получателю может требоваться платная лицензия.",
+    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x"
   },
   {
     "id": "audio-flamingo-3",
@@ -1350,11 +1685,17 @@
     "format": "Safetensors",
     "runtime": "Upstream runtime",
     "use": "Upstream checkpoint; see model card for details.",
-    "license": "other",
+    "license": "nvidia-oneway-noncommercial",
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Model card restricts it to noncommercial research; binding license is a DOCX whose full redistribution clauses were not independently readable. Not approved for automatic mirroring.",
+    "licenseReviewed": "2026-12-21",
+    "upstreamLicense": "other",
+    "licensePolicy": "unverified-terms",
+    "licenseNote": "Model card restricts it to noncommercial research; binding license is a DOCX whose full redistribution clauses were not independently readable. Not approved for automatic mirroring.",
+    "licenseNoteRu": "Карточка ограничивает использование некоммерческими исследованиями. Полный текст лицензии находится в DOCX; условия распространения не подтверждены.",
+    "licensePage": "https://huggingface.co/nvidia/audio-flamingo-3/blob/main/static/NVIDIA_OneWay_Noncommercial_License.docx"
   },
   {
     "id": "magenta-realtime-3",
@@ -1365,14 +1706,37 @@
       "music_out",
       "audio_out"
     ],
-    "format": "Safetensors",
-    "runtime": "Upstream runtime",
+    "format": "Safetensors / LiteRT / MLX",
+    "runtime": "Magenta RealTime / LiteRT / MLX",
     "use": "Upstream checkpoint; see model card for details.",
     "license": "cc-by-4.0",
-    "mirror": false,
+    "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licenseNote": "Weights licensed CC BY 4.0; retain Google LLC attribution, source, full license, and model-card usage terms. Code has a separate Apache license.",
+    "licenseNoteRu": "Веса CC BY 4.0: сохранить авторство Google LLC, источник, лицензию и условия из карточки. Код имеет отдельную Apache-лицензию.",
+    "licensePage": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+    "attribution": "Magenta RealTime 3 — Google LLC (2026)",
+    "files": [
+      "checkpoints/mrt3_base.safetensors",
+      "models/mrt3_base/mrt3_base.mlxfn",
+      "models/mrt3_base/mrt3_base_state.safetensors",
+      "resources/musiccoca/audio_preprocessor.tflite",
+      "resources/musiccoca/mapper.tflite",
+      "resources/musiccoca/music_encoder.tflite",
+      "resources/musiccoca/pretrained_vector_quantizer.tflite",
+      "resources/musiccoca/spm.model",
+      "resources/musiccoca/text_encoder.tflite",
+      "resources/spectrostream/decoder.safetensors",
+      "resources/spectrostream/encoder.safetensors",
+      "resources/spectrostream/quantizer.safetensors",
+      "resources/spectrostream/spectrostream_encoder.mlxfn",
+      "resources/spectrostream/spectrostream_encoder_step.mlxfn",
+      "resources/spectrostream/spectrostream_encoder_step_state.safetensors"
+    ]
   },
   {
     "id": "hy-mt1.5-1.8b",
@@ -1385,11 +1749,17 @@
     "format": "Safetensors",
     "runtime": "Upstream runtime",
     "use": "Upstream checkpoint; see model card for details.",
-    "license": "custom",
+    "license": "tencent-hy-community",
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "License excludes EU, UK and South Korea; global uncontrolled public redistribution is incompatible with its territory clause.",
+    "licenseReviewed": "2026-12-21",
+    "upstreamLicense": "custom",
+    "licensePolicy": "territorial",
+    "licenseNote": "License excludes EU, UK and South Korea; global uncontrolled public redistribution is incompatible with its territory clause.",
+    "licenseNoteRu": "Лицензия исключает ЕС, Великобританию и Южную Корею. Глобальное публичное зеркало несовместимо с территориальным ограничением.",
+    "licensePage": "https://huggingface.co/tencent/HY-MT1.5-1.8B/blob/main/License.txt"
   },
   {
     "id": "hy-mt1.5-7b",
@@ -1402,11 +1772,17 @@
     "format": "Safetensors",
     "runtime": "Upstream runtime",
     "use": "Upstream checkpoint; see model card for details.",
-    "license": "custom",
+    "license": "tencent-hy-community",
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "License excludes EU, UK and South Korea; global uncontrolled public redistribution is incompatible with its territory clause.",
+    "licenseReviewed": "2026-12-21",
+    "upstreamLicense": "custom",
+    "licensePolicy": "territorial",
+    "licenseNote": "License excludes EU, UK and South Korea; global uncontrolled public redistribution is incompatible with its territory clause.",
+    "licenseNoteRu": "Лицензия исключает ЕС, Великобританию и Южную Корею. Глобальное публичное зеркало несовместимо с территориальным ограничением.",
+    "licensePage": "https://huggingface.co/tencent/HY-MT1.5-7B/blob/main/License.txt"
   },
   {
     "id": "mistral-small-4",
@@ -1427,7 +1803,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "molmoweb2-9b",
@@ -1446,7 +1827,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "molmoweb2-27b",
@@ -1465,7 +1851,12 @@
     "mirror": true,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "wan2.2-14b",
@@ -1482,7 +1873,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "wan-vace-14b",
@@ -1499,7 +1895,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "yue-7b",
@@ -1516,7 +1917,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "voxtral-small",
@@ -1534,7 +1940,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "ui-tars-1.5",
@@ -1553,7 +1964,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "granite-vision",
@@ -1572,7 +1988,12 @@
     "mirror": true,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
   },
   {
     "id": "ltx-2",
@@ -1590,7 +2011,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution permitted with complete agreement and enforceable Attachment A restrictions; anonymous GHCR does not implement these recipient conditions.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "recipient-conditions",
+    "licenseNote": "Redistribution permitted with complete agreement and enforceable Attachment A restrictions; anonymous GHCR does not implement these recipient conditions.",
+    "licenseNoteRu": "Распространение возможно с полным соглашением и юридически обязательными ограничениями Attachment A; GHCR не обеспечивает принятие этих условий.",
+    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2"
   },
   {
     "id": "musicgen-large",
@@ -1607,7 +2033,12 @@
     "mirror": false,
     "year": 2023,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "noncommercial-confirmation",
+    "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
   {
     "id": "mert-330m",
@@ -1625,7 +2056,12 @@
     "mirror": false,
     "year": 2024,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "noncommercial-confirmation",
+    "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
   {
     "id": "audioldm2",
@@ -1643,7 +2079,12 @@
     "mirror": false,
     "year": 2023,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution allowed for noncommercial purposes with attribution, and ShareAlike for adaptations. Await confirmation that the archive is noncommercial.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "noncommercial-confirmation",
+    "licenseNote": "Redistribution allowed for noncommercial purposes with attribution, and ShareAlike for adaptations. Await confirmation that the archive is noncommercial.",
+    "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией, а для производных материалов — с сохранением лицензии. Нужно подтвердить некоммерческую цель архива.",
+    "licensePage": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
   },
   {
     "id": "stable-audio-open",
@@ -1661,7 +2102,12 @@
     "mirror": false,
     "year": 2024,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Gated source. Distribution requires full agreement, notice and prominent attribution; commercial use is subject to registration and revenue threshold.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "gated",
+    "licenseNote": "Gated source. Distribution requires full agreement, notice and prominent attribution; commercial use is subject to registration and revenue threshold.",
+    "licenseNoteRu": "Оригинал требует принятия условий. При распространении нужны соглашение, уведомление и атрибуция; коммерческое использование зависит от регистрации и порога выручки.",
+    "licensePage": "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md"
   },
   {
     "id": "f5-tts",
@@ -1678,7 +2124,12 @@
     "mirror": false,
     "year": 2024,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "noncommercial-confirmation",
+    "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
   {
     "id": "personaplex",
@@ -1697,7 +2148,12 @@
     "mirror": false,
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution and commercial use are permitted under NVIDIA terms with mandatory notice, but original repository is gated.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "gated",
+    "licenseNote": "Redistribution and commercial use are permitted under NVIDIA terms with mandatory notice, but original repository is gated.",
+    "licenseNoteRu": "Распространение и коммерческое использование разрешены при соблюдении условий NVIDIA и уведомлении, но оригинал требует принятия условий.",
+    "licensePage": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/"
   },
   {
     "id": "pyannote-community",
@@ -1715,7 +2171,12 @@
     "mirror": false,
     "year": 2025,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "CC BY allows redistribution with attribution; original repository requires acceptance of its access conditions. Use original access flow.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "gated",
+    "licenseNote": "CC BY allows redistribution with attribution; original repository requires acceptance of its access conditions. Use original access flow.",
+    "licenseNoteRu": "CC BY разрешает распространение с атрибуцией, но оригинал требует принятия условий доступа. Используйте оригинальный источник.",
+    "licensePage": "https://huggingface.co/pyannote/speaker-diarization-community-1"
   },
   {
     "id": "seamless-m4t",
@@ -1734,6 +2195,11 @@
     "mirror": false,
     "year": 2023,
     "hardware": "GPU / unified memory (runtime-dependent)",
-    "reason": "Redistribution terms require review before mirroring."
+    "reason": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "noncommercial-confirmation",
+    "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
+    "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
   }
 ]
