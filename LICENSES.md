@@ -28,6 +28,9 @@ A permitted mirror is not necessarily published or anonymously downloadable. Con
 | [PersonaPlex 7B](https://huggingface.co/nvidia/personaplex-7b-v1) | [nvidia-open-model-license](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/) | Upstream only — gated | Redistribution and commercial use are permitted under NVIDIA terms with mandatory notice, but original repository is gated. |
 | [Pyannote Speaker Diarization Community 1](https://huggingface.co/pyannote/speaker-diarization-community-1) | [cc-by-4.0](https://huggingface.co/pyannote/speaker-diarization-community-1) | Upstream only — gated | CC BY allows redistribution with attribution; original repository requires acceptance of its access conditions. Use original access flow. |
 | [SeamlessM4T v2 Large](https://huggingface.co/facebook/seamless-m4t-v2-large) | [cc-by-nc-4.0](https://creativecommons.org/licenses/by-nc/4.0/) | Upstream only — noncommercial-confirmation | Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial. |
+| [Stable Video Diffusion I2V](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid) | [stable-video-diffusion-community](https://stability.ai/license) | Upstream only — unverified-terms | Custom community license and usage conditions; keep upstream only until exact redistribution terms are reviewed. |
+| [LTX 2.3 MLX Q4](https://huggingface.co/dgrauet/ltx-2.3-mlx-q4) | [ltx-2-community-license-agreement](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2) | Upstream only — recipient-conditions | Source retains LTX community terms; recipient conditions cannot be enforced by an anonymous mirror. |
+| [FramePack I2V](https://huggingface.co/lllyasviel/FramePackI2V_HY) | [unverified](https://huggingface.co/lllyasviel/FramePackI2V_HY) | Upstream only — unverified-terms | No explicit weight license verified in the checkpoint repository. The software license alone cannot authorize redistribution of the weights. |
 
 ## Standard-license checkpoints
 
@@ -103,6 +106,14 @@ The following model cards declare Apache 2.0 or MIT. The sync job checks the dec
 | Voxtral Small 24B | [mistralai/Voxtral-Small-24B-2507](https://huggingface.co/mistralai/Voxtral-Small-24B-2507) | [apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | Eligible |
 | UI-TARS 1.5 7B | [ByteDance-Seed/UI-TARS-1.5-7B](https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B) | [apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | Eligible |
 | Granite Vision 3.3 2B | [ibm-granite/granite-vision-3.3-2b](https://huggingface.co/ibm-granite/granite-vision-3.3-2b) | [apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | Eligible |
+| FastMetal 1.3B QAD INT8 | [FastVideo/FastMetal-1.3B-QAD](https://huggingface.co/FastVideo/FastMetal-1.3B-QAD) | [apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | Eligible |
+| FastMetal 5B QAD INT8 | [FastVideo/FastMetal-5B-QAD](https://huggingface.co/FastVideo/FastMetal-5B-QAD) | [apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | Eligible |
+| CogVideoX 2B | [zai-org/CogVideoX-2b](https://huggingface.co/zai-org/CogVideoX-2b) | [apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | Eligible |
+| LongCat-Video | [meituan-longcat/LongCat-Video](https://huggingface.co/meituan-longcat/LongCat-Video) | [mit](https://huggingface.co/meituan-longcat/LongCat-Video) | Eligible |
+| LongCat-Video-Avatar 1.6 | [meituan-longcat/LongCat-Video-Avatar-1.6](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) | [mit](https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6) | Eligible |
+| LongCat-Video-Avatar 1.6 MLX BF16 | [fedeinfe/LongCat-Video-Avatar-1.6-MLX-bf16](https://huggingface.co/fedeinfe/LongCat-Video-Avatar-1.6-MLX-bf16) | [mit](https://huggingface.co/fedeinfe/LongCat-Video-Avatar-1.6-MLX-bf16) | Eligible |
+
+Muse Glimmer 1.5 GGUF additionally ships the publisher’s original Usage Policy and vision/drafter files.
 
 ## Policy definitions
 

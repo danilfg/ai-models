@@ -123,7 +123,7 @@ def selected(model, entries):
     } for n in chosen):
         raise ValueError("No checkpoint files selected")
     extras = [n for n in names if pathlib.PurePosixPath(n).name.upper().startswith(
-        ("LICENSE", "LICENCE", "NOTICE", "COPYING", "README", "TERMS", "THIRD_PARTY", "THIRD-PARTY", "ATTRIBUTION"))]
+        ("LICENSE", "LICENCE", "NOTICE", "COPYING", "README", "TERMS", "USAGE_POLICY", "USAGE-POLICY", "THIRD_PARTY", "THIRD-PARTY", "ATTRIBUTION"))]
     return sorted(set(safe_name(n) for n in chosen + extras))
 
 def blob(base, file, media="application/octet-stream"):

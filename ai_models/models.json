@@ -27,7 +27,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen2.5-coder-1.5b-instruct-q8-0",
@@ -55,7 +71,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF"
+      }
+    }
   },
   {
     "id": "whisper-base-multilingual",
@@ -83,7 +115,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      }
+    }
   },
   {
     "id": "qwen2.5-vl-3b-instruct-q4-k-m",
@@ -114,7 +162,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF"
+      }
+    }
   },
   {
     "id": "qwen2.5-1.5b-instruct-q4-k-m",
@@ -144,7 +208,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF"
+      }
+    }
   },
   {
     "id": "qwen2.5-coder-7b-q4-k-m",
@@ -172,7 +252,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF"
+      }
+    }
   },
   {
     "id": "qwen2.5-7b-q4-k-m",
@@ -203,7 +299,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3-4b-q4-k-m",
@@ -233,7 +345,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-4B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3-8b-q4-k-m",
@@ -263,7 +391,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 16,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+      },
+      "unified": {
+        "gb": 16,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+      }
+    }
   },
   {
     "id": "whisper-tiny",
@@ -291,7 +435,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      }
+    }
   },
   {
     "id": "whisper-small",
@@ -319,7 +479,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      }
+    }
   },
   {
     "id": "whisper-medium",
@@ -347,7 +523,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      }
+    }
   },
   {
     "id": "whisper-large-v3-turbo",
@@ -375,7 +567,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggerganov/whisper.cpp"
+      }
+    }
   },
   {
     "id": "qwen3-0.6b",
@@ -404,7 +612,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3-14b",
@@ -434,7 +658,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 16,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-14B-GGUF"
+      },
+      "unified": {
+        "gb": 16,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-14B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3-32b",
@@ -464,7 +704,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 32,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+      },
+      "unified": {
+        "gb": 32,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3-30b-a3b",
@@ -494,7 +750,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 32,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-GGUF"
+      },
+      "unified": {
+        "gb": 32,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen4-35b-a3b",
@@ -530,7 +802,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 64,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
+      },
+      "unified": {
+        "gb": 64,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3.8-27b",
@@ -589,7 +877,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF"
+      },
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3.5-9b",
@@ -698,7 +1002,23 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 96,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF"
+      },
+      "unified": {
+        "gb": 96,
+        "evidence": "estimate",
+        "note": "Planning estimate for this checkpoint with a short context or small input; runtime and operating system overhead vary. Not a measured minimum.",
+        "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF"
+      }
+    }
   },
   {
     "id": "qwen3-coder-30b",
@@ -802,26 +1122,59 @@
     "id": "muse-glimmer",
     "name": "Muse Glimmer 1.5 30B GGUF",
     "source": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
-    "memory": 64,
+    "memory": 24,
     "tasks": [
       "text",
       "code",
-      "translate"
+      "translate",
+      "image_in",
+      "video_in",
+      "web",
+      "scrape"
     ],
     "format": "GGUF",
-    "runtime": "llama.cpp (current build)",
-    "use": "General reasoning and coding.",
+    "runtime": "llama.cpp with Muse Glimmer 1.5 support",
+    "use": "Multimodal reasoning, coding, agent/tool use, text translation, photo and silent-video understanding. Browser controller needed for web agents. No audio support. Official INT4 GGUF includes vision projector and optional DFlash-2 drafter.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
     "hardware": "RAM / unified memory",
-    "quant": "Q4_K_M",
+    "quant": "Q4_K",
     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
     "licenseReviewed": "2026-12-21",
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
-    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNote": "Apache 2.0 weights; retain original license, notices and upstream Usage Policy.",
+    "licenseNoteRu": "Веса Apache 2.0; сохраняются лицензия, уведомления и оригинальная Usage Policy.",
+    "memoryProfiles": {
+      "ram": {
+        "gb": 24,
+        "evidence": "estimate",
+        "note": "Official GGUF: ~15.7 GB text weights, ~1.66 GB vision projector, optional ~1.88 GB drafter. 24 GB is a short-context planning tier; 32 GB+ preferable for long context or video. 16 GB total is not guaranteed.",
+        "noteRu": "GGUF: ~15,7 ГБ текстовые веса, ~1,66 ГБ проектор, ~1,88 ГБ необязательный drafter. 24 ГБ — ориентир для короткого контекста; от 32 ГБ предпочтительнее для видео и длинного контекста. 16 ГБ не гарантируются.",
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
+      },
+      "unified": {
+        "gb": 24,
+        "evidence": "estimate",
+        "note": "Official GGUF: ~15.7 GB text weights, ~1.66 GB vision projector, optional ~1.88 GB drafter. 24 GB is a short-context planning tier; 32 GB+ preferable for long context or video. 16 GB total is not guaranteed.",
+        "noteRu": "GGUF: ~15,7 ГБ текстовые веса, ~1,66 ГБ проектор, ~1,88 ГБ необязательный drafter. 24 ГБ — ориентир для короткого контекста; от 32 ГБ предпочтительнее для видео и длинного контекста. 16 ГБ не гарантируются.",
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
+      },
+      "vram": {
+        "gb": 24,
+        "evidence": "estimate",
+        "note": "Official GGUF: ~15.7 GB text weights, ~1.66 GB vision projector, optional ~1.88 GB drafter. 24 GB is a short-context planning tier; 32 GB+ preferable for long context or video. 16 GB total is not guaranteed.",
+        "noteRu": "GGUF: ~15,7 ГБ текстовые веса, ~1,66 ГБ проектор, ~1,88 ГБ необязательный drafter. 24 ГБ — ориентир для короткого контекста; от 32 ГБ предпочтительнее для видео и длинного контекста. 16 ГБ не гарантируются.",
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
+      }
+    },
+    "files": [
+      "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "USAGE_POLICY.md"
+    ]
   },
   {
     "id": "molmo3-4b",
@@ -1254,7 +1607,16 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "vram": {
+        "gb": 8,
+        "evidence": "documented",
+        "note": "DiffSynth-Studio documents 8 GB VRAM with disk offload; standard Wan inference is 8.19 GB. Separate system RAM needed.",
+        "noteRu": "DiffSynth-Studio: 8 ГБ VRAM с выгрузкой на диск; стандартный Wan — 8,19 ГБ. Системная RAM отдельно.",
+        "source": "https://github.com/modelscope/DiffSynth-Studio/blob/main/docs/en/Model_Details/Wan.md"
+      }
+    }
   },
   {
     "id": "wan2.2-5b",
@@ -1276,7 +1638,16 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "memoryProfiles": {
+      "vram": {
+        "gb": 8,
+        "evidence": "documented",
+        "note": "ComfyUI native offloading workflow is described as fitting 8 GB VRAM; may require ComfyUI-specific checkpoint layout and additional system RAM.",
+        "noteRu": "ComfyUI описывает запуск на 8 ГБ VRAM с родной выгрузкой; могут потребоваться файлы в формате ComfyUI и дополнительная RAM.",
+        "source": "https://docs.comfy.org/tutorials/video/wan/wan2_2"
+      }
+    }
   },
   {
     "id": "sana-video-2.5",
@@ -2201,5 +2572,268 @@
     "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
     "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
     "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+    "id": "fastmetal-1.3b-qad",
+    "name": "FastMetal 1.3B QAD INT8",
+    "source": "FastVideo/FastMetal-1.3B-QAD",
+    "memory": 16,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors / MLX",
+    "runtime": "FastVideo MLX",
+    "use": "Text-to-video generation on Apple Silicon; 3-step DMD, INT8 DiT and TAEHV decode. See runtime instructions for auxiliary components.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "hardware": "Apple Silicon unified memory",
+    "year": 2026,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 16,
+        "evidence": "documented",
+        "note": "FastVideo release matrix: 480×832, 81 frames, validated on M4 Max; 16 GB+ tier, not a guarantee for every M-series device.",
+        "noteRu": "Матрица FastVideo: 480×832, 81 кадр, проверено на M4 Max; заявлено 16 ГБ+, не гарантия для всех чипов Apple.",
+        "source": "https://github.com/hao-ai-lab/FastVideo/blob/main/docs/inference/support_matrix.md"
+      }
+    },
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+  },
+  {
+    "id": "fastmetal-5b-qad",
+    "name": "FastMetal 5B QAD INT8",
+    "source": "FastVideo/FastMetal-5B-QAD",
+    "memory": 16,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors / MLX",
+    "runtime": "FastVideo MLX",
+    "use": "Text-to-video generation on Apple Silicon; 3-step DMD, INT8 DiT and TAEHV decode. See runtime instructions for auxiliary components.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "hardware": "Apple Silicon unified memory",
+    "year": 2026,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 16,
+        "evidence": "documented",
+        "note": "FastVideo release matrix: 480p / 720p, 81 frames, validated on M4 Max; 16 GB+ tier, not a guarantee for every M-series device.",
+        "noteRu": "Матрица FastVideo: 480p / 720p, 81 кадр, проверено на M4 Max; заявлено 16 ГБ+, не гарантия для всех чипов Apple.",
+        "source": "https://github.com/hao-ai-lab/FastVideo/blob/main/docs/inference/support_matrix.md"
+      }
+    },
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+  },
+  {
+    "id": "cogvideox-2b",
+    "name": "CogVideoX 2B",
+    "source": "zai-org/CogVideoX-2b",
+    "memory": 32,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / CUDA",
+    "use": "Text-to-video, 720×480, 49 frames. Low-VRAM mode uses model/CPU offloading and VAE slicing/tiling.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "hardware": "NVIDIA GPU + system RAM",
+    "year": 2024,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "vram": {
+        "gb": 4,
+        "evidence": "documented",
+        "note": "FP16 Diffusers reports 4 GB VRAM (INT8 3.6 GB) with all low-memory options; separate system RAM needed; hardware-dependent.",
+        "noteRu": "Diffusers FP16: 4 ГБ VRAM (INT8 — 3,6 ГБ) при включении всех оптимизаций; отдельно нужна системная RAM.",
+        "source": "https://huggingface.co/zai-org/CogVideoX-2b"
+      }
+    },
+    "licensePolicy": "permissive",
+    "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+  },
+  {
+    "id": "stable-video-diffusion-i2v",
+    "name": "Stable Video Diffusion I2V",
+    "source": "stabilityai/stable-video-diffusion-img2vid",
+    "memory": 8,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / community VideoAi (MPS or CPU offload)",
+    "use": "Animate a still image; 14 frames per clip. Very slow experimental low-memory preset, not text-to-video.",
+    "license": "stable-video-diffusion-community",
+    "mirror": false,
+    "hardware": "Apple unified memory (experimental)",
+    "year": 2023,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 8,
+        "evidence": "experimental",
+        "note": "Third-party VideoAi reports an 8 GB Mac sequential-offload preset; 14 frames, about 2.3 s at 6 fps and slow generation. Not independently tested.",
+        "noteRu": "Сообщество VideoAi описывает режим для Mac 8 ГБ с последовательной выгрузкой; 14 кадров, около 2,3 с при 6 fps, медленный рендер. Не проверено нами.",
+        "source": "https://github.com/lukaphp/VideoAi"
+      }
+    },
+    "licensePolicy": "unverified-terms",
+    "licensePage": "https://stability.ai/license",
+    "licenseNote": "Custom community license and usage conditions; keep upstream only until exact redistribution terms are reviewed.",
+    "licenseNoteRu": "Особые условия лицензии Stability AI; только оригинальный источник до проверки точных условий распространения."
+  },
+  {
+    "id": "ltx-2.3-mlx-q4",
+    "name": "LTX 2.3 MLX Q4",
+    "source": "dgrauet/ltx-2.3-mlx-q4",
+    "memory": 16,
+    "tasks": [
+      "video_out",
+      "audio_out"
+    ],
+    "format": "Safetensors / MLX",
+    "runtime": "Community ollamadiffuser / LTX MLX",
+    "use": "Distilled low-memory text-to-video with synchronized audio; community quantization.",
+    "license": "ltx-2-community-license-agreement",
+    "mirror": false,
+    "hardware": "Apple unified memory (experimental)",
+    "year": 2026,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 16,
+        "evidence": "experimental",
+        "note": "Community ollamadiffuser lists a 16 GB+ distilled low-RAM recipe; resolution/length constrained. Not independently tested.",
+        "noteRu": "Сообщество ollamadiffuser указывает 16 ГБ+ для distilled low-RAM; ограничения разрешения и длительности. Не проверено нами.",
+        "source": "https://github.com/LocalKinAI/ollamadiffuser"
+      }
+    },
+    "licensePolicy": "recipient-conditions",
+    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2",
+    "licenseNote": "Source retains LTX community terms; recipient conditions cannot be enforced by an anonymous mirror.",
+    "licenseNoteRu": "Действуют условия LTX; анонимное зеркало не обеспечивает обязательные условия для получателя."
+  },
+  {
+    "id": "framepack-i2v",
+    "name": "FramePack I2V",
+    "source": "lllyasviel/FramePackI2V_HY",
+    "memory": 32,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "FramePack / CUDA",
+    "use": "Image-to-video and longer autoregressive video; requires upstream runtime and auxiliary encoder/decoder weights.",
+    "license": "unverified",
+    "mirror": false,
+    "hardware": "NVIDIA GPU + system RAM",
+    "year": 2025,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "vram": {
+        "gb": 6,
+        "evidence": "documented",
+        "note": "FramePack author reports 6 GB VRAM on NVIDIA RTX 30/40/50 series with offloading; system RAM is separate and not specified.",
+        "noteRu": "Автор FramePack указывает 6 ГБ VRAM на NVIDIA RTX 30/40/50 с выгрузкой; объём системной RAM отдельно не указан.",
+        "source": "https://github.com/lllyasviel/FramePack"
+      }
+    },
+    "licensePolicy": "unverified-terms",
+    "licensePage": "https://huggingface.co/lllyasviel/FramePackI2V_HY",
+    "licenseNote": "No explicit weight license verified in the checkpoint repository. The software license alone cannot authorize redistribution of the weights.",
+    "licenseNoteRu": "Явная лицензия весов не подтверждена; лицензии кода недостаточно для зеркалирования весов."
+  },
+  {
+    "id": "longcat-video",
+    "name": "LongCat-Video",
+    "source": "meituan-longcat/LongCat-Video",
+    "memory": 96,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "LongCat-Video / CUDA",
+    "use": "Foundational text/image-to-video and continuation; also supplies shared components required by Avatar 1.6. High-end GPU runtime; exact minimum not verified.",
+    "license": "mit",
+    "mirror": true,
+    "hardware": "High-end NVIDIA GPU(s)",
+    "year": 2025,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/meituan-longcat/LongCat-Video",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE"
+  },
+  {
+    "id": "longcat-video-avatar-1.6",
+    "name": "LongCat-Video-Avatar 1.6",
+    "source": "meituan-longcat/LongCat-Video-Avatar-1.6",
+    "memory": 96,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors / ONNX",
+    "runtime": "LongCat-Video / CUDA",
+    "use": "Audio-driven single- and multi-character video and lip-sync, including continuation. BF16 and optional INT8 DiT, two LoRAs. Requires the shared LongCat-Video package; no verified small-memory profile.",
+    "license": "mit",
+    "mirror": true,
+    "hardware": "High-end NVIDIA GPU(s)",
+    "year": 2026,
+    "licenseReviewed": "2026-12-21",
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE",
+    "dependencies": [
+      "longcat-video"
+    ]
+  },
+  {
+    "id": "longcat-video-avatar-1.6-mlx",
+    "name": "LongCat-Video-Avatar 1.6 MLX BF16",
+    "source": "fedeinfe/LongCat-Video-Avatar-1.6-MLX-bf16",
+    "memory": 64,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors / MLX",
+    "runtime": "Community longcat-avatar-mlx (1.6 branch)",
+    "use": "Audio + portrait to a talking or singing video; converted Apple Silicon checkpoint. See model card for the exact fork and runtime.",
+    "license": "mit",
+    "mirror": true,
+    "hardware": "Apple Silicon unified memory",
+    "year": 2026,
+    "licenseReviewed": "2026-12-21",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 64,
+        "evidence": "experimental",
+        "note": "Converter reports M5 Max 64 GB: 47 GB peak for a 480p segment, 56 GB at 1120×832; 8 min per 3.7 s at 480p. Community port, not tested here.",
+        "noteRu": "Автор конвертации: M5 Max 64 ГБ, пик 47 ГБ для 480p и 56 ГБ для 1120×832; около 8 мин на 3,7 с при 480p. Сторонний порт, нами не проверен.",
+        "source": "https://huggingface.co/fedeinfe/LongCat-Video-Avatar-1.6-MLX-bf16"
+      }
+    },
+    "licensePolicy": "permissive",
+    "licensePage": "https://huggingface.co/fedeinfe/LongCat-Video-Avatar-1.6-MLX-bf16",
+    "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE",
+    "licenseSource": "meituan-longcat/LongCat-Video-Avatar-1.6"
   }
 ]
