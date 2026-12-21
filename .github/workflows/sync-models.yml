@@ -8,17 +8,35 @@ on:
     paths:
       - models.json
       - scripts/sync.py
+      - scripts/release.py
       - .github/workflows/sync-models.yml
 permissions:
-  contents: write
-  packages: write
+  contents: read
 concurrency:
   group: model-registry-sync
   cancel-in-progress: false
 jobs:
-  sync:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      models: ${{ steps.plan.outputs.models }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: |
+          python -c 'import json; print("models="+json.dumps([m["id"] for m in json.load(open("models.json")) if m["mirror"]], separators=(",",":")))' >> "$GITHUB_OUTPUT"
+  mirror:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    permissions:
+      contents: read
+      packages: write
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        model: ${{ fromJSON(needs.plan.outputs.models) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,12 +45,35 @@ jobs:
       - uses: oras-project/setup-oras@v1
         with:
           version: 1.2.3
-      - run: pip install 'huggingface_hub>=0.27,<2'
+      - run: pip install 'huggingface_hub>=0.27,<2' 'requests>=2.32,<3'
       - name: Authenticate to GHCR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: printf '%s' "$GH_TOKEN" | oras login ghcr.io -u "${{ github.actor }}" --password-stdin
-      - name: Mirror models and publish release notes
+      - name: Mirror single model
+        env:
+          MODEL: ${{ matrix.model }}
+        run: python scripts/sync.py --model "$MODEL"
+      - name: Publish model status
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: status-${{ matrix.model }}
+          path: status.json
+          if-no-files-found: warn
+  release:
+    if: always() && needs.plan.result == 'success'
+    needs: [plan, mirror]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: status-*
+          path: results
+      - run: python scripts/release.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/sync.py

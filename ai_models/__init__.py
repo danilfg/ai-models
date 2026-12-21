@@ -1,40 +1,120 @@
+"""Public AI Models Hub downloader."""
 import argparse
 import hashlib
+import json
 import pathlib
+import re
+import shutil
 import subprocess
+import tempfile
+from importlib.resources import files
 
-IDS = ("qwen3-1.7b-q8-0","qwen2.5-coder-1.5b-instruct-q8-0","whisper-base-multilingual","qwen2.5-vl-3b-instruct-q4-k-m","qwen2.5-1.5b-instruct-q4-k-m","qwen2.5-coder-7b-q4-k-m","qwen2.5-7b-q4-k-m","qwen3-4b-q4-k-m","qwen3-8b-q4-k-m","whisper-tiny","whisper-small","whisper-medium","whisper-large-v3-turbo","qwen3-0.6b","qwen3-14b","qwen3-32b","qwen3-30b-a3b")
+MODELS = json.loads(files("ai_models").joinpath("models.json").read_text())
+IDS = tuple(m["id"] for m in MODELS)
 REGISTRY = "ghcr.io/danilfg/ai-models"
 
+def target(root, name):
+    p = pathlib.PurePosixPath(name)
+    if not name or p.is_absolute() or "\\" in name or ".." in p.parts or name == ".":
+        raise ValueError("Unsafe path in manifest")
+    dest = (root / name).resolve()
+    if not dest.is_relative_to(root.resolve()):
+        raise ValueError("Path escapes destination")
+    return dest
+
+def run(*args):
+    return subprocess.check_output(args, text=True).strip()
+
+def hash_file(path):
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(8*1024**2), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
 def pull(model, output=None, version="latest"):
-    if model not in IDS:
+    entry = next((m for m in MODELS if m["id"] == model), None)
+    if not entry:
         raise ValueError("Unknown model ID")
+    if not entry["mirror"]:
+        raise ValueError("Upstream only: https://huggingface.co/" + entry["source"])
+    if not re.fullmatch(r"(?:[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,127}|sha256:[a-f0-9]{64})", version):
+        raise ValueError("Invalid version")
     out = pathlib.Path(output or f"models/{model}").resolve()
     out.mkdir(parents=True, exist_ok=True)
-    ref = f"{REGISTRY}/{model}" + ("@" if version.startswith("sha256:") else ":") + version
-    subprocess.run(["oras", "pull", ref, "-o", str(out)], check=True)
-    for line in (out / "SHA256SUMS").read_text().splitlines():
-        expected, filename = line.split("  ", 1)
-        if pathlib.Path(filename).name != filename:
-            raise ValueError("Unsafe manifest path")
-        h = hashlib.sha256()
-        with (out / filename).open("rb") as f:
-            for chunk in iter(lambda: f.read(1024*1024), b""):
-                h.update(chunk)
-        if h.hexdigest() != expected:
-            raise ValueError(f"Checksum mismatch: {filename}")
+    base = f"{REGISTRY}/{model}"
+    ref = base + ("@" if version.startswith("sha256:") else ":") + version
+    # Resolve mutable tag before downloading, preventing cross-version races.
+    desc = json.loads(run("oras","manifest","fetch","--descriptor",ref))
+    ref = base + "@" + desc["digest"]
+    manifest = json.loads(run("oras","manifest","fetch",ref))
+    if manifest.get("artifactType") != "application/vnd.ai-models.model.v2":
+        # Existing v1 packages retain the direct ORAS pull interface.
+        with tempfile.TemporaryDirectory(dir=out) as tmp:
+            root = pathlib.Path(tmp)
+            subprocess.run(["oras","pull",ref,"-o",tmp],check=True)
+            for line in (root/"SHA256SUMS").read_text().splitlines():
+                expected, name = line.split("  ",1)
+                src = target(root,name)
+                if hash_file(src)!=expected:
+                    raise ValueError("Checksum mismatch: "+name)
+            for src in root.rglob("*"):
+                if src.is_file():
+                    dest = target(out,str(src.relative_to(root)))
+                    dest.parent.mkdir(parents=True,exist_ok=True)
+                    src.replace(dest)
+        return out
+    by_digest = {layer["digest"]:layer for layer in manifest["layers"]}
+    meta = next(layer for layer in manifest["layers"] if layer["mediaType"]=="application/vnd.ai-models.provenance.v2+json")
+    with tempfile.TemporaryDirectory(dir=out) as tmp:
+        temp = pathlib.Path(tmp)
+        local = temp/"provenance.json"
+        subprocess.run(["oras","blob","fetch",base+"@"+meta["digest"],"-o",str(local)],check=True)
+        if "sha256:"+hash_file(local)!=meta["digest"]:
+            raise ValueError("Provenance checksum mismatch")
+        provenance = json.loads(local.read_text())
+        if provenance["model"]!=model:
+            raise ValueError("Unexpected model in manifest")
+        for name, info in provenance["files"].items():
+            dest=target(out,name)
+            if dest.is_file() and dest.stat().st_size==info["size"] and hash_file(dest)==info["sha256"]:
+                continue
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            partial=temp/"file"
+            with partial.open("wb") as file:
+                for part in info["parts"]:
+                    if part["digest"] not in by_digest or by_digest[part["digest"]]["size"]!=part["size"]:
+                        raise ValueError("Invalid part descriptor")
+                    chunk=temp/"part"
+                    subprocess.run(["oras","blob","fetch",base+"@"+part["digest"],"-o",str(chunk)],check=True)
+                    if chunk.stat().st_size!=part["size"] or "sha256:"+hash_file(chunk)!=part["digest"]:
+                        raise ValueError("Part checksum mismatch")
+                    with chunk.open("rb") as data:
+                        shutil.copyfileobj(data,file,8*1024**2)
+                    chunk.unlink()
+            if partial.stat().st_size!=info["size"] or hash_file(partial)!=info["sha256"]:
+                raise ValueError("File checksum mismatch: "+name)
+            partial.replace(dest)
+        local.replace(out/"provenance.json")
     return out
 
 def main():
     parser = argparse.ArgumentParser(description="AI Models Hub OCI client")
     sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("list")
+    ls = sub.add_parser("list")
+    ls.add_argument("--ram", type=int)
+    ls.add_argument("--task")
+    ls.add_argument("--json", action="store_true")
     p = sub.add_parser("pull")
     p.add_argument("model", choices=IDS)
     p.add_argument("--output")
     p.add_argument("--version", default="latest")
     args = parser.parse_args()
-    if args.command == "list":
-        print("\n".join(IDS))
+    if args.command=="list":
+        results=[m for m in MODELS if (not args.ram or m["memory"]<=args.ram) and (not args.task or args.task in m["tasks"])]
+        print(json.dumps(results,indent=2) if args.json else "\n".join(f"{m['id']}  |  {m['memory']} GB  |  {m['format']}  |  {'mirror eligible' if m['mirror'] else 'upstream only'}" for m in results))
     else:
-        print(pull(args.model, args.output, args.version))
+        print(pull(args.model,args.output,args.version))
+
+if __name__=="__main__":
+    main()

@@ -1,0 +1,85 @@
+{
+  "checked": "2026-12-20",
+  "models": {
+    "qwen3-1.7b-q8-0": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen3-1.7b-q8-0@sha256:971cc09876693a7549c5ee02e00a1879284f0bf6565d59600ccc20d2fd453d76",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen2.5-coder-1.5b-instruct-q8-0": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen2.5-coder-1.5b-instruct-q8-0@sha256:31c85f001c4c1baf8cfb976a6376951f1853851a77c97a2d536da7f5a4731651",
+      "state": "mirrored",
+      "public": null
+    },
+    "whisper-base-multilingual": {
+      "ref": "ghcr.io/danilfg/ai-models/whisper-base-multilingual@sha256:5e8cdadb26030e8aaf23081af0897aa267b4912a74bf65bf6f350df9a5a61821",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen2.5-vl-3b-instruct-q4-k-m": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen2.5-vl-3b-instruct-q4-k-m@sha256:bf9677d30b646f74f404c9200f2ac2b7e34dda279bf380761b66cab80a370d87",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen2.5-1.5b-instruct-q4-k-m": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen2.5-1.5b-instruct-q4-k-m@sha256:c38e261d323cf1a999ce29b3932b433522f8ebe43016a331655f9daa2fa58b90",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen2.5-coder-7b-q4-k-m": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen2.5-coder-7b-q4-k-m@sha256:1e3545ac512577434d0d073e2d2ce9cd792aca2adcd90c8f40e152ba9ea85207",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen2.5-7b-q4-k-m": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen2.5-7b-q4-k-m@sha256:e68ef51914ff029935396fc16533ec62c83312d608306bffecdcbef52dc6f56e",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen3-4b-q4-k-m": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen3-4b-q4-k-m@sha256:baa5d1fa89a1f2d87ed65f2e6e40857b7c16d608dc8dbcb8c9636a82ce5e9b12",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen3-8b-q4-k-m": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen3-8b-q4-k-m@sha256:0881156549fd987c79ca68394d476fad851e56d1b7c6a249b98fd5564d881235",
+      "state": "mirrored",
+      "public": null
+    },
+    "whisper-tiny": {
+      "ref": "ghcr.io/danilfg/ai-models/whisper-tiny@sha256:4f37a1e256f052951dfba4cb738f22bdd5eb48d2ac22d8efff11264691cd6303",
+      "state": "mirrored",
+      "public": null
+    },
+    "whisper-small": {
+      "ref": "ghcr.io/danilfg/ai-models/whisper-small@sha256:0e8f8cd2337422f3e8c7b4fe9a3dbc2f6152aec418b544d6753158b82369ba61",
+      "state": "mirrored",
+      "public": null
+    },
+    "whisper-medium": {
+      "ref": "ghcr.io/danilfg/ai-models/whisper-medium@sha256:26236401b235aec5778126d4fd756fb77ae0a9d13cb7b93d85ef6fda883305eb",
+      "state": "mirrored",
+      "public": null
+    },
+    "whisper-large-v3-turbo": {
+      "ref": "ghcr.io/danilfg/ai-models/whisper-large-v3-turbo@sha256:8bedb40b8a20e8a433b8f529b4d9267061e1c77fa228b642c64d2348c6181ba3",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen3-14b": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen3-14b@sha256:a0644ac3e5e5186eeb6c2b79c43c52918480dda888cf11cec849536e65df7627",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen3-32b": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen3-32b@sha256:63fa5a66f758f89721222e766b1db0719eec2fee0970cbab1e3de2c4516c5cb1",
+      "state": "mirrored",
+      "public": null
+    },
+    "qwen3-30b-a3b": {
+      "ref": "ghcr.io/danilfg/ai-models/qwen3-30b-a3b@sha256:67ee0baa3c7f918a60faf40a8a8fa2751a787d3222f26739d426385250b553a8",
+      "state": "mirrored",
+      "public": null
+    }
+  }
+}

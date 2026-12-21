@@ -1,0 +1,20 @@
+{
+  "text": "Text & reasoning",
+  "code": "Coding",
+  "translate": "Translation",
+  "image_in": "Image analysis",
+  "image_out": "Image generation",
+  "image_edit": "Image editing",
+  "video_in": "Video analysis",
+  "video_out": "Video generation",
+  "audio_in": "Audio analysis",
+  "audio_out": "Audio generation",
+  "speech_in": "Speech recognition",
+  "speech_out": "Voice synthesis",
+  "music_in": "Music analysis",
+  "music_out": "Music generation",
+  "web": "Browser & web agents",
+  "scrape": "Data extraction & parsing",
+  "search": "Search, embeddings & reranking",
+  "ocr": "OCR & documents"
+}

@@ -1,0 +1,1411 @@
+[
+  {
+    "id": "qwen3-1.7b-q8-0",
+    "name": "Qwen3-1.7B Q8_0",
+    "source": "Qwen/Qwen3-1.7B-GGUF",
+    "files": [
+      "Qwen3-1.7B-Q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "1.83 GB",
+    "ram": "8 GB recommended",
+    "runtime": "llama.cpp",
+    "use": "A general-purpose multilingual language model for text generation, question answering, reasoning, summarization, translation, information extraction, conversational assistants and instruction following. Supports thinking and non-thinking modes; output quality depends on the task and runtime configuration.",
+    "memory": 8,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025,
+    "legacy": true
+  },
+  {
+    "id": "qwen2.5-coder-1.5b-instruct-q8-0",
+    "name": "Qwen2.5-Coder-1.5B-Instruct Q8_0",
+    "source": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-coder-1.5b-instruct-q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "1.89 GB",
+    "ram": "8 GB recommended",
+    "runtime": "llama.cpp",
+    "use": "Code generation, explanation, unit test drafts, debugging and refactoring. Review generated code before execution.",
+    "memory": 8,
+    "tasks": [
+      "code"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2024,
+    "legacy": true
+  },
+  {
+    "id": "whisper-base-multilingual",
+    "name": "Whisper Base Multilingual",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-base.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "148 MB",
+    "ram": "2 GB recommended",
+    "runtime": "whisper.cpp",
+    "use": "Offline speech transcription, captions, voice notes and multilingual speech-to-English translation. Accuracy varies with noise and language.",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "GGML",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2023,
+    "legacy": true
+  },
+  {
+    "id": "qwen2.5-vl-3b-instruct-q4-k-m",
+    "name": "Qwen2.5-VL-3B-Instruct Q4_K_M",
+    "source": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
+    "files": [
+      "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+      "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/resolve/main/LICENSE",
+    "size": "2.78 GB",
+    "ram": "8 GB minimum planning target; 16 GB recommended",
+    "runtime": "llama.cpp (multimodal)",
+    "use": "Image descriptions, visual question answering, OCR and document/image extraction. Not reliable for medical or safety-critical image interpretation.",
+    "memory": 8,
+    "tasks": [
+      "image_in",
+      "ocr",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2024,
+    "legacy": true
+  },
+  {
+    "id": "qwen2.5-1.5b-instruct-q4-k-m",
+    "name": "Qwen2.5-1.5B-Instruct Q4_K_M",
+    "source": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "1.12 GB",
+    "ram": "4–8 GB recommended",
+    "runtime": "llama.cpp",
+    "use": "Draft translation, multilingual rewriting and summarization. General instruction model; verify translations with a qualified reviewer for important documents.",
+    "memory": 8,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2024,
+    "legacy": true
+  },
+  {
+    "id": "qwen2.5-coder-7b-q4-k-m",
+    "name": "Qwen2.5-Coder-7B-Instruct Q4_K_M",
+    "source": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-coder-7b-instruct-q4_k_m.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Code generation and analysis",
+    "memory": 8,
+    "tasks": [
+      "code"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2024,
+    "legacy": true
+  },
+  {
+    "id": "qwen2.5-7b-q4-k-m",
+    "name": "Qwen2.5-7B-Instruct Q4_K_M",
+    "source": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "files": [
+      "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+      "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "4.68 GB",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Multilingual text generation and reasoning",
+    "memory": 8,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2024,
+    "legacy": true
+  },
+  {
+    "id": "qwen3-4b-q4-k-m",
+    "name": "Qwen3-4B Q4_K_M",
+    "source": "Qwen/Qwen3-4B-GGUF",
+    "files": [
+      "Qwen3-4B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Multilingual text generation and reasoning",
+    "memory": 8,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025,
+    "legacy": true
+  },
+  {
+    "id": "qwen3-8b-q4-k-m",
+    "name": "Qwen3-8B Q4_K_M",
+    "source": "Qwen/Qwen3-8B-GGUF",
+    "files": [
+      "Qwen3-8B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "16 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Multilingual text generation and reasoning",
+    "memory": 16,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025,
+    "legacy": true
+  },
+  {
+    "id": "whisper-tiny",
+    "name": "Whisper Tiny",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-tiny.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "GGML",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2023,
+    "legacy": true
+  },
+  {
+    "id": "whisper-small",
+    "name": "Whisper Small",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-small.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "GGML",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2023,
+    "legacy": true
+  },
+  {
+    "id": "whisper-medium",
+    "name": "Whisper Medium",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-medium.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "GGML",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2023,
+    "legacy": true
+  },
+  {
+    "id": "whisper-large-v3-turbo",
+    "name": "Whisper Large V3 Turbo",
+    "source": "ggerganov/whisper.cpp",
+    "files": [
+      "ggml-large-v3-turbo.bin"
+    ],
+    "license": "mit",
+    "licenseUrl": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "whisper.cpp",
+    "use": "Speech recognition",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "GGML",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2023,
+    "legacy": true
+  },
+  {
+    "id": "qwen3-0.6b",
+    "name": "Qwen3-0.6B Q8_0",
+    "source": "Qwen/Qwen3-0.6B-GGUF",
+    "files": [
+      "Qwen3-0.6B-Q8_0.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "8 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "Compact multilingual assistant for basic text tasks.",
+    "memory": 8,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025
+  },
+  {
+    "id": "qwen3-14b",
+    "name": "Qwen3-14B",
+    "source": "Qwen/Qwen3-14B-GGUF",
+    "files": [
+      "Qwen3-14B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "16 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "memory": 16,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025,
+    "legacy": true
+  },
+  {
+    "id": "qwen3-32b",
+    "name": "Qwen3-32B",
+    "source": "Qwen/Qwen3-32B-GGUF",
+    "files": [
+      "Qwen3-32B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "32 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "memory": 32,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025,
+    "legacy": true
+  },
+  {
+    "id": "qwen3-30b-a3b",
+    "name": "Qwen3-30B-A3B",
+    "source": "Qwen/Qwen3-30B-A3B-GGUF",
+    "files": [
+      "Qwen3-30B-A3B-Q4_K_M.gguf"
+    ],
+    "license": "apache-2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "size": "See upstream",
+    "ram": "32 GB planning estimate",
+    "runtime": "llama.cpp",
+    "use": "General",
+    "memory": 32,
+    "tasks": [
+      "text",
+      "translate",
+      "scrape"
+    ],
+    "format": "GGUF",
+    "mirror": true,
+    "hardware": "RAM / unified memory",
+    "year": 2025,
+    "legacy": true
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B Q4_K_M",
+    "source": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "memory": 64,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "ocr",
+      "scrape",
+      "web"
+    ],
+    "format": "GGUF",
+    "runtime": "llama.cpp (current build)",
+    "use": "Newest multimodal MoE; requires a build supporting qwen4_moe; browser tools are external.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "RAM / unified memory",
+    "files": [
+      "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+      "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+      "mmproj-Qwen4-35B-A3B-Q8_0.gguf"
+    ],
+    "licenseSource": "Qwen/Qwen4-35B-A3B",
+    "size": "~33.5 GB",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3.8-27b",
+    "name": "Qwen3.8-27B",
+    "source": "Qwen/Qwen3.8-27B",
+    "memory": 96,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "scrape",
+      "web"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Multimodal reasoning, coding and tool use.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3.5-4b",
+    "name": "Qwen3.5-4B Q4_K_M",
+    "source": "ggml-org/Qwen3.5-4B-GGUF",
+    "memory": 8,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "scrape",
+      "ocr"
+    ],
+    "format": "GGUF",
+    "runtime": "llama.cpp (current build)",
+    "use": "Efficient multimodal reasoning.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "RAM / unified memory",
+    "files": [
+      "Qwen3.5-4B-Q4_K_M.gguf",
+      "mmproj-Qwen3.5-4B-Q8_0.gguf"
+    ],
+    "licenseSource": "Qwen/Qwen3.5-4B",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3.5-9b",
+    "name": "Qwen3.5-9B",
+    "source": "Qwen/Qwen3.5-9B",
+    "memory": 32,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "video_in",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Multimodal reasoning and long context; full-precision checkpoint.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3.5-27b",
+    "name": "Qwen3.5-27B",
+    "source": "Qwen/Qwen3.5-27B",
+    "memory": 96,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "video_in",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Multimodal reasoning and long context; full-precision checkpoint.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3.5-122b-a10b",
+    "name": "Qwen3.5-122B-A10B",
+    "source": "Qwen/Qwen3.5-122B-A10B",
+    "memory": 288,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "video_in",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Multimodal reasoning and long context; full-precision checkpoint.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-coder-next",
+    "name": "Qwen3-Coder-Next Q4_K_M",
+    "source": "Qwen/Qwen3-Coder-Next-GGUF",
+    "memory": 96,
+    "tasks": [
+      "code",
+      "text",
+      "web"
+    ],
+    "format": "GGUF",
+    "runtime": "llama.cpp (current build)",
+    "use": "80B MoE for agentic software engineering; tools must be supplied by a host.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "RAM / unified memory",
+    "files": [
+      "Qwen3-Coder-Next-Q4_K_M.gguf"
+    ],
+    "size": "48.4 GB",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-coder-30b",
+    "name": "Qwen3-Coder-30B-A3B Instruct",
+    "source": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+    "memory": 96,
+    "tasks": [
+      "code",
+      "text",
+      "web"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Code and software agents; full-precision.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "devstral-small-2",
+    "name": "Devstral Small 2 24B",
+    "source": "mistralai/Devstral-Small-2-24B-Instruct-2512",
+    "memory": 96,
+    "tasks": [
+      "code",
+      "text",
+      "web"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Repository-level software engineering.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "gemma-4-12b",
+    "name": "Gemma 4 12B IT",
+    "source": "google/gemma-4-12B-it",
+    "memory": 32,
+    "tasks": [
+      "text",
+      "image_in",
+      "translate",
+      "code"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Multimodal instruction following.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "minicpm-v-4.6",
+    "name": "MiniCPM-V 4.6",
+    "source": "openbmb/MiniCPM-V-4.6",
+    "memory": 8,
+    "tasks": [
+      "image_in",
+      "video_in",
+      "ocr",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Compact visual understanding and OCR.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "muse-glimmer",
+    "name": "Muse Glimmer 1.5 30B GGUF",
+    "source": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+    "memory": 64,
+    "tasks": [
+      "text",
+      "code",
+      "translate"
+    ],
+    "format": "GGUF",
+    "runtime": "llama.cpp (current build)",
+    "use": "General reasoning and coding.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "RAM / unified memory",
+    "quant": "Q4_K_M",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "molmo3-4b",
+    "name": "Molmo3 4B",
+    "source": "allenai/Molmo3-4B",
+    "memory": 16,
+    "tasks": [
+      "image_in",
+      "video_in",
+      "ocr",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Visual understanding, video and spatial reasoning.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "molmo3-8b",
+    "name": "Molmo3 8B",
+    "source": "allenai/Molmo3-8B",
+    "memory": 32,
+    "tasks": [
+      "image_in",
+      "video_in",
+      "ocr",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Visual understanding, video and spatial reasoning.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "molmoweb2-2b",
+    "name": "MolmoWeb2 2B",
+    "source": "allenai/molmoweb2_2B",
+    "memory": 8,
+    "tasks": [
+      "web",
+      "scrape",
+      "image_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Browser UI navigation; requires a browser controller.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "molmoweb2-4b",
+    "name": "MolmoWeb2 4B",
+    "source": "allenai/molmoweb2_4B",
+    "memory": 16,
+    "tasks": [
+      "web",
+      "scrape",
+      "image_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Browser UI navigation; requires a browser controller.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "cohere-transcribe-2-nano",
+    "name": "Cohere Transcribe 2 Nano",
+    "source": "CohereLabs/cohere-transcribe-2.0-nano",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "450M speech recognizer with word timestamps.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "cohere-transcribe-2",
+    "name": "Cohere Transcribe 2",
+    "source": "CohereLabs/cohere-transcribe-2.0",
+    "memory": 16,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Multilingual speech transcription and alignment.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-asr-0.6b",
+    "name": "Qwen3 ASR 0.6B",
+    "source": "Qwen/Qwen3-ASR-0.6B",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "qwen-asr",
+    "use": "Multilingual recognition and language identification.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-asr-1.7b",
+    "name": "Qwen3 ASR 1.7B",
+    "source": "Qwen/Qwen3-ASR-1.7B",
+    "memory": 8,
+    "tasks": [
+      "speech_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "qwen-asr",
+    "use": "Multilingual recognition and language identification.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-tts-0.6b",
+    "name": "Qwen3 TTS 0.6B",
+    "source": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+    "memory": 8,
+    "tasks": [
+      "speech_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "qwen-tts",
+    "use": "Multilingual speech synthesis; clone only authorized voices.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "kokoro-82m",
+    "name": "Kokoro 82M",
+    "source": "hexgrad/Kokoro-82M",
+    "memory": 8,
+    "tasks": [
+      "speech_out"
+    ],
+    "format": "PyTorch",
+    "runtime": "Kokoro",
+    "use": "Compact speech synthesis.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "chatterbox",
+    "name": "Chatterbox",
+    "source": "ResembleAI/chatterbox",
+    "memory": 16,
+    "tasks": [
+      "speech_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Chatterbox",
+    "use": "Expressive speech synthesis.",
+    "license": "mit",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/LICENSE"
+  },
+  {
+    "id": "longcat-audiodit2-ar",
+    "name": "LongCat AudioDiT2 AR 2.5B",
+    "source": "meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
+    "memory": 32,
+    "tasks": [
+      "speech_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "LongCat AudioDiT2",
+    "use": "Speech generation; upstream runtime needed.",
+    "license": "mit",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)"
+  },
+  {
+    "id": "longcat-audiodit2-nar",
+    "name": "LongCat AudioDiT2 NAR 3.5B",
+    "source": "meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
+    "memory": 32,
+    "tasks": [
+      "speech_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "LongCat AudioDiT2",
+    "use": "Speech generation; upstream runtime needed.",
+    "license": "mit",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)"
+  },
+  {
+    "id": "qwen2-audio",
+    "name": "Qwen2 Audio 7B Instruct",
+    "source": "Qwen/Qwen2-Audio-7B-Instruct",
+    "memory": 32,
+    "tasks": [
+      "audio_in",
+      "speech_in",
+      "music_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Audio question answering and speech/sound understanding.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2024,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "z-image-turbo",
+    "name": "Z-Image Turbo",
+    "source": "Tongyi-MAI/Z-Image-Turbo",
+    "memory": 32,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / upstream runtime",
+    "use": "Fast photorealistic image generation.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "flux2-klein-4b",
+    "name": "FLUX.2 Klein 4B",
+    "source": "black-forest-labs/FLUX.2-klein-4B",
+    "memory": 32,
+    "tasks": [
+      "image_out",
+      "image_edit"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / upstream runtime",
+    "use": "Image generation and editing.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen-image",
+    "name": "Qwen Image",
+    "source": "Qwen/Qwen-Image",
+    "memory": 96,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / upstream runtime",
+    "use": "Text-to-image generation and typography.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen-image-edit",
+    "name": "Qwen Image Edit",
+    "source": "Qwen/Qwen-Image-Edit",
+    "memory": 96,
+    "tasks": [
+      "image_edit"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / upstream runtime",
+    "use": "Instruction-based image editing.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "wan2.1-1.3b",
+    "name": "Wan 2.1 T2V 1.3B",
+    "source": "Wan-AI/Wan2.1-T2V-1.3B",
+    "memory": 32,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "PyTorch",
+    "runtime": "Wan",
+    "use": "Compact text-to-video; short clips.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "wan2.2-5b",
+    "name": "Wan 2.2 TI2V 5B",
+    "source": "Wan-AI/Wan2.2-TI2V-5B",
+    "memory": 64,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Wan",
+    "use": "Text/image-to-video generation.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "sana-video-2.5",
+    "name": "SANA Video 2.5",
+    "source": "Efficient-Large-Model/SANA-Video_2.5",
+    "memory": 96,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "SANA",
+    "use": "Video synthesis; runtime may need separate dependencies.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "ace-step-1.5",
+    "name": "ACE-Step 1.5",
+    "source": "ACE-Music/Ace-Step1.5",
+    "memory": 32,
+    "tasks": [
+      "music_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "ACE-Step",
+    "use": "Full song synthesis and musical audio.",
+    "license": "mit",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)"
+  },
+  {
+    "id": "ace-step-v1",
+    "name": "ACE-Step v1 3.5B",
+    "source": "ACE-Music/ACE-Step-v1-3.5B",
+    "memory": 32,
+    "tasks": [
+      "music_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers / upstream runtime",
+    "use": "Music generation pipeline.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "index-translate-2b",
+    "name": "Index Translate 2B",
+    "source": "IndexTeam/Index-Translate-2B",
+    "memory": 8,
+    "tasks": [
+      "translate"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Specialized multilingual translation.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-embedding-0.6b",
+    "name": "Qwen3 Embedding 0.6B",
+    "source": "Qwen/Qwen3-Embedding-0.6B",
+    "memory": 8,
+    "tasks": [
+      "search",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers / sentence-transformers",
+    "use": "Semantic vector search and indexing.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-embedding-8b",
+    "name": "Qwen3 Embedding 8B",
+    "source": "Qwen/Qwen3-Embedding-8B",
+    "memory": 32,
+    "tasks": [
+      "search",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers / sentence-transformers",
+    "use": "Semantic vector search and indexing.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-reranker-0.6b",
+    "name": "Qwen3 Reranker 0.6B",
+    "source": "Qwen/Qwen3-Reranker-0.6B",
+    "memory": 8,
+    "tasks": [
+      "search",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers / sentence-transformers",
+    "use": "Relevance ranking for retrieved text.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "qwen3-reranker-8b",
+    "name": "Qwen3 Reranker 8B",
+    "source": "Qwen/Qwen3-Reranker-8B",
+    "memory": 32,
+    "tasks": [
+      "search",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers / sentence-transformers",
+    "use": "Relevance ranking for retrieved text.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "paddleocr-vl",
+    "name": "PaddleOCR-VL",
+    "source": "PaddlePaddle/PaddleOCR-VL",
+    "memory": 8,
+    "tasks": [
+      "ocr",
+      "image_in",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "PaddleOCR",
+    "use": "Structured document parsing and OCR.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "deepseek-ocr",
+    "name": "DeepSeek OCR",
+    "source": "deepseek-ai/DeepSeek-OCR",
+    "memory": 16,
+    "tasks": [
+      "ocr",
+      "image_in",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Document recognition.",
+    "license": "mit",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)"
+  },
+  {
+    "id": "qwen3.8-flash-next",
+    "name": "Qwen3.8 Flash Next",
+    "source": "Qwen/Qwen3.8-Flash-Next",
+    "memory": 96,
+    "tasks": [
+      "text",
+      "code",
+      "image_in",
+      "web"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "qwen-community-1.0",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "devstral-2",
+    "name": "Devstral 2 123B",
+    "source": "mistralai/Devstral-2-123B-Instruct-2512",
+    "memory": 288,
+    "tasks": [
+      "code",
+      "web"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "other",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "flux2-dev",
+    "name": "FLUX.2 dev",
+    "source": "black-forest-labs/FLUX.2-dev",
+    "memory": 96,
+    "tasks": [
+      "image_out",
+      "image_edit"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "flux-non-commercial-license",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "flux3-klein",
+    "name": "FLUX 3 Klein FP8",
+    "source": "unsloth/flux-3-image-klein-FP8",
+    "memory": 32,
+    "tasks": [
+      "image_out",
+      "image_edit"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "flux-kommunity-license",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "ideogram-4.6",
+    "name": "Ideogram 4.6 dev",
+    "source": "ideogram-ai/Ideogram-4.6-dev",
+    "memory": 96,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "ideogram-4-6-non-commercial",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "qwen-image-2.1",
+    "name": "Qwen Image 2.1 Turbo",
+    "source": "Qwen/Qwen-Image-2.1-Turbo",
+    "memory": 64,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "qwen-research",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "ltx-2.5",
+    "name": "LTX 2.5",
+    "source": "Lightricks/LTX-2.5",
+    "memory": 96,
+    "tasks": [
+      "video_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "ltx-2.x-community-license-agreement",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "audio-flamingo-3",
+    "name": "Audio Flamingo 3",
+    "source": "nvidia/audio-flamingo-3",
+    "memory": 32,
+    "tasks": [
+      "audio_in",
+      "music_in",
+      "speech_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "other",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "magenta-realtime-3",
+    "name": "Magenta RealTime 3",
+    "source": "google/magenta-realtime-3",
+    "memory": 32,
+    "tasks": [
+      "music_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "cc-by-4.0",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "hy-mt1.5-1.8b",
+    "name": "HY-MT1.5 1.8B",
+    "source": "tencent/HY-MT1.5-1.8B",
+    "memory": 8,
+    "tasks": [
+      "translate"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "custom",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "hy-mt1.5-7b",
+    "name": "HY-MT1.5 7B",
+    "source": "tencent/HY-MT1.5-7B",
+    "memory": 32,
+    "tasks": [
+      "translate"
+    ],
+    "format": "Safetensors",
+    "runtime": "Upstream runtime",
+    "use": "Upstream checkpoint; see model card for details.",
+    "license": "custom",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  }
+]
