@@ -10,6 +10,20 @@ A public catalog and independent GitHub Container Registry (GHCR) mirror of loca
 
 [Model directory](#all-models-by-primary-task) · [Video production tools](#video-production-tools)
 
+## Use models in Open WebUI (recommended)
+
+**[Download the interface and model downloader](https://danilfg.github.io/ai-models/openwebui.html)** — official Desktop installers for macOS (Intel and Apple Silicon), Windows and Linux.
+
+1. Install and open the original Open WebUI Desktop; select **Get Started** and enable its optional llama.cpp runtime.
+2. On the catalog, select a model and choose **Download & use in Open WebUI**. Download the separate AI Models Hub Model Downloader, choose the model, and click **Download & import into Open WebUI**. If prompted, select the existing folder shown in Desktop Settings → Models.
+3. When verified download and import are complete, quit and reopen Desktop, choose the model in a new chat, and start using it.
+
+The downloader imports compatible GGUF checkpoints from GHCR, including their shards and visual projectors, into the existing Desktop model directory. It does not modify Open WebUI, install a second chat, or require manually launching llama.cpp. Other formats are download-only and need their specific runtime; upstream-only entries remain linked to the publisher. Architecture support and memory requirements still apply.
+
+[Official Desktop source and license](https://github.com/open-webui/desktop) · [Open WebUI license](https://docs.openwebui.com/license/) · [Model Downloader release](https://github.com/danilfg/ai-models/releases/tag/model-downloader-v0.5.0) · [Build status](https://github.com/danilfg/ai-models/actions/workflows/build-downloader.yml)
+
+The independent downloader builds bundle ORAS and are not notarized or publisher-signed. The catalog displays only available downloader assets. Advanced users can install the Python client, install ORAS, and run `ai-models-downloader` or `ai-models import-webui MODEL_ID --models-dir "PATH_TO_OPEN_WEBUI_MODELS"`. The official Desktop license and branding are unchanged.
+
 ## Download weights
 
 Install [ORAS](https://oras.land/docs/installation/) and the Python client:

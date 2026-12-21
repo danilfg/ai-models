@@ -130,6 +130,10 @@ def main():
     p.add_argument("model", choices=IDS)
     p.add_argument("--output")
     p.add_argument("--version", default="latest")
+    imp = sub.add_parser("import-webui", help="Download and import a GGUF checkpoint into Open WebUI Desktop")
+    imp.add_argument("model", choices=IDS)
+    imp.add_argument("--models-dir", help="Existing Desktop Settings > Models folder (auto-detected if possible)")
+    imp.add_argument("--directory", help="Download cache (default: ~/.ai-models/models)")
     tr = sub.add_parser("try", help="Download or reuse a model and open its local chat/transcription interface")
     tr.add_argument("model", choices=IDS)
     pg = sub.add_parser("playground", help="Open the local model download and test dashboard")
@@ -138,6 +142,17 @@ def main():
         command.add_argument("--context", type=int, default=2048, help="Local chat context size (default: 2048)")
         command.add_argument("--no-browser", action="store_true", help="Print the local URL without opening a browser")
     args = parser.parse_args()
+    if args.command == "import-webui":
+        from .openwebui import desktop_model_directory, import_model
+        from .playground import DEFAULT_ROOT
+        try:
+            models_dir = args.models_dir or desktop_model_directory()
+            if not models_dir:
+                raise ValueError("Choose the folder shown in Desktop Settings > Models via --models-dir.")
+            print(import_model(args.model, models_dir, args.directory or DEFAULT_ROOT))
+        except (RuntimeError, ValueError, OSError, subprocess.CalledProcessError) as error:
+            parser.exit(1, str(error) + "\n")
+        return
     if args.command in {"try", "playground"}:
         if not 128 <= args.context <= 131072:
             parser.error("Context must be between 128 and 131072 tokens")

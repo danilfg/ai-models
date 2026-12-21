@@ -10,6 +10,20 @@
 
 [Все модели](#все-модели-по-основному-назначению) · [Видеоинструменты](https://danilfg.github.io/ai-models/tools.html?lang=ru)
 
+## Запуск моделей в Open WebUI (рекомендуемый вариант)
+
+**[Скачать интерфейс и загрузчик моделей](https://danilfg.github.io/ai-models/openwebui.html)** — официальные установщики Desktop для macOS, Windows и Linux; инструкция на английском.
+
+1. Установите оригинальный Open WebUI Desktop, нажмите **Get Started** и включите встроенную опцию llama.cpp.
+2. В каталоге выберите модель, нажмите **Download & use in Open WebUI**. Скачайте отдельный загрузчик AI Models Hub, выберите модель и нажмите **Download & import into Open WebUI**. При необходимости укажите существующую папку из Desktop Settings → Models.
+3. После проверки и импорта полностью перезапустите Desktop, выберите модель в новом чате и начните работу.
+
+Загрузчик импортирует совместимые GGUF из GHCR с частями и визуальными проекторами в существующую папку моделей. Open WebUI не изменяется; отдельно запускать llama.cpp не нужно. Другие форматы можно скачать, но для них требуются собственные среды. Модели upstream-only остаются у автора. Учитывайте совместимость архитектуры и ограничения памяти.
+
+[Лицензия Open WebUI](https://docs.openwebui.com/license/) · [Исходники Desktop](https://github.com/open-webui/desktop) · [Релиз загрузчика](https://github.com/danilfg/ai-models/releases/tag/model-downloader-v0.5.0) · [Статус сборки](https://github.com/danilfg/ai-models/actions/workflows/build-downloader.yml)
+
+Независимые сборки загрузчика включают ORAS, но не нотарифицированы и не подписаны издателем. На странице выводятся только доступные файлы сборки. Альтернативный вариант: установить Python-клиент, ORAS и выполнить `ai-models-downloader` или `ai-models import-webui MODEL_ID --models-dir "PATH_TO_OPEN_WEBUI_MODELS"`.
+
 ## Загрузка весов
 
 Установите [ORAS](https://oras.land/docs/installation/) и Python-клиент:
