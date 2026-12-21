@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 from importlib.resources import files
 
-MODELS = json.loads(files("ai_models").joinpath("models.json").read_text())
-TOOLS = json.loads(files("ai_models").joinpath("tools.json").read_text())
+MODELS = json.loads(files("ai_models").joinpath("models.json").read_text(encoding="utf-8"))
+TOOLS = json.loads(files("ai_models").joinpath("tools.json").read_text(encoding="utf-8"))
 IDS = tuple(m["id"] for m in MODELS)
 REGISTRY = "ghcr.io/danilfg/ai-models"
 
@@ -54,14 +54,14 @@ def pull(model, output=None, version="latest"):
         with tempfile.TemporaryDirectory(dir=out) as tmp:
             root = pathlib.Path(tmp)
             subprocess.run(["oras","pull",ref,"-o",tmp],check=True)
-            for line in (root/"SHA256SUMS").read_text().splitlines():
+            for line in (root/"SHA256SUMS").read_text(encoding="utf-8").splitlines():
                 expected, name = line.split("  ",1)
                 src = target(root,name)
                 if hash_file(src)!=expected:
                     raise ValueError("Checksum mismatch: "+name)
             for src in root.rglob("*"):
                 if src.is_file():
-                    dest = target(out,str(src.relative_to(root)))
+                    dest = target(out,src.relative_to(root).as_posix())
                     dest.parent.mkdir(parents=True,exist_ok=True)
                     src.replace(dest)
         return out
@@ -73,7 +73,7 @@ def pull(model, output=None, version="latest"):
         subprocess.run(["oras","blob","fetch",base+"@"+meta["digest"],"-o",str(local)],check=True)
         if "sha256:"+hash_file(local)!=meta["digest"]:
             raise ValueError("Provenance checksum mismatch")
-        provenance = json.loads(local.read_text())
+        provenance = json.loads(local.read_text(encoding="utf-8"))
         if provenance["model"]!=model:
             raise ValueError("Unexpected model in manifest")
         for name, info in provenance["files"].items():
@@ -130,7 +130,28 @@ def main():
     p.add_argument("model", choices=IDS)
     p.add_argument("--output")
     p.add_argument("--version", default="latest")
+    tr = sub.add_parser("try", help="Download or reuse a model and open its local chat/transcription interface")
+    tr.add_argument("model", choices=IDS)
+    pg = sub.add_parser("playground", help="Open the local model download and test dashboard")
+    for command in (tr, pg):
+        command.add_argument("--directory", help="Model storage directory (default: ~/.ai-models/models)")
+        command.add_argument("--context", type=int, default=2048, help="Local chat context size (default: 2048)")
+        command.add_argument("--no-browser", action="store_true", help="Print the local URL without opening a browser")
     args = parser.parse_args()
+    if args.command in {"try", "playground"}:
+        if not 128 <= args.context <= 131072:
+            parser.error("Context must be between 128 and 131072 tokens")
+        from .playground import try_model, serve
+        try:
+            if args.command == "try":
+                try_model(args.model, args.directory, args.context, not args.no_browser)
+            else:
+                serve(args.directory, args.context, not args.no_browser)
+        except KeyboardInterrupt:
+            pass
+        except (RuntimeError, ValueError, OSError, subprocess.CalledProcessError) as error:
+            parser.exit(1, str(error) + "\n")
+        return
     if args.command=="list":
         kind, limit = next(((k, v) for k, v in (("ram", args.ram), ("vram", args.vram), ("unified", args.unified), ("any", args.memory)) if v is not None), ("any", None))
         if limit is not None and limit <= 0:

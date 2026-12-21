@@ -120,6 +120,34 @@ See the tool catalog for dependency and asset-license qualifications; code licen
 
 The catalog and downloader are generated from `models.json` and `tools.json`. To edit the catalog, update the corresponding manifest and run `python scripts/build_catalog.py`. Model weights keep their original upstream licenses; the repository's software license does not override them.
 
+## Local Playground — download and try a model
+
+**[Open the Playground setup guide](https://danilfg.github.io/ai-models/playground.html)**
+
+Install Python 3.10+ and the local runtimes once. On macOS with Homebrew:
+
+```bash
+brew install oras llama.cpp whisper.cpp
+python -m pip install --upgrade https://github.com/danilfg/ai-models/archive/refs/heads/main.zip
+ai-models playground
+```
+
+On Windows or Linux, follow the linked setup guide for ORAS and the inference engines. If the CLI is not on PATH, use `python -m ai_models playground`.
+
+The browser opens a local dashboard: search models, select a memory tier, download verified files from GHCR, and launch the supported test interface. Cached files are reused after checksum validation. For direct launch:
+
+```bash
+ai-models try qwen3-1.7b-q8-0
+ai-models try qwen2.5-vl-3b-instruct-q4-k-m
+ai-models try whisper-base-multilingual
+```
+
+- **Chat, code, translation, and supported visual inputs:** the native [llama.cpp server chat](https://github.com/ggml-org/llama.cpp/tree/master/tools/server) for compatible GGUF models.
+- **Speech recognition:** the [whisper.cpp server](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) with audio uploads and transcription.
+- **Other formats and generation pipelines:** downloads and upstream documentation are available where permitted; image/video/music generation and other specialist inference interfaces are not yet integrated.
+
+The automatic launch adapters cover 21 catalog entries by runtime/format, subject to package availability, hardware and engine architecture support. Memory tiers are guidance, not guarantees. GitHub Pages serves the setup instructions and catalog; inference runs on your own computer, not on GitHub. No hosted inference API or API key is required. Keep the terminal running, stop the runtime from the dashboard or press Ctrl+C to exit. Weights default to `~/.ai-models/models`.
+
 <!-- BEGIN MODEL DIRECTORY -->
 ## All models by primary task
 
