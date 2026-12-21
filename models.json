@@ -1407,5 +1407,333 @@
     "year": 2026,
     "hardware": "GPU / unified memory (runtime-dependent)",
     "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "mistral-small-4",
+    "name": "Mistral Small 4 119B",
+    "source": "mistralai/Mistral-Small-4-119B-2603",
+    "memory": 288,
+    "tasks": [
+      "text",
+      "code",
+      "translate",
+      "image_in",
+      "web"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers / vLLM",
+    "use": "Multimodal reasoning and tool use.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "molmoweb2-9b",
+    "name": "MolmoWeb2 9B",
+    "source": "allenai/molmoweb2_9B",
+    "memory": 32,
+    "tasks": [
+      "web",
+      "scrape",
+      "image_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Browser UI control with an external controller.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "molmoweb2-27b",
+    "name": "MolmoWeb2 27B",
+    "source": "allenai/molmoweb2_27B",
+    "memory": 96,
+    "tasks": [
+      "web",
+      "scrape",
+      "image_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "High-capacity web agent; controller required.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "wan2.2-14b",
+    "name": "Wan 2.2 T2V A14B",
+    "source": "Wan-AI/Wan2.2-T2V-A14B",
+    "memory": 96,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Wan",
+    "use": "Mixture-of-experts text-to-video.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "wan-vace-14b",
+    "name": "Wan 2.1 VACE 14B",
+    "source": "Wan-AI/Wan2.1-VACE-14B",
+    "memory": 96,
+    "tasks": [
+      "video_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Wan",
+    "use": "Video editing and conditioned generation.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "yue-7b",
+    "name": "YuE 7B stage 1",
+    "source": "m-a-p/YuE-s1-7B-anneal-en-cot",
+    "memory": 32,
+    "tasks": [
+      "music_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "YuE",
+    "use": "Song generation; needs stage 2 and codecs from upstream.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "voxtral-small",
+    "name": "Voxtral Small 24B",
+    "source": "mistralai/Voxtral-Small-24B-2507",
+    "memory": 64,
+    "tasks": [
+      "audio_in",
+      "speech_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers / vLLM",
+    "use": "Audio question answering and speech recognition.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "ui-tars-1.5",
+    "name": "UI-TARS 1.5 7B",
+    "source": "ByteDance-Seed/UI-TARS-1.5-7B",
+    "memory": 32,
+    "tasks": [
+      "web",
+      "image_in",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "GUI agent with external browser/computer controller.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "granite-vision",
+    "name": "Granite Vision 3.3 2B",
+    "source": "ibm-granite/granite-vision-3.3-2b",
+    "memory": 8,
+    "tasks": [
+      "image_in",
+      "ocr",
+      "scrape"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Efficient understanding of document images.",
+    "license": "apache-2.0",
+    "mirror": true,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+  },
+  {
+    "id": "ltx-2",
+    "name": "LTX 2",
+    "source": "Lightricks/LTX-2",
+    "memory": 96,
+    "tasks": [
+      "video_out",
+      "audio_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "LTX",
+    "use": "Synchronized video and audio generation.",
+    "license": "ltx-2-community-license-agreement",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "musicgen-large",
+    "name": "MusicGen Large",
+    "source": "facebook/musicgen-large",
+    "memory": 32,
+    "tasks": [
+      "music_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "AudioCraft",
+    "use": "Music generation from text.",
+    "license": "cc-by-nc-4.0",
+    "mirror": false,
+    "year": 2023,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "mert-330m",
+    "name": "MERT 330M",
+    "source": "m-a-p/MERT-v1-330M",
+    "memory": 8,
+    "tasks": [
+      "music_in",
+      "audio_in"
+    ],
+    "format": "PyTorch",
+    "runtime": "Transformers",
+    "use": "Music audio representation and feature extraction.",
+    "license": "cc-by-nc-4.0",
+    "mirror": false,
+    "year": 2024,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "audioldm2",
+    "name": "AudioLDM 2",
+    "source": "cvssp/audioldm2",
+    "memory": 16,
+    "tasks": [
+      "audio_out",
+      "music_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Diffusers",
+    "use": "Text-to-general-audio and sound effects.",
+    "license": "cc-by-nc-sa-4.0",
+    "mirror": false,
+    "year": 2023,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "stable-audio-open",
+    "name": "Stable Audio Open 1.0",
+    "source": "stabilityai/stable-audio-open-1.0",
+    "memory": 16,
+    "tasks": [
+      "audio_out",
+      "music_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Stable Audio Tools",
+    "use": "Sound effects and short audio generation.",
+    "license": "stable-audio-community",
+    "mirror": false,
+    "year": 2024,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "f5-tts",
+    "name": "F5-TTS",
+    "source": "SWivid/F5-TTS",
+    "memory": 16,
+    "tasks": [
+      "speech_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "F5-TTS",
+    "use": "Speech synthesis.",
+    "license": "cc-by-nc-4.0",
+    "mirror": false,
+    "year": 2024,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "personaplex",
+    "name": "PersonaPlex 7B",
+    "source": "nvidia/personaplex-7b-v1",
+    "memory": 32,
+    "tasks": [
+      "speech_in",
+      "speech_out",
+      "audio_in"
+    ],
+    "format": "Safetensors",
+    "runtime": "PersonaPlex",
+    "use": "Full-duplex spoken dialogue.",
+    "license": "nvidia-open-model-license",
+    "mirror": false,
+    "year": 2026,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "pyannote-community",
+    "name": "Pyannote Speaker Diarization Community 1",
+    "source": "pyannote/speaker-diarization-community-1",
+    "memory": 8,
+    "tasks": [
+      "speech_in",
+      "audio_in"
+    ],
+    "format": "PyTorch",
+    "runtime": "pyannote.audio",
+    "use": "Speaker segmentation and diarization; gated source.",
+    "license": "cc-by-4.0",
+    "mirror": false,
+    "year": 2025,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
+  },
+  {
+    "id": "seamless-m4t",
+    "name": "SeamlessM4T v2 Large",
+    "source": "facebook/seamless-m4t-v2-large",
+    "memory": 16,
+    "tasks": [
+      "translate",
+      "speech_in",
+      "speech_out"
+    ],
+    "format": "Safetensors",
+    "runtime": "Transformers",
+    "use": "Speech and text translation.",
+    "license": "cc-by-nc-4.0",
+    "mirror": false,
+    "year": 2023,
+    "hardware": "GPU / unified memory (runtime-dependent)",
+    "reason": "Redistribution terms require review before mirroring."
   }
 ]
