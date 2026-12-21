@@ -12,6 +12,8 @@ assert len({m["id"] for m in models})==len(models)
 for m in models:
     assert m["memory"]>0 and set(m["tasks"])<=set(tasks) and "/" in m["source"]
     assert isinstance(m["mirror"],bool)
+    for field in ("use", "useRu", "examples", "examplesRu", "limitations", "limitationsRu"):
+        assert isinstance(m.get(field), str) and m[field].strip(), f"{m['id']}: missing {field}"
     for kind, profile in m.get("memoryProfiles", {}).items():
         assert kind in {"ram", "vram", "unified"} and type(profile["gb"]) is int and profile["gb"] > 0
         assert profile["evidence"] in {"documented", "experimental", "estimate"}
@@ -35,4 +37,50 @@ for path in ["docs/models.json","ai_models/models.json"]:
         assert f.read_text()==data, path+" is stale"
     else:
         f.write_text(data)
-print(f"Validated {len(models)} models and {len(tools)} tools")
+# Keep both README directories in sync with the canonical bilingual metadata.
+task_ru = {
+    "text": "Текст и рассуждения", "code": "Программирование", "translate": "Переводы",
+    "image_in": "Анализ фото", "image_out": "Создание фото", "image_edit": "Редактирование фото",
+    "video_in": "Анализ видео", "video_out": "Создание видео", "audio_in": "Анализ аудио",
+    "audio_out": "Создание аудио", "speech_in": "Распознавание голоса", "speech_out": "Синтез голоса",
+    "music_in": "Анализ музыки", "music_out": "Создание музыки", "web": "Браузер и веб-агенты",
+    "scrape": "Парсинг и извлечение данных", "search": "Поиск, эмбеддинги и ранжирование", "ocr": "OCR и документы",
+}
+begin = "<!-- BEGIN MODEL DIRECTORY -->"
+end = "<!-- END MODEL DIRECTORY -->"
+
+def directory(ru):
+    title = "## Все модели по основному назначению" if ru else "## All models by primary task"
+    intro = ("Каждая модель указана один раз, по основной задаче. В веб-каталоге можно фильтровать по всем поддерживаемым категориям. Память — документированный профиль, оценка или эксперимент, не гарантия запуска."
+             if ru else "Each model appears once, under its primary task. The web catalog filters by every supported task. Memory is a documented profile, estimate, or experimental configuration, not a guarantee of inference.")
+    lines = [begin, title, "", intro, ""]
+    names = {"ram": "RAM", "vram": "VRAM", "unified": "Apple (общая)" if ru else "Apple unified"}
+    evidence = {"documented": "док.", "estimate": "оценка", "experimental": "эксп."}
+    for key, label in tasks.items():
+        items = [m for m in models if m["tasks"][0] == key]
+        if not items:
+            continue
+        lines += ["### " + (task_ru[key] if ru else label), ""]
+        for m in items:
+            profiles = m.get("memoryProfiles", {})
+            if profiles:
+                memory = "; ".join(f"{names[k]} {p['gb']} {'ГБ' if ru else 'GB'} ({evidence[p['evidence']] if ru else p['evidence']})" for k,p in profiles.items())
+            else:
+                memory = f"{m['memory']} " + ("ГБ (общая оценка, тип не подтверждён)" if ru else "GB (general estimate, type unverified)")
+            lines.append(f"- **[{m['name']}](https://huggingface.co/{m['source']})** — {m['format']}; {memory}; {m['license']}. {m['useRu' if ru else 'use']}")
+        lines.append("")
+    return "\n".join(lines + [end])
+
+for name, ru in [("README.md", False), ("README.ru.md", True)]:
+    path = root / name
+    old = path.read_text()
+    assert old.count(begin) == old.count(end) == 1, f"{name}: missing directory delimiters"
+    before, _, rest = old.partition(begin)
+    _, _, after = rest.partition(end)
+    generated = before + directory(ru) + after
+    if args.check:
+        assert old == generated, name + " is stale"
+    else:
+        path.write_text(generated)
+
+print(f"Validated {len(models)} bilingual models and {len(tools)} tools")

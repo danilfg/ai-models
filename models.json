@@ -11,7 +11,7 @@
     "size": "1.83 GB",
     "ram": "8 GB recommended",
     "runtime": "llama.cpp",
-    "use": "A general-purpose multilingual language model for text generation, question answering, reasoning, summarization, translation, information extraction, conversational assistants and instruction following. Supports thinking and non-thinking modes; output quality depends on the task and runtime configuration.",
+    "use": "Compact multilingual assistant for short answers, summaries, draft translations and structured extraction. The Q8_0 build prioritizes fidelity at a manageable size; select thinking or non-thinking mode according to your task.",
     "memory": 8,
     "tasks": [
       "text",
@@ -43,7 +43,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
       }
-    }
+    },
+    "useRu": "Компактный мультиязычный помощник для коротких ответов, резюме, черновых переводов и извлечения данных. Сборка Q8_0 сохраняет большую точность весов; режим рассуждения выбирайте под задачу.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen2.5-coder-1.5b-instruct-q8-0",
@@ -57,7 +62,7 @@
     "size": "1.89 GB",
     "ram": "8 GB recommended",
     "runtime": "llama.cpp",
-    "use": "Code generation, explanation, unit test drafts, debugging and refactoring. Review generated code before execution.",
+    "use": "Lightweight coding assistant for explaining snippets, generating small functions, suggesting unit tests and identifying simple mistakes. Useful for quick offline tasks rather than large repository-wide changes.",
     "memory": 8,
     "tasks": [
       "code"
@@ -87,7 +92,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF"
       }
-    }
+    },
+    "useRu": "Лёгкий помощник для объяснения фрагментов кода, написания небольших функций и тестов, поиска простых ошибок. Подходит для быстрых офлайн-задач, а не масштабных изменений репозитория.",
+    "examples": "Explain code; draft patches and tests; debug errors",
+    "examplesRu": "Объяснение кода; черновики патчей и тестов; отладка ошибок",
+    "limitations": "Review changes and run tests before using generated code.",
+    "limitationsRu": "Проверяйте изменения и запускайте тесты перед использованием сгенерированного кода."
   },
   {
     "id": "whisper-base-multilingual",
@@ -101,7 +111,7 @@
     "size": "148 MB",
     "ram": "2 GB recommended",
     "runtime": "whisper.cpp",
-    "use": "Offline speech transcription, captions, voice notes and multilingual speech-to-English translation. Accuracy varies with noise and language.",
+    "use": "Compact offline speech-to-text model for voice notes, short interviews and captions in multiple languages. It can also translate speech into English; check names, numbers and noisy recordings manually.",
     "memory": 8,
     "tasks": [
       "speech_in"
@@ -131,7 +141,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggerganov/whisper.cpp"
       }
-    }
+    },
+    "useRu": "Компактная офлайн-модель распознавания речи для голосовых заметок, интервью и субтитров на разных языках. Переводит речь на английский; имена, числа и шумные записи стоит проверять вручную.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "qwen2.5-vl-3b-instruct-q4-k-m",
@@ -146,7 +161,7 @@
     "size": "2.78 GB",
     "ram": "8 GB minimum planning target; 16 GB recommended",
     "runtime": "llama.cpp (multimodal)",
-    "use": "Image descriptions, visual question answering, OCR and document/image extraction. Not reliable for medical or safety-critical image interpretation.",
+    "use": "Small vision-language assistant for describing photos, reading visible text and extracting fields from screenshots and document images. Use a compatible multimodal llama.cpp build and vision projector.",
     "memory": 8,
     "tasks": [
       "image_in",
@@ -178,7 +193,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF"
       }
-    }
+    },
+    "useRu": "Небольшая мультимодальная модель для описания фотографий, чтения текста и извлечения полей из скриншотов и документов. Нужна совместимая мультимодальная сборка llama.cpp и визуальный проектор.",
+    "examples": "Describe images; answer questions about screenshots and documents",
+    "examplesRu": "Описание изображений; вопросы по скриншотам и документам",
+    "limitations": "Visual details and OCR can be incorrect; verify against the source.",
+    "limitationsRu": "Возможны ошибки в деталях и OCR; сверяйте с оригиналом."
   },
   {
     "id": "qwen2.5-1.5b-instruct-q4-k-m",
@@ -192,7 +212,7 @@
     "size": "1.12 GB",
     "ram": "4–8 GB recommended",
     "runtime": "llama.cpp",
-    "use": "Draft translation, multilingual rewriting and summarization. General instruction model; verify translations with a qualified reviewer for important documents.",
+    "use": "Entry-level instruction model for short translations, rewriting, summaries and extraction into simple structured fields. Its compact Q4 checkpoint is intended for limited-memory environments; complex instructions need review.",
     "memory": 8,
     "tasks": [
       "text",
@@ -224,7 +244,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF"
       }
-    }
+    },
+    "useRu": "Базовая модель для коротких переводов, перефразирования, резюме и извлечения простых структурированных полей. Компактный Q4 подходит для ограниченной памяти; сложные инструкции требуют проверки.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen2.5-coder-7b-q4-k-m",
@@ -238,7 +263,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "Code generation and analysis",
+    "use": "Local programming assistant for generating code, explaining error messages, refactoring individual modules and drafting automated tests. The Q4 build trades some precision for a smaller memory footprint.",
     "memory": 8,
     "tasks": [
       "code"
@@ -268,7 +293,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF"
       }
-    }
+    },
+    "useRu": "Локальный помощник программиста: генерация кода, объяснение ошибок, рефакторинг отдельных модулей и черновики автотестов. Q4 уменьшает расход памяти ценой части точности.",
+    "examples": "Explain code; draft patches and tests; debug errors",
+    "examplesRu": "Объяснение кода; черновики патчей и тестов; отладка ошибок",
+    "limitations": "Review changes and run tests before using generated code.",
+    "limitationsRu": "Проверяйте изменения и запускайте тесты перед использованием сгенерированного кода."
   },
   {
     "id": "qwen2.5-7b-q4-k-m",
@@ -283,7 +313,7 @@
     "size": "4.68 GB",
     "ram": "8 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "Multilingual text generation and reasoning",
+    "use": "General-purpose multilingual model for document summaries, correspondence, question answering and draft translation. A practical middle ground between the smallest local models and larger checkpoints.",
     "memory": 8,
     "tasks": [
       "text",
@@ -315,7 +345,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF"
       }
-    }
+    },
+    "useRu": "Универсальная мультиязычная модель для резюме документов, переписки, ответов на вопросы и черновых переводов. Компромисс между минимальными локальными моделями и крупными чекпоинтами.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3-4b-q4-k-m",
@@ -329,7 +364,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "Multilingual text generation and reasoning",
+    "use": "Compact Qwen3 assistant for everyday text, reasoning, classification and data extraction. Its quantized GGUF is useful when fast local interaction and modest memory matter more than maximum reasoning capacity.",
     "memory": 8,
     "tasks": [
       "text",
@@ -361,7 +396,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-4B-GGUF"
       }
-    }
+    },
+    "useRu": "Компактный Qwen3 для повседневных текстов, рассуждений, классификации и извлечения данных. Квантованный GGUF полезен, когда важны скорость локальной работы и небольшой расход памяти.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3-8b-q4-k-m",
@@ -375,7 +415,7 @@
     "size": "See upstream",
     "ram": "16 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "Multilingual text generation and reasoning",
+    "use": "Mid-sized local multilingual assistant for longer answers, text analysis and structured data extraction. Prefer short contexts on limited-memory machines and verify factual or mathematical answers.",
     "memory": 16,
     "tasks": [
       "text",
@@ -407,7 +447,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
       }
-    }
+    },
+    "useRu": "Мультиязычный помощник среднего размера для более развёрнутых ответов, анализа текста и структурирования данных. На малом объёме памяти ограничивайте контекст и проверяйте факты и вычисления.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "whisper-tiny",
@@ -421,7 +466,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "whisper.cpp",
-    "use": "Speech recognition",
+    "use": "Smallest Whisper variant in the catalog, suitable for lightweight speech recognition, draft captions and short dictation. Its low resource demand comes with reduced robustness on challenging audio.",
     "memory": 8,
     "tasks": [
       "speech_in"
@@ -451,7 +496,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggerganov/whisper.cpp"
       }
-    }
+    },
+    "useRu": "Самая компактная версия Whisper в каталоге для лёгкого распознавания речи, черновых субтитров и короткой диктовки. Небольшой расход ресурсов сопровождается меньшей устойчивостью на сложном аудио.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "whisper-small",
@@ -465,7 +515,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "whisper.cpp",
-    "use": "Speech recognition",
+    "use": "Offline speech recognizer for everyday recordings, meeting notes and caption drafts. Choose it when the smallest Whisper variants are insufficient but you want to limit inference costs.",
     "memory": 8,
     "tasks": [
       "speech_in"
@@ -495,7 +545,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggerganov/whisper.cpp"
       }
-    }
+    },
+    "useRu": "Офлайн-распознавание повседневных записей, встреч и черновых субтитров. Выбирайте, если самых маленьких версий Whisper недостаточно, но ресурсы ограничены.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "whisper-medium",
@@ -509,7 +564,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "whisper.cpp",
-    "use": "Speech recognition",
+    "use": "Larger Whisper variant for transcribing long recordings, interviews and multilingual material. Process long recordings in segments and review timestamps and ambiguous speech.",
     "memory": 8,
     "tasks": [
       "speech_in"
@@ -539,7 +594,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggerganov/whisper.cpp"
       }
-    }
+    },
+    "useRu": "Более крупная версия Whisper для расшифровки длинных записей, интервью и мультиязычных материалов. Делите длинные записи на сегменты и проверяйте таймкоды и неразборчивую речь.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "whisper-large-v3-turbo",
@@ -553,7 +613,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "whisper.cpp",
-    "use": "Speech recognition",
+    "use": "Speech recognition checkpoint aimed at efficient transcription of recordings and captioning. A useful choice for repeated audio processing where throughput matters; do not assume every language or noisy input is equally accurate.",
     "memory": 8,
     "tasks": [
       "speech_in"
@@ -583,7 +643,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggerganov/whisper.cpp"
       }
-    }
+    },
+    "useRu": "Модель распознавания речи для эффективной расшифровки записей и создания субтитров. Подходит для регулярной обработки аудио, когда важна производительность; точность зависит от языка и шума.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "qwen3-0.6b",
@@ -597,7 +662,7 @@
     "size": "See upstream",
     "ram": "8 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "Compact multilingual assistant for basic text tasks.",
+    "use": "Very small Qwen3 text model for simple classification, short replies, basic extraction and lightweight experiments. It is not a substitute for larger models on complex reasoning or high-quality translation.",
     "memory": 8,
     "tasks": [
       "text",
@@ -628,7 +693,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF"
       }
-    }
+    },
+    "useRu": "Очень маленькая текстовая модель Qwen3 для простой классификации, коротких ответов, извлечения полей и лёгких экспериментов. Не заменяет крупные модели в сложных рассуждениях и качественном переводе.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3-14b",
@@ -642,7 +712,7 @@
     "size": "See upstream",
     "ram": "16 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "General",
+    "use": "General Qwen3 checkpoint for multilingual writing, document analysis and structured answers with more capacity than the smaller variants. Useful for a local assistant with moderate hardware resources.",
     "memory": 16,
     "tasks": [
       "text",
@@ -674,7 +744,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-14B-GGUF"
       }
-    }
+    },
+    "useRu": "Универсальный Qwen3 для мультиязычных текстов, анализа документов и структурированных ответов с большей ёмкостью, чем у компактных вариантов. Подходит для локального помощника на более мощном оборудовании.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3-32b",
@@ -688,7 +763,7 @@
     "size": "See upstream",
     "ram": "32 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "General",
+    "use": "Large text-oriented Qwen3 for demanding reasoning, summarization and complex multi-step writing. A quantized build is still resource intensive, especially with long contexts.",
     "memory": 32,
     "tasks": [
       "text",
@@ -720,7 +795,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
       }
-    }
+    },
+    "useRu": "Крупный текстовый Qwen3 для сложных рассуждений, резюмирования и многоэтапной работы с текстом. Даже квантованная сборка ресурсоёмка, особенно с длинным контекстом.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3-30b-a3b",
@@ -734,7 +814,7 @@
     "size": "See upstream",
     "ram": "32 GB planning estimate",
     "runtime": "llama.cpp",
-    "use": "General",
+    "use": "Mixture-of-experts Qwen3 for general reasoning, multilingual text and extraction. A subset of experts is active per token, but the complete checkpoint must still be stored and loaded appropriately.",
     "memory": 32,
     "tasks": [
       "text",
@@ -766,7 +846,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-GGUF"
       }
-    }
+    },
+    "useRu": "Qwen3 с архитектурой смеси экспертов для рассуждений, мультиязычного текста и извлечения данных. На токен используется часть экспертов, но весь чекпоинт необходимо хранить и корректно загружать.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen4-35b-a3b",
@@ -784,7 +869,7 @@
     ],
     "format": "GGUF",
     "runtime": "llama.cpp (current build)",
-    "use": "Newest multimodal MoE; requires a build supporting qwen4_moe; browser tools are external.",
+    "use": "Multimodal Qwen4 mixture-of-experts checkpoint for text, code, images, OCR and tool-driven workflows. It requires a llama.cpp build supporting the architecture; browser access depends on an external controller.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -818,7 +903,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
       }
-    }
+    },
+    "useRu": "Мультимодальный Qwen4 со смесью экспертов для текста, кода, изображений, OCR и работы через инструменты. Нужна сборка llama.cpp с поддержкой архитектуры; доступ к браузеру обеспечивает внешний контроллер.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3.8-27b",
@@ -835,7 +925,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Multimodal reasoning, coding and tool use.",
+    "use": "Multimodal instruction checkpoint for reasoning, coding, image-based questions and agent workflows. The listed Safetensors package is a resource-intensive configuration; tool calls must be executed by the host application.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -845,7 +935,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Мультимодальная модель для рассуждений, кода, вопросов по изображениям и агентских сценариев. Указанная сборка Safetensors ресурсоёмка; вызовы инструментов исполняет внешнее приложение.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3.5-4b",
@@ -862,7 +957,7 @@
     ],
     "format": "GGUF",
     "runtime": "llama.cpp (current build)",
-    "use": "Efficient multimodal reasoning.",
+    "use": "Compact multimodal checkpoint for text, image questions, OCR, small coding tasks and extraction. Useful for a lightweight visual assistant; verify vision support in the selected GGUF runtime.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -893,7 +988,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF"
       }
-    }
+    },
+    "useRu": "Компактная мультимодальная модель для текста, вопросов по картинкам, OCR, небольших задач по коду и извлечения данных. Подходит для лёгкого визуального помощника; проверьте поддержку изображений в GGUF-среде.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3.5-9b",
@@ -910,7 +1010,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Multimodal reasoning and long context; full-precision checkpoint.",
+    "use": "Multimodal assistant for working with text, code, photos and video frames. The listed full-precision checkpoint needs more memory than the 4B GGUF variant, particularly for long visual inputs.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -920,7 +1020,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Мультимодальный помощник для текста, кода, фотографий и кадров видео. Указанный полноточный чекпоинт требует больше памяти, чем 4B GGUF, особенно при длинных визуальных входах.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3.5-27b",
@@ -937,7 +1042,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Multimodal reasoning and long context; full-precision checkpoint.",
+    "use": "Larger multimodal reasoning model for complex document understanding, video analysis, code and multi-step instructions. Choose it for quality-oriented workloads when the full-precision memory requirement is affordable.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -947,7 +1052,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более крупная мультимодальная модель для сложного анализа документов и видео, программирования и многоэтапных инструкций. Выбирайте для задач с приоритетом качества при достаточной памяти для полноточной сборки.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3.5-122b-a10b",
@@ -964,7 +1074,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Multimodal reasoning and long context; full-precision checkpoint.",
+    "use": "High-capacity multimodal mixture-of-experts checkpoint for demanding text, code and visual understanding. The total parameter count determines storage and loading cost; active experts alone do not describe hardware requirements.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -974,7 +1084,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Мощный мультимодальный чекпоинт со смесью экспертов для сложных текстовых, программных и визуальных задач. Размер полного набора параметров определяет хранение и загрузку; число активных экспертов не отражает все требования.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "qwen3-coder-next",
@@ -988,7 +1103,7 @@
     ],
     "format": "GGUF",
     "runtime": "llama.cpp (current build)",
-    "use": "80B MoE for agentic software engineering; tools must be supplied by a host.",
+    "use": "Agent-oriented coding model for planning changes, inspecting repositories, editing files and iterating on tests through a host integration. Q4 quantization does not make the entire 80B mixture-of-experts model a small-memory checkpoint.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1018,7 +1133,12 @@
         "noteRu": "Ориентир для этого чекпоинта с коротким контекстом или небольшим входом. Расход среды запуска и ОС различается; не измеренный минимум.",
         "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF"
       }
-    }
+    },
+    "useRu": "Агентная модель для планирования изменений, анализа репозиториев, редактирования файлов и итераций по тестам через внешнюю интеграцию. Квантование Q4 не делает весь 80B-чекпоинт со смесью экспертов малой моделью.",
+    "examples": "Explain code; draft patches and tests; debug errors",
+    "examplesRu": "Объяснение кода; черновики патчей и тестов; отладка ошибок",
+    "limitations": "Review changes and run tests before using generated code.",
+    "limitationsRu": "Проверяйте изменения и запускайте тесты перед использованием сгенерированного кода."
   },
   {
     "id": "qwen3-coder-30b",
@@ -1032,7 +1152,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Code and software agents; full-precision.",
+    "use": "Coding and software-agent checkpoint for multi-file edits, debugging, test scaffolding and repository analysis. The listed full-precision mixture-of-experts package needs substantial resources and a host to execute tools.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1042,7 +1162,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Модель для программирования и программных агентов: изменения нескольких файлов, отладка, автотесты и анализ репозиториев. Полноточная сборка со смесью экспертов ресурсоёмка; нужен исполнитель инструментов.",
+    "examples": "Explain code; draft patches and tests; debug errors",
+    "examplesRu": "Объяснение кода; черновики патчей и тестов; отладка ошибок",
+    "limitations": "Review changes and run tests before using generated code.",
+    "limitationsRu": "Проверяйте изменения и запускайте тесты перед использованием сгенерированного кода."
   },
   {
     "id": "devstral-small-2",
@@ -1056,7 +1181,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Repository-level software engineering.",
+    "use": "Repository-oriented coding assistant for reading existing projects, proposing patches, debugging and maintaining tests. Pair it with a coding agent that can safely access files and run a test suite.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1066,7 +1191,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Помощник для работы с репозиториями: чтение существующих проектов, предложения патчей, отладка и поддержка тестов. Используйте вместе с кодовым агентом с безопасным доступом к файлам и тестам.",
+    "examples": "Explain code; draft patches and tests; debug errors",
+    "examplesRu": "Объяснение кода; черновики патчей и тестов; отладка ошибок",
+    "limitations": "Review changes and run tests before using generated code.",
+    "limitationsRu": "Проверяйте изменения и запускайте тесты перед использованием сгенерированного кода."
   },
   {
     "id": "gemma-4-12b",
@@ -1081,7 +1211,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Multimodal instruction following.",
+    "use": "Multimodal instruction-tuned checkpoint for text assistance, coding, translation and image-based questions. Useful for general-purpose workflows that combine everyday language tasks and visual inputs.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1091,7 +1221,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Мультимодальная instruction-модель для работы с текстом, кодом, переводами и вопросами по изображениям. Подходит для универсальных сценариев, объединяющих повседневные языковые задачи и визуальные входы.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "minicpm-v-4.6",
@@ -1106,7 +1241,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Compact visual understanding and OCR.",
+    "use": "Compact visual-language model for photos, video frames, OCR and extracting visible information. Useful for screenshots, scanned material and visual question answering rather than generating images.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1116,7 +1251,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактная визуально-языковая модель для фотографий, кадров видео, OCR и извлечения видимой информации. Полезна для скриншотов, сканов и ответов по изображению, а не для его создания.",
+    "examples": "Describe images; answer questions about screenshots and documents",
+    "examplesRu": "Описание изображений; вопросы по скриншотам и документам",
+    "limitations": "Visual details and OCR can be incorrect; verify against the source.",
+    "limitationsRu": "Возможны ошибки в деталях и OCR; сверяйте с оригиналом."
   },
   {
     "id": "muse-glimmer",
@@ -1134,7 +1274,7 @@
     ],
     "format": "GGUF",
     "runtime": "llama.cpp with Muse Glimmer 1.5 support",
-    "use": "Multimodal reasoning, coding, agent/tool use, text translation, photo and silent-video understanding. Browser controller needed for web agents. No audio support. Official INT4 GGUF includes vision projector and optional DFlash-2 drafter.",
+    "use": "Official INT4 GGUF multimodal assistant for reasoning, coding, agents and image or silent-video understanding. The projector enables visual input and the optional DFlash-2 drafter can accelerate supported inference; no audio input/output.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1174,7 +1314,12 @@
       "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
       "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
       "USAGE_POLICY.md"
-    ]
+    ],
+    "useRu": "Официальная мультимодальная INT4 GGUF-модель для рассуждений, кода, агентов и анализа изображений или видео без звука. Проектор обеспечивает визуальный ввод, необязательный DFlash-2 ускоряет поддерживаемый режим; аудио не поддерживается.",
+    "examples": "Image and silent-video questions; software agents; reasoning",
+    "examplesRu": "Вопросы по изображениям и видео без звука; программные агенты; рассуждения",
+    "limitations": "No audio input/output; requires a compatible runtime and visual projector for vision.",
+    "limitationsRu": "Нет аудиовхода/выхода; для изображений нужны совместимая среда и проектор."
   },
   {
     "id": "molmo3-4b",
@@ -1189,7 +1334,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Visual understanding, video and spatial reasoning.",
+    "use": "Smaller Molmo3 visual model for interpreting photos, screenshots and video frames, answering questions and extracting visible text or spatial relationships. Good for testing vision workflows with fewer resources.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1199,7 +1344,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Меньшая версия Molmo3 для анализа фотографий, скриншотов и кадров видео, ответов по ним, извлечения текста и пространственных связей. Подходит для экспериментов с визуальными сценариями при меньших ресурсах.",
+    "examples": "Describe images; answer questions about screenshots and documents",
+    "examplesRu": "Описание изображений; вопросы по скриншотам и документам",
+    "limitations": "Visual details and OCR can be incorrect; verify against the source.",
+    "limitationsRu": "Возможны ошибки в деталях и OCR; сверяйте с оригиналом."
   },
   {
     "id": "molmo3-8b",
@@ -1214,7 +1364,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Visual understanding, video and spatial reasoning.",
+    "use": "Larger Molmo3 visual checkpoint for scene understanding, document images, video-frame analysis and spatial questions. Use it when the 4B version is insufficient; high-resolution visual inputs increase memory use.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1224,7 +1374,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более крупный Molmo3 для понимания сцен, изображений документов, кадров видео и пространственных вопросов. Выбирайте, если 4B недостаточно; изображения высокого разрешения увеличивают расход памяти.",
+    "examples": "Describe images; answer questions about screenshots and documents",
+    "examplesRu": "Описание изображений; вопросы по скриншотам и документам",
+    "limitations": "Visual details and OCR can be incorrect; verify against the source.",
+    "limitationsRu": "Возможны ошибки в деталях и OCR; сверяйте с оригиналом."
   },
   {
     "id": "molmoweb2-2b",
@@ -1238,7 +1393,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Browser UI navigation; requires a browser controller.",
+    "use": "Lightweight browser UI model for interpreting web page screenshots and proposing navigation actions. A separate controller must execute clicks, scrolling and text entry; the model is not a standalone crawler.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1248,7 +1403,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Лёгкая модель браузерного интерфейса для анализа скриншотов сайтов и предложения действий навигации. Клики, прокрутку и ввод выполняет отдельный контроллер; модель не является самостоятельным парсером.",
+    "examples": "Tool-assisted browser workflows and page navigation",
+    "examplesRu": "Работа с браузером через инструменты и навигация по страницам",
+    "limitations": "A host/controller must execute actions; supervise sensitive operations.",
+    "limitationsRu": "Действия выполняет внешняя среда или контроллер; контролируйте ответственные операции."
   },
   {
     "id": "molmoweb2-4b",
@@ -1262,7 +1422,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Browser UI navigation; requires a browser controller.",
+    "use": "Compact web agent model for interpreting page layout and assisting with multi-step browser tasks such as forms and information collection. Requires an external browser controller and validation of actions.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1272,7 +1432,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактный веб-агент для понимания структуры страницы и многоэтапных задач браузера — форм и сбора информации. Требуются внешний контроллер браузера и контроль действий.",
+    "examples": "Tool-assisted browser workflows and page navigation",
+    "examplesRu": "Работа с браузером через инструменты и навигация по страницам",
+    "limitations": "A host/controller must execute actions; supervise sensitive operations.",
+    "limitationsRu": "Действия выполняет внешняя среда или контроллер; контролируйте ответственные операции."
   },
   {
     "id": "cohere-transcribe-2-nano",
@@ -1284,7 +1449,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "450M speech recognizer with word timestamps.",
+    "use": "450M speech recognizer for lightweight transcription and word-level timestamp workflows. Suitable for dictation and subtitles when resource use matters; check alignment against the recording.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1294,7 +1459,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "450M-модель распознавания речи для лёгкой транскрипции и задач с временными отметками слов. Подходит для диктовки и субтитров при ограниченных ресурсах; точность таймингов проверяйте по записи.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "cohere-transcribe-2",
@@ -1306,7 +1476,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Multilingual speech transcription and alignment.",
+    "use": "Multilingual transcription checkpoint for recorded speech, subtitles and time-aligned transcripts. Useful for processing longer spoken content with segmentation and manual review when needed.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1316,7 +1486,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Мультиязычная модель для расшифровки речи, субтитров и транскрипций с временными отметками. Подходит для длинных записей с сегментацией и ручной проверкой при необходимости.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "qwen3-asr-0.6b",
@@ -1328,7 +1503,7 @@
     ],
     "format": "Safetensors",
     "runtime": "qwen-asr",
-    "use": "Multilingual recognition and language identification.",
+    "use": "Compact ASR model for local speech recognition and language identification. Useful for quick dictation, voice commands and transcription pipelines with limited memory.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1338,7 +1513,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактная ASR-модель для локального распознавания речи и определения языка. Полезна для быстрой диктовки, голосовых команд и транскрипции на ограниченной памяти.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "qwen3-asr-1.7b",
@@ -1350,7 +1530,7 @@
     ],
     "format": "Safetensors",
     "runtime": "qwen-asr",
-    "use": "Multilingual recognition and language identification.",
+    "use": "Larger Qwen3 ASR checkpoint for multilingual transcription and language identification. Intended for workflows where accuracy and handling of varied recordings matter more than minimum model size.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1360,7 +1540,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более крупный Qwen3 ASR для мультиязычной транскрипции и определения языка. Подходит, когда важнее точность и работа с разными записями, чем минимальный размер модели.",
+    "examples": "Transcribe speech; prepare draft captions and notes",
+    "examplesRu": "Расшифровка речи; черновики субтитров и заметок",
+    "limitations": "Noise, accents, names and timestamp accuracy vary; review transcripts.",
+    "limitationsRu": "Шум, акценты, имена и точность таймкодов влияют на результат; проверяйте транскрипции."
   },
   {
     "id": "qwen3-tts-0.6b",
@@ -1373,7 +1558,7 @@
     ],
     "format": "Safetensors",
     "runtime": "qwen-tts",
-    "use": "Multilingual speech synthesis; clone only authorized voices.",
+    "use": "Compact multilingual text-to-speech checkpoint for voice assistants, narration and synthetic spoken messages. Pick an authorized voice and verify pronunciation in the target language.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1383,7 +1568,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактная мультиязычная TTS-модель для голосовых помощников, озвучки и синтетических речевых сообщений. Используйте разрешённые голоса и проверяйте произношение на целевом языке.",
+    "examples": "Narration, spoken messages and voice interfaces",
+    "examplesRu": "Озвучка, речевые сообщения и голосовые интерфейсы",
+    "limitations": "Check pronunciation and use only voices you are authorized to use.",
+    "limitationsRu": "Проверяйте произношение и используйте только разрешённые голоса."
   },
   {
     "id": "kokoro-82m",
@@ -1395,7 +1585,7 @@
     ],
     "format": "PyTorch",
     "runtime": "Kokoro",
-    "use": "Compact speech synthesis.",
+    "use": "Small speech synthesis model for generating narration, accessible reading and lightweight voice interfaces. Useful when low inference overhead is important; available voices and languages depend on the package.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1405,7 +1595,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Небольшая модель синтеза речи для дикторской озвучки, чтения текста и лёгких голосовых интерфейсов. Подходит при ограниченных ресурсах; набор голосов и языков зависит от пакета.",
+    "examples": "Narration, spoken messages and voice interfaces",
+    "examplesRu": "Озвучка, речевые сообщения и голосовые интерфейсы",
+    "limitations": "Check pronunciation and use only voices you are authorized to use.",
+    "limitationsRu": "Проверяйте произношение и используйте только разрешённые голоса."
   },
   {
     "id": "chatterbox",
@@ -1418,7 +1613,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Chatterbox",
-    "use": "Expressive speech synthesis.",
+    "use": "Expressive speech synthesis for dialogue, narration and character voice experiments with authorized voice material. It generates speech, not a finished music production; review pacing and pronunciation.",
     "license": "mit",
     "mirror": true,
     "year": 2026,
@@ -1428,7 +1623,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/LICENSE",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "useRu": "Выразительный синтез речи для диалогов, озвучки и экспериментов с голосами персонажей на разрешённых материалах. Генерирует речь, а не готовый музыкальный трек; проверяйте темп и произношение.",
+    "examples": "Narration, spoken messages and voice interfaces",
+    "examplesRu": "Озвучка, речевые сообщения и голосовые интерфейсы",
+    "limitations": "Check pronunciation and use only voices you are authorized to use.",
+    "limitationsRu": "Проверяйте произношение и используйте только разрешённые голоса."
   },
   {
     "id": "longcat-audiodit2-ar",
@@ -1441,7 +1641,7 @@
     ],
     "format": "Safetensors",
     "runtime": "LongCat AudioDiT2",
-    "use": "Speech generation; upstream runtime needed.",
+    "use": "Autoregressive LongCat AudioDiT2 variant for speech generation and voice-focused audio workflows. Uses its own inference pipeline; compare output and generation behavior with the non-autoregressive variant.",
     "license": "mit",
     "mirror": true,
     "year": 2026,
@@ -1450,7 +1650,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "useRu": "Авторегрессионный вариант LongCat AudioDiT2 для синтеза речи и голосовых аудиосценариев. Использует собственную среду запуска; сравните результат и скорость с неавторегрессионным вариантом.",
+    "examples": "Narration, spoken messages and voice interfaces",
+    "examplesRu": "Озвучка, речевые сообщения и голосовые интерфейсы",
+    "limitations": "Check pronunciation and use only voices you are authorized to use.",
+    "limitationsRu": "Проверяйте произношение и используйте только разрешённые голоса."
   },
   {
     "id": "longcat-audiodit2-nar",
@@ -1463,7 +1668,7 @@
     ],
     "format": "Safetensors",
     "runtime": "LongCat AudioDiT2",
-    "use": "Speech generation; upstream runtime needed.",
+    "use": "Non-autoregressive LongCat AudioDiT2 checkpoint for speech generation. An alternative architecture for narration and voice prototypes; it needs the upstream inference pipeline and suitable hardware.",
     "license": "mit",
     "mirror": true,
     "year": 2026,
@@ -1472,7 +1677,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
+    "useRu": "Неавторегрессионный LongCat AudioDiT2 для генерации речи. Альтернативная архитектура для озвучки и голосовых прототипов; нужны исходная среда запуска и подходящее оборудование.",
+    "examples": "Narration, spoken messages and voice interfaces",
+    "examplesRu": "Озвучка, речевые сообщения и голосовые интерфейсы",
+    "limitations": "Check pronunciation and use only voices you are authorized to use.",
+    "limitationsRu": "Проверяйте произношение и используйте только разрешённые голоса."
   },
   {
     "id": "qwen2-audio",
@@ -1486,7 +1696,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Audio question answering and speech/sound understanding.",
+    "use": "Audio-language instruction model for answering questions about speech, sounds and music recordings. Suitable for audio understanding and interpretation, not creating audio or replacing a specialist acoustic analysis tool.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2024,
@@ -1496,7 +1706,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Аудиоязыковая instruction-модель для ответов на вопросы о речи, звуках и музыкальных записях. Подходит для понимания аудио, а не для создания звука или замены специализированного акустического анализа.",
+    "examples": "Audio question answering; analyze speech and sounds",
+    "examplesRu": "Ответы на вопросы по аудио; анализ речи и звуков",
+    "limitations": "Audio understanding is not guaranteed to match a dedicated ASR or music analysis model.",
+    "limitationsRu": "Анализ аудио не гарантирует точность специализированной ASR или музыкальной модели."
   },
   {
     "id": "z-image-turbo",
@@ -1508,7 +1723,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / upstream runtime",
-    "use": "Fast photorealistic image generation.",
+    "use": "Text-to-image model focused on efficient image synthesis and photorealistic output. Use for conceptual imagery, illustrations and production mockups; image dimensions and runtime determine actual resource usage.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1518,7 +1733,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Модель генерации изображений по тексту с упором на эффективный синтез и фотореализм. Подходит для концептов, иллюстраций и макетов; расход ресурсов зависит от разрешения и среды.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "flux2-klein-4b",
@@ -1531,7 +1751,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / upstream runtime",
-    "use": "Image generation and editing.",
+    "use": "Compact FLUX.2 checkpoint for generating and editing still images. Useful for visual iterations, creative concepts and reference-based edits; check that the runtime supports the exact image-editing pipeline.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1541,7 +1761,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактный FLUX.2 для генерации и редактирования статичных изображений. Полезен для визуальных итераций, творческих концептов и изменений по референсу; проверьте поддержку нужного процесса редактирования.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "qwen-image",
@@ -1553,7 +1778,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / upstream runtime",
-    "use": "Text-to-image generation and typography.",
+    "use": "Text-to-image generator for illustrations, realistic scenes, graphical compositions and text-bearing imagery. Typography can still contain mistakes; verify written words before publishing.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1563,7 +1788,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Генератор изображений по тексту для иллюстраций, реалистичных сцен, графических композиций и изображений с надписями. Возможны ошибки в типографике; проверяйте текст перед публикацией.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "qwen-image-edit",
@@ -1575,7 +1805,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / upstream runtime",
-    "use": "Instruction-based image editing.",
+    "use": "Instruction-driven image editing checkpoint for modifying photographs and existing illustrations using textual requests. Useful for changing backgrounds, objects or visual attributes while reviewing preservation of important details.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1585,7 +1815,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Модель редактирования изображений по текстовым инструкциям: изменение фотографий и иллюстраций. Подходит для замены фона, объектов и визуальных атрибутов; проверяйте сохранность важных деталей.",
+    "examples": "Modify existing imagery; explore alternative visual concepts",
+    "examplesRu": "Изменение изображений; альтернативные визуальные концепты",
+    "limitations": "Edits may alter unrelated details; compare with the original.",
+    "limitationsRu": "Редактирование может менять посторонние детали; сверяйте с оригиналом."
   },
   {
     "id": "wan2.1-1.3b",
@@ -1597,7 +1832,7 @@
     ],
     "format": "PyTorch",
     "runtime": "Wan",
-    "use": "Compact text-to-video; short clips.",
+    "use": "Compact text-to-video checkpoint for short animated clips, motion studies and storyboard prototypes. Low-VRAM execution depends on offloading and runtime configuration; it is not a long-form film generator.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1616,7 +1851,12 @@
         "noteRu": "DiffSynth-Studio: 8 ГБ VRAM с выгрузкой на диск; стандартный Wan — 8,19 ГБ. Системная RAM отдельно.",
         "source": "https://github.com/modelscope/DiffSynth-Studio/blob/main/docs/en/Model_Details/Wan.md"
       }
-    }
+    },
+    "useRu": "Компактная модель видео по тексту для коротких роликов, экспериментов с движением и прототипов раскадровки. Запуск на небольшой VRAM зависит от выгрузки и среды; не предназначена для генерации целого фильма.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "wan2.2-5b",
@@ -1628,7 +1868,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Wan",
-    "use": "Text/image-to-video generation.",
+    "use": "Hybrid text/image-to-video checkpoint for generating clips from descriptions or animating reference images. Its smaller 5B configuration is useful for prototyping; low-VRAM operation requires the documented offload workflow.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1647,7 +1887,12 @@
         "noteRu": "ComfyUI описывает запуск на 8 ГБ VRAM с родной выгрузкой; могут потребоваться файлы в формате ComfyUI и дополнительная RAM.",
         "source": "https://docs.comfy.org/tutorials/video/wan/wan2_2"
       }
-    }
+    },
+    "useRu": "Гибридная модель видео по тексту и изображению для создания клипов по описанию или оживления референсов. Конфигурация 5B удобна для прототипов; малый объём VRAM требует указанной схемы выгрузки.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "sana-video-2.5",
@@ -1659,7 +1904,7 @@
     ],
     "format": "Safetensors",
     "runtime": "SANA",
-    "use": "Video synthesis; runtime may need separate dependencies.",
+    "use": "Video synthesis checkpoint for creative sequences and generated motion. Use the original SANA runtime and inspect its model card for supported resolutions, duration and auxiliary checkpoint requirements.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1669,7 +1914,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Модель синтеза видео для творческих сцен и генерации движения. Используйте исходную среду SANA и карточку модели для проверки разрешений, длительности и дополнительных чекпоинтов.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "ace-step-1.5",
@@ -1682,7 +1932,7 @@
     ],
     "format": "Safetensors",
     "runtime": "ACE-Step",
-    "use": "Full song synthesis and musical audio.",
+    "use": "Music and audio generation pipeline for song concepts, instrumental arrangements and musical audio from prompts. Use generated drafts as an editable starting point and review lyrics, transitions and sound quality.",
     "license": "mit",
     "mirror": true,
     "year": 2026,
@@ -1692,7 +1942,12 @@
     "licensePage": "https://huggingface.co/ACE-Music/Ace-Step1.5",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
     "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
-    "licenseUrl": "https://raw.githubusercontent.com/ace-step/ACE-Step-1.5/main/LICENSE"
+    "licenseUrl": "https://raw.githubusercontent.com/ace-step/ACE-Step-1.5/main/LICENSE",
+    "useRu": "Модель генерации музыки и аудио для идей песен, инструментальных аранжировок и музыкального звука по запросам. Используйте результат как редактируемый черновик; проверяйте текст, переходы и качество звука.",
+    "examples": "Music ideas, arrangements and soundtrack drafts",
+    "examplesRu": "Музыкальные идеи, аранжировки и черновики саундтреков",
+    "limitations": "Output duration and quality vary; verify license and rights before publishing.",
+    "limitationsRu": "Длительность и качество различаются; перед публикацией проверяйте лицензию и права."
   },
   {
     "id": "ace-step-v1",
@@ -1705,7 +1960,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / upstream runtime",
-    "use": "Music generation pipeline.",
+    "use": "Earlier ACE-Step music-generation checkpoint for experimenting with songs and instrumental audio. Compare its outputs with newer ACE-Step variants using the same prompts rather than assuming equivalent behavior.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1715,7 +1970,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более ранний ACE-Step для экспериментов с песнями и инструментальным аудио. Сравнивайте результат с новыми версиями ACE-Step на одинаковых запросах, не предполагая одинаковое поведение.",
+    "examples": "Music ideas, arrangements and soundtrack drafts",
+    "examplesRu": "Музыкальные идеи, аранжировки и черновики саундтреков",
+    "limitations": "Output duration and quality vary; verify license and rights before publishing.",
+    "limitationsRu": "Длительность и качество различаются; перед публикацией проверяйте лицензию и права."
   },
   {
     "id": "index-translate-2b",
@@ -1727,7 +1987,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Specialized multilingual translation.",
+    "use": "Specialized multilingual translation model for translating passages, interface strings and short documents. A focused alternative to general-purpose chat models; verify terminology and formatting for important translations.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1737,7 +1997,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Специализированная мультиязычная модель перевода фрагментов, строк интерфейсов и коротких документов. Альтернатива универсальным чат-моделям; проверяйте терминологию и формат важных переводов.",
+    "examples": "Translate messages, documents and interface text",
+    "examplesRu": "Перевод сообщений, документов и интерфейсов",
+    "limitations": "Verify meaning, terminology and formatting; language coverage varies.",
+    "limitationsRu": "Проверяйте смысл, терминологию и формат; поддержка языков различается."
   },
   {
     "id": "qwen3-embedding-0.6b",
@@ -1750,7 +2015,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers / sentence-transformers",
-    "use": "Semantic vector search and indexing.",
+    "use": "Lightweight text embedding model for creating vectors of documents and queries. Useful for local semantic search, indexing, clustering and retrieval-augmented generation; it returns representations rather than conversational answers.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1760,7 +2025,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Лёгкая модель эмбеддингов для преобразования документов и запросов в векторы. Подходит для локального семантического поиска, индексации, кластеризации и RAG; возвращает представления, а не ответы в чате.",
+    "examples": "Semantic retrieval, relevance ranking or indexing",
+    "examplesRu": "Семантический поиск, ранжирование релевантности или индексация",
+    "limitations": "Configure the model for retrieval; verify result relevance on your corpus.",
+    "limitationsRu": "Настройте модель для поиска; проверяйте релевантность на своём корпусе."
   },
   {
     "id": "qwen3-embedding-8b",
@@ -1773,7 +2043,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers / sentence-transformers",
-    "use": "Semantic vector search and indexing.",
+    "use": "Larger embedding checkpoint for semantic retrieval and document indexing in quality-oriented search systems. Use matching model and vector configuration for both indexed documents and queries.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1783,7 +2053,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Крупный чекпоинт эмбеддингов для семантического поиска и индексации документов в системах с приоритетом качества. Используйте один и тот же вариант модели и конфигурацию векторов для документов и запросов.",
+    "examples": "Semantic retrieval, relevance ranking or indexing",
+    "examplesRu": "Семантический поиск, ранжирование релевантности или индексация",
+    "limitations": "Configure the model for retrieval; verify result relevance on your corpus.",
+    "limitationsRu": "Настройте модель для поиска; проверяйте релевантность на своём корпусе."
   },
   {
     "id": "qwen3-reranker-0.6b",
@@ -1796,7 +2071,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers / sentence-transformers",
-    "use": "Relevance ranking for retrieved text.",
+    "use": "Compact relevance-scoring model that reranks candidate passages after initial retrieval. Useful for improving local search and RAG results without replacing the embedding index or generative assistant.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1806,7 +2081,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактная модель оценки релевантности для повторного ранжирования фрагментов после первичного поиска. Улучшает локальный поиск и RAG, но не заменяет векторный индекс или генеративного помощника.",
+    "examples": "Semantic retrieval, relevance ranking or indexing",
+    "examplesRu": "Семантический поиск, ранжирование релевантности или индексация",
+    "limitations": "Configure the model for retrieval; verify result relevance on your corpus.",
+    "limitationsRu": "Настройте модель для поиска; проверяйте релевантность на своём корпусе."
   },
   {
     "id": "qwen3-reranker-8b",
@@ -1819,7 +2099,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers / sentence-transformers",
-    "use": "Relevance ranking for retrieved text.",
+    "use": "Higher-capacity relevance-ranking checkpoint for sorting retrieved passages by their relationship to a query. Its larger size is best reserved for a shortlist of candidates instead of scoring an entire corpus.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -1829,7 +2109,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более крупная модель ранжирования релевантности найденных фрагментов запросу. Из-за размера лучше использовать её для короткого списка кандидатов, а не для оценки всего корпуса.",
+    "examples": "Semantic retrieval, relevance ranking or indexing",
+    "examplesRu": "Семантический поиск, ранжирование релевантности или индексация",
+    "limitations": "Configure the model for retrieval; verify result relevance on your corpus.",
+    "limitationsRu": "Настройте модель для поиска; проверяйте релевантность на своём корпусе."
   },
   {
     "id": "paddleocr-vl",
@@ -1843,7 +2128,7 @@
     ],
     "format": "Safetensors",
     "runtime": "PaddleOCR",
-    "use": "Structured document parsing and OCR.",
+    "use": "Document-oriented visual model for reading text and extracting structured content from scans and document images. Useful for processing invoices, reports and forms while verifying complex layouts and handwritten content.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -1853,7 +2138,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Визуальная модель для документов: чтение текста и извлечение структуры из сканов и изображений. Подходит для счетов, отчётов и форм; проверяйте сложные макеты и рукописный текст.",
+    "examples": "Recognize text in documents and images",
+    "examplesRu": "Распознавание текста документов и изображений",
+    "limitations": "Check tables, numbers and complex layouts against the original.",
+    "limitationsRu": "Сверяйте таблицы, числа и сложную вёрстку с оригиналом."
   },
   {
     "id": "deepseek-ocr",
@@ -1867,7 +2157,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Document recognition.",
+    "use": "Document recognition checkpoint for transforming visible text and layout into machine-readable content. Useful for digitizing scanned material and preparing text for downstream search; check tables and unusual layouts.",
     "license": "mit",
     "mirror": true,
     "year": 2026,
@@ -1877,7 +2167,12 @@
     "licensePage": "https://huggingface.co/deepseek-ai/DeepSeek-OCR",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
     "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
-    "licenseUrl": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/main/LICENSE"
+    "licenseUrl": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-OCR/main/LICENSE",
+    "useRu": "Модель распознавания документов для преобразования видимого текста и разметки в машиночитаемые данные. Подходит для оцифровки сканов и подготовки текста к поиску; проверяйте таблицы и нестандартную вёрстку.",
+    "examples": "Recognize text in documents and images",
+    "examplesRu": "Распознавание текста документов и изображений",
+    "limitations": "Check tables, numbers and complex layouts against the original.",
+    "limitationsRu": "Сверяйте таблицы, числа и сложную вёрстку с оригиналом."
   },
   {
     "id": "qwen3.8-flash-next",
@@ -1892,7 +2187,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Large multimodal checkpoint listed for text, coding, image understanding and agent tasks. Consult the publisher for supported inference settings and current license terms; availability in the registry is not guaranteed.",
     "license": "qwen-community-1.0",
     "mirror": true,
     "year": 2026,
@@ -1904,7 +2199,12 @@
     "licensePage": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE",
     "licenseRevision": "34567a4712bc9766c4449e2e98e4468bfa24d915",
     "licenseFile": "LICENSE",
-    "size": "360 GB"
+    "size": "360 GB",
+    "useRu": "Крупный мультимодальный чекпоинт для текста, кода, анализа изображений и агентских задач. Уточняйте поддерживаемую среду и действующую лицензию у автора; наличие в реестре не гарантируется.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "devstral-2",
@@ -1917,7 +2217,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Large repository-oriented coding checkpoint for complex software-engineering workflows, multi-file changes and tool-assisted debugging. Requires substantial hardware and review of the publisher's modified license before deployment.",
     "license": "mistral-modified-mit",
     "mirror": false,
     "year": 2026,
@@ -1928,7 +2228,12 @@
     "licensePolicy": "owner-confirmation",
     "licenseNote": "Redistribution permitted with attribution, but the distributor's company or employer must not exceed USD 20M in preceding monthly consolidated revenue; no anonymous blanket permission.",
     "licenseNoteRu": "Разрешено с атрибуцией, но выручка компании или работодателя за предыдущий месяц не должна превышать $20 млн. Нужна проверка владельцем.",
-    "licensePage": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512/blob/main/LICENSE"
+    "licensePage": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512/blob/main/LICENSE",
+    "useRu": "Большая модель для сложных задач разработки, изменений нескольких файлов и отладки с инструментами. Требует серьёзного оборудования и проверки изменённой лицензии автора перед использованием.",
+    "examples": "Explain code; draft patches and tests; debug errors",
+    "examplesRu": "Объяснение кода; черновики патчей и тестов; отладка ошибок",
+    "limitations": "Review changes and run tests before using generated code.",
+    "limitationsRu": "Проверяйте изменения и запускайте тесты перед использованием сгенерированного кода."
   },
   {
     "id": "flux2-dev",
@@ -1941,7 +2246,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Higher-resource FLUX.2 checkpoint for still-image synthesis and editing, including creative visual production and reference-oriented workflows. Check access conditions and separate rights for weights and generated assets.",
     "license": "flux-non-commercial-license",
     "mirror": false,
     "year": 2026,
@@ -1951,7 +2256,12 @@
     "licensePolicy": "gated",
     "licenseNote": "Noncommercial weight redistribution subject to exact license, notices and safety conditions. Original gated checkpoint; no automatic mirroring.",
     "licenseNoteRu": "Веса распространяются для некоммерческих целей с сохранением условий и уведомлений. Оригинал требует принятия условий.",
-    "licensePage": "https://huggingface.co/black-forest-labs/FLUX.2-dev/blob/main/LICENSE.md"
+    "licensePage": "https://huggingface.co/black-forest-labs/FLUX.2-dev/blob/main/LICENSE.md",
+    "useRu": "Ресурсоёмкий FLUX.2 для генерации и редактирования статичных изображений, визуального творчества и работы с референсами. Проверяйте условия доступа и отдельные права на веса и созданные материалы.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "flux3-klein",
@@ -1964,7 +2274,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "FP8 image-generation and editing checkpoint for visual iterations and creative prototypes. The runtime must support the specific FP8 variant; community license conditions apply before redistribution or commercial deployment.",
     "license": "flux-kommunity-license",
     "mirror": false,
     "year": 2026,
@@ -1974,7 +2284,12 @@
     "licensePolicy": "purpose-confirmation",
     "licenseNote": "Noncommercial redistribution only under the license and mandatory notices; limited commercial output exception is not a general commercial distribution right.",
     "licenseNoteRu": "Некоммерческое распространение с обязательными уведомлениями; исключение для коммерческих результатов не означает право коммерческой раздачи весов.",
-    "licensePage": "https://huggingface.co/unsloth/flux-3-image-klein-FP8/blob/main/LICENSE.md"
+    "licensePage": "https://huggingface.co/unsloth/flux-3-image-klein-FP8/blob/main/LICENSE.md",
+    "useRu": "FP8-чекпоинт для генерации и редактирования изображений, визуальных итераций и творческих прототипов. Среда должна поддерживать конкретный FP8-вариант; учитывайте условия community-лицензии.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "ideogram-4.6",
@@ -1986,7 +2301,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Image generation checkpoint for visual concepts, graphics and creative compositions. Review the upstream model agreement and access requirements before using it in a production or commercial workflow.",
     "license": "ideogram-4-6-non-commercial",
     "mirror": false,
     "year": 2026,
@@ -1996,7 +2311,12 @@
     "licensePolicy": "gated",
     "licenseNote": "Noncommercial and qualifying small-business use subject to license; redistribution has mandatory notices, original gated.",
     "licenseNoteRu": "Некоммерческое и ограниченное коммерческое использование; обязательные условия распространения. Оригинал закрыт соглашением.",
-    "licensePage": "https://ideogram.ai/legal/ideogram-4-6-non-commercial-model-agreement/"
+    "licensePage": "https://ideogram.ai/legal/ideogram-4-6-non-commercial-model-agreement/",
+    "useRu": "Чекпоинт генерации изображений для визуальных концептов, графики и творческих композиций. Перед производственным или коммерческим использованием изучите исходное соглашение и требования доступа.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "qwen-image-2.1",
@@ -2008,7 +2328,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Turbo image-generation checkpoint for rapid visual concepts and creative iteration. Check the original runtime, supported settings and research-license conditions before broader use.",
     "license": "qwen-research",
     "mirror": false,
     "year": 2026,
@@ -2018,7 +2338,12 @@
     "licensePolicy": "purpose-confirmation",
     "licenseNote": "Redistribution for research/evaluation only with license and exact notice. Commercial redistribution requires a separate license.",
     "licenseNoteRu": "Только исследовательское распространение/оценка, с лицензией и обязательным уведомлением. Коммерческое — по отдельной лицензии.",
-    "licensePage": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/main/LICENSE"
+    "licensePage": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/main/LICENSE",
+    "useRu": "Turbo-чекпоинт генерации изображений для быстрых визуальных концептов и творческих итераций. Перед широким применением проверьте исходную среду запуска, настройки и условия исследовательской лицензии.",
+    "examples": "Illustrations, concept art and visual mockups",
+    "examplesRu": "Иллюстрации, концепты и визуальные макеты",
+    "limitations": "Prompt adherence, detail and text rendering vary; check output rights.",
+    "limitationsRu": "Соблюдение запроса, детали и надписи могут отличаться; проверяйте права на результат."
   },
   {
     "id": "ltx-2.5",
@@ -2031,7 +2356,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Audiovisual generation checkpoint for creating video scenes with accompanying sound. Suitable for short scene experiments and audiovisual prototyping; consult exact runtime requirements and community agreement.",
     "license": "ltx-2.x-community-license-agreement",
     "mirror": false,
     "year": 2026,
@@ -2041,7 +2366,12 @@
     "licensePolicy": "gated",
     "licenseNote": "Gated source. Redistribution requires providing agreement and enforceable use restrictions; commercial transferees may require paid licensing.",
     "licenseNoteRu": "Оригинал требует принятия условий. Передача с обязательными условиями использования; коммерческому получателю может требоваться платная лицензия.",
-    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x"
+    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+    "useRu": "Модель аудиовизуальной генерации для создания видеосцен со звуком. Подходит для экспериментов с короткими сценами и аудиовизуальных прототипов; уточняйте требования среды и community-соглашение.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "audio-flamingo-3",
@@ -2055,7 +2385,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Audio understanding model for asking questions about speech, environmental sounds and music. Useful for analyzing recorded content, not composing audio; the upstream research terms restrict its use.",
     "license": "nvidia-oneway-noncommercial",
     "mirror": false,
     "year": 2026,
@@ -2066,7 +2396,12 @@
     "licensePolicy": "unverified-terms",
     "licenseNote": "Model card restricts it to noncommercial research; binding license is a DOCX whose full redistribution clauses were not independently readable. Not approved for automatic mirroring.",
     "licenseNoteRu": "Карточка ограничивает использование некоммерческими исследованиями. Полный текст лицензии находится в DOCX; условия распространения не подтверждены.",
-    "licensePage": "https://huggingface.co/nvidia/audio-flamingo-3/blob/main/static/NVIDIA_OneWay_Noncommercial_License.docx"
+    "licensePage": "https://huggingface.co/nvidia/audio-flamingo-3/blob/main/static/NVIDIA_OneWay_Noncommercial_License.docx",
+    "useRu": "Модель понимания аудио для вопросов о речи, окружающих звуках и музыке. Полезна для анализа записей, а не сочинения аудио; исходные исследовательские условия ограничивают использование.",
+    "examples": "Analyze recorded speech, sounds or musical content",
+    "examplesRu": "Анализ записанной речи, звуков или музыки",
+    "limitations": "Audio interpretation can be incorrect; verify important details against the recording.",
+    "limitationsRu": "Интерпретация аудио может быть неверной; сверяйте важные детали с записью."
   },
   {
     "id": "magenta-realtime-3",
@@ -2079,7 +2414,7 @@
     ],
     "format": "Safetensors / LiteRT / MLX",
     "runtime": "Magenta RealTime / LiteRT / MLX",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Music-generation checkpoint for interactive musical audio and creative sound workflows. Choose a supported Magenta runtime and package variant; compare latency and performance for the target device.",
     "license": "cc-by-4.0",
     "mirror": true,
     "year": 2026,
@@ -2107,7 +2442,12 @@
       "resources/spectrostream/spectrostream_encoder.mlxfn",
       "resources/spectrostream/spectrostream_encoder_step.mlxfn",
       "resources/spectrostream/spectrostream_encoder_step_state.safetensors"
-    ]
+    ],
+    "useRu": "Модель генерации музыки для интерактивного музыкального аудио и творческой работы со звуком. Выберите совместимую среду Magenta и вариант пакета; оценивайте задержку на целевом устройстве.",
+    "examples": "Music ideas, arrangements and soundtrack drafts",
+    "examplesRu": "Музыкальные идеи, аранжировки и черновики саундтреков",
+    "limitations": "Output duration and quality vary; verify license and rights before publishing.",
+    "limitationsRu": "Длительность и качество различаются; перед публикацией проверяйте лицензию и права."
   },
   {
     "id": "hy-mt1.5-1.8b",
@@ -2119,7 +2459,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Compact specialized translation checkpoint for translating short text, messages and interface copy across supported languages. Its territorial license limitations apply independently of technical suitability.",
     "license": "tencent-hy-community",
     "mirror": false,
     "year": 2026,
@@ -2130,7 +2470,12 @@
     "licensePolicy": "territorial",
     "licenseNote": "License excludes EU, UK and South Korea; global uncontrolled public redistribution is incompatible with its territory clause.",
     "licenseNoteRu": "Лицензия исключает ЕС, Великобританию и Южную Корею. Глобальное публичное зеркало несовместимо с территориальным ограничением.",
-    "licensePage": "https://huggingface.co/tencent/HY-MT1.5-1.8B/blob/main/License.txt"
+    "licensePage": "https://huggingface.co/tencent/HY-MT1.5-1.8B/blob/main/License.txt",
+    "useRu": "Компактная специализированная модель перевода коротких текстов, сообщений и интерфейсов между поддерживаемыми языками. Территориальные ограничения лицензии действуют независимо от технической пригодности.",
+    "examples": "Translate messages, documents and interface text",
+    "examplesRu": "Перевод сообщений, документов и интерфейсов",
+    "limitations": "Verify meaning, terminology and formatting; language coverage varies.",
+    "limitationsRu": "Проверяйте смысл, терминологию и формат; поддержка языков различается."
   },
   {
     "id": "hy-mt1.5-7b",
@@ -2142,7 +2487,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Upstream runtime",
-    "use": "Upstream checkpoint; see model card for details.",
+    "use": "Larger specialized translation checkpoint for longer passages and more demanding multilingual workflows. Compare with the 1.8B variant on your language pairs and terminology; territorial restrictions remain applicable.",
     "license": "tencent-hy-community",
     "mirror": false,
     "year": 2026,
@@ -2153,7 +2498,12 @@
     "licensePolicy": "territorial",
     "licenseNote": "License excludes EU, UK and South Korea; global uncontrolled public redistribution is incompatible with its territory clause.",
     "licenseNoteRu": "Лицензия исключает ЕС, Великобританию и Южную Корею. Глобальное публичное зеркало несовместимо с территориальным ограничением.",
-    "licensePage": "https://huggingface.co/tencent/HY-MT1.5-7B/blob/main/License.txt"
+    "licensePage": "https://huggingface.co/tencent/HY-MT1.5-7B/blob/main/License.txt",
+    "useRu": "Более крупная специализированная модель перевода длинных фрагментов и сложных мультиязычных задач. Сравнивайте с 1.8B на своих языковых парах и терминологии; территориальные ограничения сохраняются.",
+    "examples": "Translate messages, documents and interface text",
+    "examplesRu": "Перевод сообщений, документов и интерфейсов",
+    "limitations": "Verify meaning, terminology and formatting; language coverage varies.",
+    "limitationsRu": "Проверяйте смысл, терминологию и формат; поддержка языков различается."
   },
   {
     "id": "mistral-small-4",
@@ -2169,7 +2519,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers / vLLM",
-    "use": "Multimodal reasoning and tool use.",
+    "use": "Large multimodal reasoning checkpoint for text, programming, translation, images and tool-assisted tasks. The listed 119B Safetensors package targets high-resource environments and requires a compatible runtime.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -2179,7 +2529,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Крупная мультимодальная модель для текста, программирования, переводов, изображений и задач с инструментами. Указанный 119B-пакет Safetensors рассчитан на мощное оборудование и совместимую среду.",
+    "examples": "Draft and summarize text; question answering; structured extraction",
+    "examplesRu": "Написание и резюмирование текста; ответы на вопросы; извлечение данных",
+    "limitations": "May invent facts or misunderstand complex instructions; verify important answers.",
+    "limitationsRu": "Возможны вымышленные факты и неверное понимание сложных инструкций; проверяйте важные ответы."
   },
   {
     "id": "molmoweb2-9b",
@@ -2193,7 +2548,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Browser UI control with an external controller.",
+    "use": "Higher-capacity browser navigation model for interpreting web interfaces and choosing actions for multi-step tasks. Pair it with a controller and permission checks, especially for submissions and data changes.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -2203,7 +2558,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более крупная браузерная модель для анализа веб-интерфейсов и выбора действий в многоэтапных задачах. Нужны контроллер и проверка разрешений, особенно при отправке форм и изменении данных.",
+    "examples": "Tool-assisted browser workflows and page navigation",
+    "examplesRu": "Работа с браузером через инструменты и навигация по страницам",
+    "limitations": "A host/controller must execute actions; supervise sensitive operations.",
+    "limitationsRu": "Действия выполняет внешняя среда или контроллер; контролируйте ответственные операции."
   },
   {
     "id": "molmoweb2-27b",
@@ -2217,7 +2577,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "High-capacity web agent; controller required.",
+    "use": "Large browser-agent checkpoint for complex visual navigation, page interpretation and tool-driven information gathering. It still needs a browser controller; it cannot independently fetch sites or execute actions.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2026,
@@ -2227,7 +2587,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Крупный браузерный агент для сложной визуальной навигации, понимания страниц и сбора информации через инструменты. Нужен контроллер браузера; модель сама не загружает сайты и не выполняет действия.",
+    "examples": "Tool-assisted browser workflows and page navigation",
+    "examplesRu": "Работа с браузером через инструменты и навигация по страницам",
+    "limitations": "A host/controller must execute actions; supervise sensitive operations.",
+    "limitationsRu": "Действия выполняет внешняя среда или контроллер; контролируйте ответственные операции."
   },
   {
     "id": "wan2.2-14b",
@@ -2239,7 +2604,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Wan",
-    "use": "Mixture-of-experts text-to-video.",
+    "use": "Large text-to-video mixture-of-experts checkpoint for ambitious scene generation and motion experiments. Its total resource requirement depends on loading strategy, resolution, clip length and inference pipeline.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -2249,7 +2614,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Крупный Wan со смесью экспертов для создания видео по тексту, сложных сцен и экспериментов с движением. Расход ресурсов зависит от загрузки весов, разрешения, длительности и среды запуска.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "wan-vace-14b",
@@ -2261,7 +2631,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Wan",
-    "use": "Video editing and conditioned generation.",
+    "use": "Conditioned video-generation and editing checkpoint for modifying clips, generating motion with visual guidance and experimenting with controlled scenes. Use the exact VACE pipeline and supported conditioning inputs.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -2271,7 +2641,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Модель управляемой генерации и редактирования видео: изменение роликов, движение по визуальным условиям и эксперименты с контролируемыми сценами. Нужны точный VACE-процесс и поддерживаемые входы.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "yue-7b",
@@ -2283,7 +2658,7 @@
     ],
     "format": "Safetensors",
     "runtime": "YuE",
-    "use": "Song generation; needs stage 2 and codecs from upstream.",
+    "use": "First-stage YuE song-generation checkpoint for musical sequences and song prototypes. This package is not the complete pipeline: stage 2 and codec dependencies are required for full audio generation.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -2293,7 +2668,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Чекпоинт первого этапа YuE для музыкальных последовательностей и прототипов песен. Это не полный процесс: для получения готового аудио нужны второй этап и кодеки.",
+    "examples": "Song prototypes using the complete YuE pipeline",
+    "examplesRu": "Прототипы песен с полным процессом YuE",
+    "limitations": "Stage 1 alone cannot produce finished audio; stage 2 and codecs are needed.",
+    "limitationsRu": "Первый этап не создаёт готовое аудио; нужны второй этап и кодеки."
   },
   {
     "id": "voxtral-small",
@@ -2306,7 +2686,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers / vLLM",
-    "use": "Audio question answering and speech recognition.",
+    "use": "Audio-language model for transcription, audio questions and understanding spoken content. Useful for analyzing recordings and extracting spoken information using a compatible Transformers or vLLM pipeline.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -2316,7 +2696,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Аудиоязыковая модель для транскрипции, вопросов по аудио и понимания речи. Подходит для анализа записей и извлечения устной информации в совместимой среде Transformers или vLLM.",
+    "examples": "Analyze recorded speech, sounds or musical content",
+    "examplesRu": "Анализ записанной речи, звуков или музыки",
+    "limitations": "Audio interpretation can be incorrect; verify important details against the recording.",
+    "limitationsRu": "Интерпретация аудио может быть неверной; сверяйте важные детали с записью."
   },
   {
     "id": "ui-tars-1.5",
@@ -2330,7 +2715,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "GUI agent with external browser/computer controller.",
+    "use": "Visual GUI agent for understanding screens and proposing interface actions. Useful for UI workflow automation and browser navigation with an external controller; supervise operations that change data.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -2340,7 +2725,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Визуальный GUI-агент для понимания экранов и предложения действий в интерфейсе. Подходит для автоматизации UI и браузерной навигации с внешним контроллером; контролируйте изменения данных.",
+    "examples": "Tool-assisted browser workflows and page navigation",
+    "examplesRu": "Работа с браузером через инструменты и навигация по страницам",
+    "limitations": "A host/controller must execute actions; supervise sensitive operations.",
+    "limitationsRu": "Действия выполняет внешняя среда или контроллер; контролируйте ответственные операции."
   },
   {
     "id": "granite-vision",
@@ -2354,7 +2744,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Efficient understanding of document images.",
+    "use": "Small visual-language checkpoint oriented toward document images, OCR and extraction of visible information. Suitable for screenshots, reports and scanned pages where a compact model is useful.",
     "license": "apache-2.0",
     "mirror": true,
     "year": 2025,
@@ -2364,7 +2754,12 @@
     "licensePolicy": "permissive",
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Небольшой визуально-языковой чекпоинт для документов, OCR и извлечения видимой информации. Подходит для скриншотов, отчётов и сканов, когда важен компактный размер.",
+    "examples": "Describe images; answer questions about screenshots and documents",
+    "examplesRu": "Описание изображений; вопросы по скриншотам и документам",
+    "limitations": "Visual details and OCR can be incorrect; verify against the source.",
+    "limitationsRu": "Возможны ошибки в деталях и OCR; сверяйте с оригиналом."
   },
   {
     "id": "ltx-2",
@@ -2377,7 +2772,7 @@
     ],
     "format": "Safetensors",
     "runtime": "LTX",
-    "use": "Synchronized video and audio generation.",
+    "use": "Audiovisual generation checkpoint for producing video clips and synchronized sound. Useful for scene and motion prototyping with audio; review the original runtime and license before distribution.",
     "license": "ltx-2-community-license-agreement",
     "mirror": false,
     "year": 2026,
@@ -2387,7 +2782,12 @@
     "licensePolicy": "recipient-conditions",
     "licenseNote": "Redistribution permitted with complete agreement and enforceable Attachment A restrictions; anonymous GHCR does not implement these recipient conditions.",
     "licenseNoteRu": "Распространение возможно с полным соглашением и юридически обязательными ограничениями Attachment A; GHCR не обеспечивает принятие этих условий.",
-    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2"
+    "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2",
+    "useRu": "Модель аудиовизуальной генерации для создания видеоклипов и синхронизированного звука. Подходит для прототипов сцен с аудио; проверяйте исходную среду и лицензию перед распространением.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "musicgen-large",
@@ -2399,7 +2799,7 @@
     ],
     "format": "Safetensors",
     "runtime": "AudioCraft",
-    "use": "Music generation from text.",
+    "use": "Text-conditioned music generation model for instrumental ideas, background music experiments and arrangement drafts. The weights have noncommercial terms; check audio rights separately before publishing outputs.",
     "license": "cc-by-nc-4.0",
     "mirror": false,
     "year": 2023,
@@ -2409,7 +2809,12 @@
     "licensePolicy": "noncommercial-confirmation",
     "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
     "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
-    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "useRu": "Модель генерации музыки по тексту для инструментальных идей, фоновой музыки и черновиков аранжировок. Веса имеют некоммерческие условия; перед публикацией отдельно проверяйте права на аудио.",
+    "examples": "Music ideas, arrangements and soundtrack drafts",
+    "examplesRu": "Музыкальные идеи, аранжировки и черновики саундтреков",
+    "limitations": "Output duration and quality vary; verify license and rights before publishing.",
+    "limitationsRu": "Длительность и качество различаются; перед публикацией проверяйте лицензию и права."
   },
   {
     "id": "mert-330m",
@@ -2422,7 +2827,7 @@
     ],
     "format": "PyTorch",
     "runtime": "Transformers",
-    "use": "Music audio representation and feature extraction.",
+    "use": "Music representation model for extracting features from audio recordings. Useful for downstream music retrieval, classification and similarity tasks; it is not a music generator or a standalone classifier.",
     "license": "cc-by-nc-4.0",
     "mirror": false,
     "year": 2024,
@@ -2432,7 +2837,12 @@
     "licensePolicy": "noncommercial-confirmation",
     "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
     "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
-    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "useRu": "Модель музыкальных представлений для извлечения признаков из аудиозаписей. Полезна для поиска, классификации и сравнения музыки; не генератор музыки и не самостоятельный классификатор.",
+    "examples": "Audio feature extraction; music retrieval and classification",
+    "examplesRu": "Извлечение аудиопризнаков; поиск и классификация музыки",
+    "limitations": "Returns representations that need a downstream task head or similarity pipeline.",
+    "limitationsRu": "Возвращает представления, для которых нужны downstream-слой или процесс вычисления сходства."
   },
   {
     "id": "audioldm2",
@@ -2445,7 +2855,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers",
-    "use": "Text-to-general-audio and sound effects.",
+    "use": "Text-to-audio generation checkpoint for environmental sounds, effects and musical audio experiments. Suitable for sound-design drafts; the noncommercial share-alike weight license must be respected.",
     "license": "cc-by-nc-sa-4.0",
     "mirror": false,
     "year": 2023,
@@ -2455,7 +2865,12 @@
     "licensePolicy": "noncommercial-confirmation",
     "licenseNote": "Redistribution allowed for noncommercial purposes with attribution, and ShareAlike for adaptations. Await confirmation that the archive is noncommercial.",
     "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией, а для производных материалов — с сохранением лицензии. Нужно подтвердить некоммерческую цель архива.",
-    "licensePage": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    "licensePage": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "useRu": "Модель генерации аудио по тексту для окружающих звуков, эффектов и музыкальных экспериментов. Подходит для черновиков саунд-дизайна; учитывайте некоммерческую лицензию весов с условием ShareAlike.",
+    "examples": "Generate audio drafts for a media workflow",
+    "examplesRu": "Генерация аудиочерновиков для медиапроектов",
+    "limitations": "Review clarity, artifacts and usage rights before publication.",
+    "limitationsRu": "Проверяйте разборчивость, артефакты и права использования перед публикацией."
   },
   {
     "id": "stable-audio-open",
@@ -2468,7 +2883,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Stable Audio Tools",
-    "use": "Sound effects and short audio generation.",
+    "use": "Short-form audio generation checkpoint for sound effects, textures and musical snippets. Useful as a source of editable sound-design ideas; original access and community license conditions apply.",
     "license": "stable-audio-community",
     "mirror": false,
     "year": 2024,
@@ -2478,7 +2893,12 @@
     "licensePolicy": "gated",
     "licenseNote": "Gated source. Distribution requires full agreement, notice and prominent attribution; commercial use is subject to registration and revenue threshold.",
     "licenseNoteRu": "Оригинал требует принятия условий. При распространении нужны соглашение, уведомление и атрибуция; коммерческое использование зависит от регистрации и порога выручки.",
-    "licensePage": "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md"
+    "licensePage": "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md",
+    "useRu": "Модель короткой генерации аудио для звуковых эффектов, текстур и музыкальных фрагментов. Подходит как источник редактируемых идей саунд-дизайна; действуют исходные условия доступа и community-лицензия.",
+    "examples": "Generate audio drafts for a media workflow",
+    "examplesRu": "Генерация аудиочерновиков для медиапроектов",
+    "limitations": "Review clarity, artifacts and usage rights before publication.",
+    "limitationsRu": "Проверяйте разборчивость, артефакты и права использования перед публикацией."
   },
   {
     "id": "f5-tts",
@@ -2490,7 +2910,7 @@
     ],
     "format": "Safetensors",
     "runtime": "F5-TTS",
-    "use": "Speech synthesis.",
+    "use": "Text-to-speech pipeline for producing spoken narration from text with suitable voice conditioning. Use only voices for which you have permission; the listed weights are subject to noncommercial terms.",
     "license": "cc-by-nc-4.0",
     "mirror": false,
     "year": 2024,
@@ -2500,7 +2920,12 @@
     "licensePolicy": "noncommercial-confirmation",
     "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
     "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
-    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "useRu": "TTS-среда для синтеза озвучки текста с подходящим голосовым условием. Используйте только голоса, на которые у вас есть разрешение; указанные веса имеют некоммерческие условия.",
+    "examples": "Narration, spoken messages and voice interfaces",
+    "examplesRu": "Озвучка, речевые сообщения и голосовые интерфейсы",
+    "limitations": "Check pronunciation and use only voices you are authorized to use.",
+    "limitationsRu": "Проверяйте произношение и используйте только разрешённые голоса."
   },
   {
     "id": "personaplex",
@@ -2514,7 +2939,7 @@
     ],
     "format": "Safetensors",
     "runtime": "PersonaPlex",
-    "use": "Full-duplex spoken dialogue.",
+    "use": "Full-duplex spoken dialogue model for experimental voice interfaces that combine listening and speaking. It is not simply a transcription service or standalone voice synthesizer; runtime and original access conditions matter.",
     "license": "nvidia-open-model-license",
     "mirror": false,
     "year": 2026,
@@ -2524,7 +2949,12 @@
     "licensePolicy": "gated",
     "licenseNote": "Redistribution and commercial use are permitted under NVIDIA terms with mandatory notice, but original repository is gated.",
     "licenseNoteRu": "Распространение и коммерческое использование разрешены при соблюдении условий NVIDIA и уведомлении, но оригинал требует принятия условий.",
-    "licensePage": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/"
+    "licensePage": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+    "useRu": "Модель двустороннего голосового диалога для экспериментальных интерфейсов, объединяющих восприятие речи и ответ. Это не просто транскрипция или отдельный TTS; важны среда запуска и исходные условия доступа.",
+    "examples": "Interactive spoken dialogue experiments",
+    "examplesRu": "Эксперименты с интерактивным голосовым диалогом",
+    "limitations": "Requires a full-duplex runtime; verify latency, recognition and generated speech.",
+    "limitationsRu": "Нужна двусторонняя среда; проверяйте задержку, распознавание и речь."
   },
   {
     "id": "pyannote-community",
@@ -2537,7 +2967,7 @@
     ],
     "format": "PyTorch",
     "runtime": "pyannote.audio",
-    "use": "Speaker segmentation and diarization; gated source.",
+    "use": "Speaker diarization checkpoint that estimates who spoke when in multi-speaker recordings. Pair it with speech recognition for speaker-labeled transcripts; it does not identify a person's real-world identity.",
     "license": "cc-by-4.0",
     "mirror": false,
     "year": 2025,
@@ -2547,7 +2977,12 @@
     "licensePolicy": "gated",
     "licenseNote": "CC BY allows redistribution with attribution; original repository requires acceptance of its access conditions. Use original access flow.",
     "licenseNoteRu": "CC BY разрешает распространение с атрибуцией, но оригинал требует принятия условий доступа. Используйте оригинальный источник.",
-    "licensePage": "https://huggingface.co/pyannote/speaker-diarization-community-1"
+    "licensePage": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+    "useRu": "Модель диаризации, определяющая, кто и когда говорил в записи с несколькими собеседниками. Совмещайте с распознаванием речи для подписанных транскрипций; она не устанавливает реальную личность человека.",
+    "examples": "Speaker-labeled transcripts; identify speaker turns",
+    "examplesRu": "Транскрипции с обозначением участников; определение смены говорящего",
+    "limitations": "Requires a separate ASR model for words; speaker labels are not identities.",
+    "limitationsRu": "Для слов нужна отдельная ASR-модель; метки говорящих не устанавливают личность."
   },
   {
     "id": "seamless-m4t",
@@ -2561,7 +2996,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Transformers",
-    "use": "Speech and text translation.",
+    "use": "Multilingual speech-and-text translation checkpoint for translating spoken or written content. Useful for multilingual transcripts and speech translation experiments; verify language support and the noncommercial conditions.",
     "license": "cc-by-nc-4.0",
     "mirror": false,
     "year": 2023,
@@ -2571,7 +3006,12 @@
     "licensePolicy": "noncommercial-confirmation",
     "licenseNote": "Redistribution allowed for noncommercial purposes with attribution. Await confirmation that the archive is noncommercial.",
     "licenseNoteRu": "Некоммерческое распространение разрешено с атрибуцией. Нужно подтвердить некоммерческую цель архива.",
-    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/"
+    "licensePage": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "useRu": "Мультиязычная модель перевода речи и текста. Полезна для многоязычных транскрипций и экспериментов с речевым переводом; проверяйте поддержку языков и некоммерческие условия.",
+    "examples": "Translate messages, documents and interface text",
+    "examplesRu": "Перевод сообщений, документов и интерфейсов",
+    "limitations": "Verify meaning, terminology and formatting; language coverage varies.",
+    "limitationsRu": "Проверяйте смысл, терминологию и формат; поддержка языков различается."
   },
   {
     "id": "fastmetal-1.3b-qad",
@@ -2583,7 +3023,7 @@
     ],
     "format": "Safetensors / MLX",
     "runtime": "FastVideo MLX",
-    "use": "Text-to-video generation on Apple Silicon; 3-step DMD, INT8 DiT and TAEHV decode. See runtime instructions for auxiliary components.",
+    "use": "Compact Apple Silicon text-to-video checkpoint with INT8 DiT and a short distilled inference path. Suited to short animation studies and storyboard clips on supported Macs; use the documented FastVideo MLX components.",
     "license": "apache-2.0",
     "mirror": true,
     "hardware": "Apple Silicon unified memory",
@@ -2602,7 +3042,12 @@
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактный Apple Silicon-чекпоинт видео по тексту с INT8 DiT и коротким дистиллированным процессом. Подходит для короткой анимации и раскадровок на поддерживаемых Mac; используйте компоненты FastVideo MLX.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "fastmetal-5b-qad",
@@ -2614,7 +3059,7 @@
     ],
     "format": "Safetensors / MLX",
     "runtime": "FastVideo MLX",
-    "use": "Text-to-video generation on Apple Silicon; 3-step DMD, INT8 DiT and TAEHV decode. See runtime instructions for auxiliary components.",
+    "use": "Larger Apple Silicon FastMetal text-to-video checkpoint for short clips and scene iterations at the documented 480p/720p settings. Run through FastVideo MLX and verify the actual device and auxiliary components.",
     "license": "apache-2.0",
     "mirror": true,
     "hardware": "Apple Silicon unified memory",
@@ -2633,7 +3078,12 @@
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Более крупный FastMetal для создания короткого видео по тексту на Apple Silicon с указанными настройками 480p/720p. Используйте FastVideo MLX и проверяйте конкретное устройство и дополнительные компоненты.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "cogvideox-2b",
@@ -2645,7 +3095,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / CUDA",
-    "use": "Text-to-video, 720×480, 49 frames. Low-VRAM mode uses model/CPU offloading and VAE slicing/tiling.",
+    "use": "Compact text-to-video checkpoint for short prompt-driven motion clips. The documented low-VRAM Diffusers path uses CPU offload and VAE slicing or tiling; it still depends on separate system RAM.",
     "license": "apache-2.0",
     "mirror": true,
     "hardware": "NVIDIA GPU + system RAM",
@@ -2664,7 +3114,12 @@
     "licensePage": "https://www.apache.org/licenses/LICENSE-2.0",
     "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0.txt",
     "licenseNote": "Redistribution and commercial use allowed with license, original notices and change notices where applicable.",
-    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений."
+    "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением лицензии, исходных уведомлений и указанием изменений.",
+    "useRu": "Компактный чекпоинт видео по тексту для коротких роликов с движением. Документированный малый расход VRAM в Diffusers достигается выгрузкой на CPU и нарезкой VAE; отдельно нужна системная RAM.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "stable-video-diffusion-i2v",
@@ -2676,7 +3131,7 @@
     ],
     "format": "Safetensors",
     "runtime": "Diffusers / community VideoAi (MPS or CPU offload)",
-    "use": "Animate a still image; 14 frames per clip. Very slow experimental low-memory preset, not text-to-video.",
+    "use": "Image-to-video generator for turning a still image into a short animated clip. The experimental 8 GB Mac configuration trades speed and flexibility for memory savings; it is not a text-to-video model.",
     "license": "stable-video-diffusion-community",
     "mirror": false,
     "hardware": "Apple unified memory (experimental)",
@@ -2694,7 +3149,12 @@
     "licensePolicy": "unverified-terms",
     "licensePage": "https://stability.ai/license",
     "licenseNote": "Custom community license and usage conditions; keep upstream only until exact redistribution terms are reviewed.",
-    "licenseNoteRu": "Особые условия лицензии Stability AI; только оригинальный источник до проверки точных условий распространения."
+    "licenseNoteRu": "Особые условия лицензии Stability AI; только оригинальный источник до проверки точных условий распространения.",
+    "useRu": "Генератор видео из статичного изображения для создания короткой анимации. Экспериментальный режим Mac 8 ГБ экономит память ценой скорости и гибкости; модель не создаёт видео только по тексту.",
+    "examples": "Animate still images; short motion experiments",
+    "examplesRu": "Оживление статичных изображений; эксперименты с коротким движением",
+    "limitations": "Requires an input image; 8 GB Mac support is experimental and very slow.",
+    "limitationsRu": "Нужно входное изображение; запуск на Mac 8 ГБ экспериментальный и очень медленный."
   },
   {
     "id": "ltx-2.3-mlx-q4",
@@ -2707,7 +3167,7 @@
     ],
     "format": "Safetensors / MLX",
     "runtime": "Community ollamadiffuser / LTX MLX",
-    "use": "Distilled low-memory text-to-video with synchronized audio; community quantization.",
+    "use": "Community Q4 MLX conversion for distilled low-memory video generation with accompanying audio. Useful for experimenting on Macs with limited unified memory; use the exact community runtime and review the original license.",
     "license": "ltx-2-community-license-agreement",
     "mirror": false,
     "hardware": "Apple unified memory (experimental)",
@@ -2725,7 +3185,12 @@
     "licensePolicy": "recipient-conditions",
     "licensePage": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2",
     "licenseNote": "Source retains LTX community terms; recipient conditions cannot be enforced by an anonymous mirror.",
-    "licenseNoteRu": "Действуют условия LTX; анонимное зеркало не обеспечивает обязательные условия для получателя."
+    "licenseNoteRu": "Действуют условия LTX; анонимное зеркало не обеспечивает обязательные условия для получателя.",
+    "useRu": "Сторонняя Q4-конвертация MLX для дистиллированной генерации видео со звуком при малом объёме памяти. Подходит для экспериментов на Mac; нужны точная сторонняя среда и исходная лицензия.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "framepack-i2v",
@@ -2737,7 +3202,7 @@
     ],
     "format": "Safetensors",
     "runtime": "FramePack / CUDA",
-    "use": "Image-to-video and longer autoregressive video; requires upstream runtime and auxiliary encoder/decoder weights.",
+    "use": "Image-to-video checkpoint used in FramePack's autoregressive video workflow for animating references and longer sequences. A documented 6 GB VRAM configuration is not a statement about total system memory.",
     "license": "unverified",
     "mirror": false,
     "hardware": "NVIDIA GPU + system RAM",
@@ -2755,7 +3220,12 @@
     "licensePolicy": "unverified-terms",
     "licensePage": "https://huggingface.co/lllyasviel/FramePackI2V_HY",
     "licenseNote": "No explicit weight license verified in the checkpoint repository. The software license alone cannot authorize redistribution of the weights.",
-    "licenseNoteRu": "Явная лицензия весов не подтверждена; лицензии кода недостаточно для зеркалирования весов."
+    "licenseNoteRu": "Явная лицензия весов не подтверждена; лицензии кода недостаточно для зеркалирования весов.",
+    "useRu": "Чекпоинт видео из изображений для авторегрессионной схемы FramePack: анимация референсов и более длинных последовательностей. Указанные 6 ГБ VRAM не равны требованиям к системной памяти.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "longcat-video",
@@ -2767,7 +3237,7 @@
     ],
     "format": "Safetensors",
     "runtime": "LongCat-Video / CUDA",
-    "use": "Foundational text/image-to-video and continuation; also supplies shared components required by Avatar 1.6. High-end GPU runtime; exact minimum not verified.",
+    "use": "Foundational LongCat checkpoint for prompt-driven or image-conditioned video and continuation. Also provides shared components used by Avatar 1.6; requires a suitable high-end CUDA environment.",
     "license": "mit",
     "mirror": true,
     "hardware": "High-end NVIDIA GPU(s)",
@@ -2777,7 +3247,12 @@
     "licensePage": "https://huggingface.co/meituan-longcat/LongCat-Video",
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
     "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
-    "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE"
+    "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE",
+    "useRu": "Базовый LongCat для видео по тексту, изображениям и продолжения сцен. Также содержит общие компоненты Avatar 1.6; требуется подходящая мощная CUDA-среда.",
+    "examples": "Short clips, scene prototypes and animation studies",
+    "examplesRu": "Короткие ролики, прототипы сцен и эксперименты с анимацией",
+    "limitations": "Quality, continuity and memory depend on resolution, duration and runtime; do not assume real-time generation.",
+    "limitationsRu": "Качество, непрерывность и память зависят от разрешения, длительности и среды; не предполагается генерация в реальном времени."
   },
   {
     "id": "longcat-video-avatar-1.6",
@@ -2789,7 +3264,7 @@
     ],
     "format": "Safetensors / ONNX",
     "runtime": "LongCat-Video / CUDA",
-    "use": "Audio-driven single- and multi-character video and lip-sync, including continuation. BF16 and optional INT8 DiT, two LoRAs. Requires the shared LongCat-Video package; no verified small-memory profile.",
+    "use": "Audio-driven video avatar model for animating reference characters, lip synchronization and continuation of talking or singing scenes. The upstream CUDA pipeline supports single- and multi-character workflows and requires shared LongCat-Video components.",
     "license": "mit",
     "mirror": true,
     "hardware": "High-end NVIDIA GPU(s)",
@@ -2802,7 +3277,12 @@
     "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE",
     "dependencies": [
       "longcat-video"
-    ]
+    ],
+    "useRu": "Модель видеоаватаров по аудио для анимации персонажей по референсу, синхронизации губ и продолжения сцен разговора или пения. Исходная CUDA-среда поддерживает одного или нескольких персонажей и требует компонентов LongCat-Video.",
+    "examples": "Talking avatars; audio-driven lip synchronization",
+    "examplesRu": "Говорящие аватары; синхронизация губ по аудио",
+    "limitations": "Requires shared LongCat-Video components and authorized image/audio inputs.",
+    "limitationsRu": "Требуются общие компоненты LongCat-Video и разрешённые изображение и аудио."
   },
   {
     "id": "longcat-video-avatar-1.6-mlx",
@@ -2814,7 +3294,7 @@
     ],
     "format": "Safetensors / MLX",
     "runtime": "Community longcat-avatar-mlx (1.6 branch)",
-    "use": "Audio + portrait to a talking or singing video; converted Apple Silicon checkpoint. See model card for the exact fork and runtime.",
+    "use": "Community BF16 MLX conversion of LongCat Avatar 1.6 for generating talking or singing clips from a portrait and audio on Apple Silicon. The reported 64 GB configuration is not a guarantee of real-time performance.",
     "license": "mit",
     "mirror": true,
     "hardware": "Apple Silicon unified memory",
@@ -2834,6 +3314,11 @@
     "licenseNote": "Redistribution and commercial use allowed with original copyright and MIT license.",
     "licenseNoteRu": "Разрешены распространение и коммерческое использование с сохранением авторства и лицензии MIT.",
     "licenseUrl": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Video/main/LICENSE",
-    "licenseSource": "meituan-longcat/LongCat-Video-Avatar-1.6"
+    "licenseSource": "meituan-longcat/LongCat-Video-Avatar-1.6",
+    "useRu": "Сторонняя BF16 MLX-конвертация LongCat Avatar 1.6 для говорящих или поющих роликов по портрету и аудио на Apple Silicon. Описанная конфигурация 64 ГБ не гарантирует работу в реальном времени.",
+    "examples": "Talking or singing character clips on Apple Silicon",
+    "examplesRu": "Говорящие или поющие персонажи на Apple Silicon",
+    "limitations": "Community port; verify runtime and memory; use authorized likeness/audio.",
+    "limitationsRu": "Сторонний порт; проверяйте среду и память; используйте разрешённые внешность и аудио."
   }
 ]

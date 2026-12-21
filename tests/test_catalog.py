@@ -31,6 +31,13 @@ class CatalogTest(unittest.TestCase):
         self.assertIn("USAGE_POLICY.md", m["files"])
         self.assertFalse(matching_memory(m, "unified", 16))
 
+    def test_bilingual_model_details(self):
+        for model in MODELS:
+            for field in ("use", "examples", "limitations"):
+                self.assertTrue(model[field].strip(), model["id"])
+                self.assertTrue(model[field+"Ru"].strip(), model["id"])
+                self.assertNotEqual(model[field], model[field+"Ru"], model["id"])
+
     def test_tools_separate_from_weights(self):
         self.assertEqual(len(TOOLS), len({t["id"] for t in TOOLS}))
         self.assertTrue(all(t["kind"] == "tool" for t in TOOLS))
