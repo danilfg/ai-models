@@ -12,10 +12,48 @@
   Object.assign(strings.ru,{releaseFiles:"Все файлы релиза",guideNote:"GGUF-модели чата используют llama.cpp. Для генерации медиа необходим локальный сервер."});
   Object.assign(strings.en,{"mediaTitle": "Create images, video and audio in chat", "mediaIntro": "Open WebUI is the chat interface. A local media server generates the actual files; GGUF chat weights alone cannot do this.", "mediaImages": "Images", "mediaImagesInfo": "Connect our local Image API for supported Diffusers weights, or ComfyUI. Choose the image function and describe the picture.", "mediaVideo": "Video", "mediaVideoInfo": "Connect ComfyUI with a matching video workflow. The installed Open WebUI backend must support video generation.", "mediaAudio": "Audio and music", "mediaAudioInfo": "Speech uses a TTS service; music and sound generation can use OpenAPI tools enabled in a chat.", "mediaCaveat": "Documented integration paths, not tested one-click bundles. ComfyUI may need different checkpoint packaging. Install the runtime and dependencies separately.", "mediaDetails": "Setup instructions", "mediaMode": "Open WebUI via local service — setup required: ", "mediaUpstream": "Runtime / model guide", "image-api": "Run our local Image API on the downloaded Diffusers checkpoint. In Admin Settings → Images, choose OpenAI and point the image base URL to http://127.0.0.1:7865/v1. See setup instructions.", "comfy-image": "Connect ComfyUI (127.0.0.1:8188) in Images settings and load the matching API workflow. The workflow may require repackaged weights.", "comfy-video": "Connect ComfyUI (127.0.0.1:8188) in video settings with a matching API workflow. The workflow may require repackaged weights.", "tts": "Connect the local OpenAI-compatible speech server in Audio settings. Follow the runtime guide to prepare its model files.", "audio-tool": "Run our local audio API on the complete model folder. Add http://127.0.0.1:7865 as an OpenAPI tool server and enable it in chat.", "music-tool": "Run the ACE-Step local API server. Add its OpenAPI endpoint in Open WebUI, enable music generation and result-query tools in chat. A tool-capable chat model is required."});
   Object.assign(strings.ru,{"mediaTitle": "Создание фото, видео и аудио в чате", "mediaIntro": "Open WebUI — интерфейс чата. Файлы создаёт локальный сервер модели; GGUF для чата сам по себе этого не делает.", "mediaImages": "Изображения", "mediaImagesInfo": "Подключите наш локальный Image API для поддерживаемых весов Diffusers или ComfyUI. В чате выберите создание изображения и опишите картинку.", "mediaVideo": "Видео", "mediaVideoInfo": "Подключите ComfyUI с подходящим workflow. Версия Open WebUI должна поддерживать генерацию видео.", "mediaAudio": "Аудио и музыка", "mediaAudioInfo": "Для речи — локальный TTS-сервис; для музыки и звуков — инструменты OpenAPI, включаемые в чате.", "mediaCaveat": "Документированные способы интеграции, не протестированные сборки в один клик. ComfyUI может требовать другие форматы весов. Среду и зависимости нужно установить отдельно.", "mediaDetails": "Инструкция по настройке", "mediaMode": "Open WebUI через локальный сервер — нужна настройка: ", "mediaUpstream": "Инструкция среды / модели", "image-api": "Запустите наш Image API со скачанной папкой Diffusers. В Admin Settings → Images выберите OpenAI и адрес http://127.0.0.1:7865/v1. См. инструкцию.", "comfy-image": "Подключите ComfyUI (127.0.0.1:8188) в настройках изображений и загрузите подходящий API workflow. Могут понадобиться веса другой упаковки.", "comfy-video": "Подключите ComfyUI (127.0.0.1:8188) в настройках видео с подходящим API workflow. Могут понадобиться веса другой упаковки.", "tts": "Подключите локальный OpenAI-совместимый сервер синтеза речи в настройках Audio. Подготовьте веса по инструкции сервера.", "audio-tool": "Запустите наш локальный аудиосервер с полной папкой модели. Добавьте http://127.0.0.1:7865 как сервер OpenAPI и включите инструмент в чате.", "music-tool": "Запустите локальный API ACE-Step. Добавьте его OpenAPI в Open WebUI, включите создание музыки и получение результата в чате. Нужна чат-модель с поддержкой инструментов."});
+  Object.assign(strings.en,{
+    directIntro:"Download the model here, then follow the instructions for its runtime. No Registry commands or separate downloader required for published files.",
+    directFiles:"1. Download the model from GitHub",directChecking:"Checking whether the browser download is ready…",
+    directPending:"Not ready for browser download yet. This model is stored in the Registry, but its downloadable release is still being prepared. There is nothing to download from GitHub on this page yet.",
+    directApi:"Could not check the download with GitHub. Try again or use Hugging Face.",
+    directReady:"Ready to download from GitHub.",
+    directRelease:"Download model",releaseFiles:"View release files",retry:"Check again",readyZip:"Download model (ZIP)",readySingle:"Download model file",readyParts:"Start all downloads",
+    partsHelp:"Use Chrome or Edge on a computer. Allow multiple downloads if the browser asks. Wait for every file to finish, then use step 2. If a download is blocked or interrupted, open the individual file list and download the missing file. The page cannot see your browser's download completion.",
+    zipHelp:"Download the ZIP and extract it into a new folder named after the model. Keep the original file names and subfolders.",
+    singleHelp:"Save the file in Downloads. Do not rename it.",
+    manualFiles:"Download files individually",starting:"Requested downloads",requested:"Download requests sent. Check your browser's Downloads list; download any missing files from the list below.",
+    advancedDownload:"Advanced: registry and release details",registryExplanation:"Registry is a storage service for command-line clients, not a browser download page. The links above download ordinary GitHub Release assets.",
+    assembleTitle:"2. Assemble downloaded files",assembleInfo:"When all downloads are complete, click below. Choose the folder containing the downloaded files, then a different destination folder. Chrome or Edge will verify and restore the original model folder locally. Allow enough disk space for a second copy.",
+    finishTitle:"Next: open the model",finishGGUF:"Open Open WebUI Desktop. In Desktop Settings → Models, put the GGUF file(s) together in a model folder, then restart Desktop and select the model in a new chat.",
+    finishMedia:"This is a media model, not a chat GGUF. Do not put its files into the llama.cpp Models folder. Start its local media runtime with the complete model folder, then connect it in Open WebUI. Setup is separate; not a one-click install.",
+    finishOther:"The downloaded model is ready for its own runtime; follow the publisher’s setup instructions.",
+    mediaMode:"Works with Open WebUI through a separate local service (not direct import): ",
+    directInventory:"Original registry files (not browser downloads yet)"
+  });
+  Object.assign(strings.ru,{
+    directIntro:"Скачайте модель здесь, затем следуйте инструкции для её среды запуска. Для опубликованных файлов не нужен терминал или отдельный загрузчик.",
+    directFiles:"1. Скачать модель с GitHub",directChecking:"Проверяем, готова ли загрузка через браузер…",
+    directPending:"Пока нельзя скачать через браузер. Модель уже хранится в Registry, но готовый релиз файлов ещё публикуется. Кнопки скачивания с GitHub появятся после публикации.",
+    directApi:"Не удалось проверить загрузку на GitHub. Повторите проверку или используйте Hugging Face.",
+    directReady:"Модель готова к скачиванию с GitHub.",
+    directRelease:"Скачать модель",releaseFiles:"Файлы релиза",retry:"Проверить ещё раз",readyZip:"Скачать модель (ZIP)",readySingle:"Скачать файл модели",readyParts:"Начать скачивание всех файлов",
+    partsHelp:"Откройте страницу в Chrome или Edge на компьютере. Если браузер попросит, разрешите несколько загрузок. Дождитесь окончания всех загрузок и перейдите к шагу 2. Пропущенные или прерванные загрузки можно повторить через список отдельных файлов. Страница не видит, когда браузер завершил скачивание.",
+    zipHelp:"Скачайте ZIP и распакуйте в новую папку с названием модели. Сохраните исходные имена файлов и вложенные папки.",
+    singleHelp:"Сохраните файл в папку загрузок. Не переименовывайте его.",
+    manualFiles:"Скачать файлы по отдельности",starting:"Запрошены загрузки",requested:"Запросы на скачивание отправлены. Проверьте раздел загрузок браузера; недостающие файлы скачайте из списка ниже.",
+    advancedDownload:"Дополнительно: Registry и сведения о релизе",registryExplanation:"Registry — хранилище для специальных клиентов, а не страница обычной загрузки. Кнопки выше скачивают файлы из GitHub Releases.",
+    assembleTitle:"2. Собрать скачанные файлы",assembleInfo:"Когда все загрузки завершатся, нажмите кнопку ниже. Выберите папку со скачанными файлами, затем другую папку для сохранения. Chrome или Edge проверят файлы и восстановят исходную папку модели на вашем компьютере. Оставьте место для второй копии.",
+    finishTitle:"Далее: открыть модель",finishGGUF:"Откройте Open WebUI Desktop. В Desktop Settings → Models поместите GGUF-файлы в одну папку модели. Перезапустите Desktop, затем в новом чате выберите модель.",
+    finishMedia:"Это мультимедийная модель, а не GGUF для чата. Не помещайте её в папку моделей llama.cpp. Запустите подходящий локальный сервер с полной папкой модели и подключите его к Open WebUI. Среда устанавливается отдельно; запуск в один клик пока не реализован.",
+    finishOther:"Скачанная модель требует собственной среды запуска. Следуйте инструкции автора.",
+    mediaMode:"Работает с Open WebUI через отдельный локальный сервер (не прямой импорт): ",
+    directInventory:"Исходные файлы в Registry (ещё не доступны для загрузки через браузер)"
+  });
   let offlineAsset=null;
   let direct={ref:null,state:"idle",index:null,inventory:null};
   const id=new URLSearchParams(location.search).get("model"),page=document.body.dataset.page;
-  let m=null,meta={},record={},verified=false,loaded=false;
+  let m=null,meta={},record={},verified=false,loaded=false,browserIndex={models:{}};
   const $=id=>document.getElementById(id);
   const t=k=>strings[Site.lang()][k]||k;
   function link(label,path,external=false,primary=false){const a=document.createElement("a");a.textContent=label;a.href=external?path:Site.local(path);a.className="small-button"+(primary?" primary":"");if(external){a.target="_blank";a.rel="noopener noreferrer"}return a}
@@ -62,54 +100,83 @@
       $("model-size").replaceChildren(node("strong",lang==="ru"?"Объём скачивания":"Download size"),...lines.map(line=>node("span",line)));
       const actions=$("model-actions");
       actions.replaceChildren();
-      if(verified&&direct.index){
-        const weights=direct.index.files.filter(f=>/\.gguf$/i.test(f.path)&&!f.path.toLowerCase().includes("mmproj"));
-        if(direct.index.archive)actions.append(link(t("directRelease")+" · ZIP",DirectDownload.assetUrl(direct.index.tag,direct.index.archive.name),true,true));
-        else if(direct.index.files.length===1&&weights.length===1&&weights[0].parts.length===1)actions.append(link(t("directRelease"),DirectDownload.assetUrl(direct.index.tag,weights[0].parts[0].name),true,true));
-        else actions.append(link(t("directRelease"),DirectDownload.ROOT+"/tag/"+direct.index.tag,true,true));
-      }
-      actions.append(link(t("hfDownload"),hfUrl(),true));
-      if(compatible)actions.append(link(t("useWebUI"),"openwebui.html?model="+encodeURIComponent(m.id)+(media?"#media-setup":"#choose-model")));
-      if(verified)renderDirect();
+      if(compatible)actions.append(link(Site.lang()==="ru"?"Как подключить к Open WebUI":"How to connect to Open WebUI","openwebui.html?model="+encodeURIComponent(m.id)+(media?"#media-setup":"#choose-model")));
+      if(verified)renderDirect(gguf,media);
+      else actions.append(link(t("hfDownload"),hfUrl(),true));
       $("unavailable-actions").replaceChildren(link(t("hfDownload"),hfUrl(),true,true),link(t("browseModels"),"./#catalog"));
     }
   }
   function size(bytes){return bytes>=1e9?new Intl.NumberFormat(Site.lang(),{maximumFractionDigits:2}).format(bytes/1e9)+" GB":bytes>=1e6?Math.round(bytes/1e6)+" MB":Math.max(1,Math.round(bytes/1024))+" KB"}
   function node(tag,text){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n}
-  function renderDirect(){
+  function renderDirect(gguf,media){
     const ref=record.ref,tag=DirectDownload.tagFor(m.id,ref);
     if(direct.ref!==ref){
-      direct={ref,state:"checking",index:null,inventory:null};
+      const cached=DirectDownload.cachedIndex(browserIndex,m.id,ref);
+      direct={ref,state:cached?"ready":"checking",index:cached,inventory:null};
       get("download-inventory.json").then(data=>{if(direct.ref===ref){direct.inventory=data.models?.[m.id];render()}}).catch(()=>{});
       get(DirectDownload.API+encodeURIComponent(tag)).then(release=>{
         if(direct.ref!==ref)return;
         if(release.draft||release.tag_name!==tag)throw Error("Invalid release");
         const match=release.body?.match(/<!-- FILE_INDEX\n([\s\S]*?)\n-->/);
-        if(match){direct.index=DirectDownload.validate(JSON.parse(match[1]),m.id,ref);direct.state="ready"}else direct.state="external";
+        if(match){direct.index=DirectDownload.validate(JSON.parse(match[1]),m.id,ref);direct.state="ready"}else if(!direct.index)direct.state="external";
         render()
-      }).catch(e=>{if(direct.ref===ref){direct.state=e.status===404?"pending":"api";render()}});
+      }).catch(e=>{if(direct.ref===ref){if(e.status===404){direct.index=null;direct.state="pending"}else if(!direct.index)direct.state="api";render()}});
     }
     const current=direct.index, status=$("direct-status"),actions=$("direct-actions"),list=$("direct-list");
     status.textContent=t(({checking:"directChecking",pending:"directPending",api:"directApi",external:"directApi",ready:"directReady"})[direct.state]||"directChecking");
     actions.replaceChildren();list.replaceChildren();
-    actions.append(link("GitHub Registry", "https://github.com/danilfg/ai-models/pkgs/container/"+encodeURIComponent("ai-models/"+m.id),true));
-    $("assemble-panel").hidden=!current||!current.files.some(f=>f.parts.length>1||f.path.includes("/")||f.parts[0].name!==f.path);
+    const advanced=$("advanced-actions"),manual=$("manual-files"),help=$("download-help"),finish=$("finish-panel");
+    advanced.replaceChildren(link("GitHub Registry", "https://github.com/danilfg/ai-models/pkgs/container/"+encodeURIComponent("ai-models/"+m.id),true),link(t("directBuild"),"https://github.com/danilfg/ai-models/actions/workflows/publish-browser-models.yml",true));
+    $("assemble-panel").hidden=true;manual.hidden=true;help.hidden=true;finish.hidden=true;
     $("index-fallback").hidden=!(direct.state==="external"||direct.state==="api");
     if(current){
-      if(current.archive)actions.append(link(t("directRelease")+" · ZIP · "+size(current.archive.size),DirectDownload.assetUrl(tag,current.archive.name),true,true));
-      actions.append(link(t("releaseFiles"),DirectDownload.ROOT+"/tag/"+tag,true,!current.archive),link("download-index.json",DirectDownload.assetUrl(tag,"download-index.json"),true));
+      const plan=DirectDownload.plan(current);
+      help.hidden=false;help.textContent=t(plan.kind==="zip"?"zipHelp":plan.kind==="single"?"singleHelp":"partsHelp");
+      $("assemble-panel").hidden=plan.kind!=="parts";
+      manual.hidden=plan.kind!=="parts";
+      if(plan.kind!=="parts"){
+        const p=plan.files[0];
+        const a=link(t(plan.kind==="zip"?"readyZip":"readySingle")+" · "+size(p.size),DirectDownload.assetUrl(tag,p.name),true,true);
+        a.target="_self";a.download=p.name;actions.append(a);
+      }else{
+        const b=node("button",t("readyParts")+" · "+plan.files.length+" · "+size(plan.bytes));b.type="button";b.className="small-button primary";
+        b.onclick=()=>requestDownloads(tag,plan.files,b);actions.append(b);
+      }
+      advanced.append(link(t("releaseFiles"),DirectDownload.ROOT+"/tag/"+tag,true),link("download-index.json",DirectDownload.assetUrl(tag,"download-index.json"),true));
       for(const f of current.files){
         const row=node("div");row.className="direct-row";
         const title=node("span",f.path+" · "+size(f.size));title.className="file-name";
-        if(f.parts.length===1)row.append(title,link(t("directDownload"),DirectDownload.assetUrl(tag,f.parts[0].name),true));
-        else {const details=node("details"),summary=node("summary");summary.append(title,node("span"," · "+f.parts.length+" "+t("directPart").toLowerCase()));details.append(summary);const parts=node("div");parts.className="model-actions";f.parts.forEach((p,i)=>parts.append(link(t("directPart")+" "+(i+1)+" · "+size(p.size),DirectDownload.assetUrl(tag,p.name),true)));details.append(parts);row.append(details)}
+        const downloads=f.parts.map((p,i)=>{
+          const a=link(f.parts.length===1?t("directDownload"):t("directPart")+" "+(i+1)+" · "+size(p.size),DirectDownload.assetUrl(tag,p.name),true);a.target="_self";return a;
+        });
+        if(f.parts.length===1)row.append(title,downloads[0]);
+        else {const details=node("details"),summary=node("summary");summary.append(title,node("span"," · "+f.parts.length+" "+t("directPart").toLowerCase()));details.append(summary);const parts=node("div");parts.className="model-actions";parts.append(...downloads);details.append(parts);row.append(details)}
         list.append(row)
       }
+      finish.hidden=false;$("finish-title").textContent=t("finishTitle");$("finish-info").textContent=t(media?"finishMedia":gguf?"finishGGUF":"finishOther");
+      $("finish-actions").replaceChildren(media||gguf?link(t("useWebUI"),"openwebui.html?model="+encodeURIComponent(m.id)+(media?"#media-setup":"#choose-model"),false,true):link(t("hfDescribe"),href(),true,true));
     }else{
-      if(direct.state==="api"||direct.state==="external")actions.append(link(t("releaseFiles"),DirectDownload.ROOT+"/tag/"+tag,true,true));
-      actions.append(link(t("directBuild"),"https://github.com/danilfg/ai-models/actions/workflows/publish-browser-models.yml",true));
-      if(direct.inventory?.ref===ref){const details=node("details");details.append(node("summary",t("directInventory")+" · "+size(direct.inventory.bytes)));const ul=node("ul");direct.inventory.files.forEach(([name,bytes])=>ul.append(node("li",name+" · "+size(bytes))));details.append(ul);list.append(details)}
+      $("download-progress").hidden=true;
+      if(direct.state!=="checking"){const retry=node("button",t("retry"));retry.type="button";retry.className="small-button";retry.onclick=()=>{direct.ref=null;render()};actions.append(retry)}
+      actions.append(link(t("hfDownload"),hfUrl(),true,true));
+      if(direct.state==="api"||direct.state==="external")advanced.append(link(t("releaseFiles"),DirectDownload.ROOT+"/tag/"+tag,true));
+      if(direct.inventory?.ref===ref){const details=node("details");details.append(node("summary",t("directInventory")+" · "+size(direct.inventory.bytes)));const ul=node("ul");direct.inventory.files.forEach(([name,bytes])=>ul.append(node("li",name+" · "+size(bytes))));details.append(ul);advanced.append(details)}
     }
+  }
+  let requesting=false;
+  async function requestDownloads(tag,files,button){
+    if(requesting)return;
+    requesting=true;button.disabled=true;
+    const status=$("download-progress");status.hidden=false;
+    try{
+      for(let i=0;i<files.length;i++){
+        const a=node("a");a.href=DirectDownload.assetUrl(tag,files[i].name);a.download=files[i].name;a.hidden=true;
+        document.body.append(a);a.click();a.remove();
+        status.textContent=t("starting")+" "+(i+1)+"/"+files.length;
+        if(i+1<files.length)await new Promise(r=>setTimeout(r,500));
+      }
+      status.textContent=t("requested");
+    }finally{requesting=false;button.disabled=false}
   }
   if(page==="download"){
     $("index-file").onchange=async()=>{try{const file=$("index-file").files[0];if(!file||file.size>2e6)throw Error("Invalid index file");direct.index=DirectDownload.validate(JSON.parse(await file.text()),m.id,record.ref);direct.state="ready";render()}catch(e){$("direct-status").textContent=e.message}};
@@ -122,7 +189,8 @@
   }).catch(()=>{});
   document.addEventListener("site:language",render);
   render();
-  if(id)Promise.all([get("models.json"),get("catalog-meta.json"),get("status.json")]).then(([models,metadata,status])=>{
+  if(id)Promise.all([get("models.json"),get("catalog-meta.json"),get("status.json"),get("browser-downloads.json").catch(()=>({models:{}}))]).then(([models,metadata,status,downloads])=>{
+    browserIndex=downloads;
     m=models.find(x=>x.id===id)||null;
     if(m){meta=metadata.models?.[id]||{};if(meta.source!==m.source)meta={};setRecord(status)}
     loaded=true;render();

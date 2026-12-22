@@ -59,3 +59,30 @@ assert.match(index,/<dialog id="detail-dialog"/);
 assert.match(index,/id="detail-close"[^>]*aria-label=/);
 assert.match(index,/id="grid" class="model-grid compact-list"/);
 console.log("Compact-view controls and dialog checks passed");
+
+// Browser-ready releases must be pinned to the current mirror digest.
+// Registry-only models are never returned by the browser-download filter.
+const Direct=require("../docs/direct-download.js");
+const downloadIndex=data("browser-downloads");
+const ready=new Set();
+for(const [id,index] of Object.entries(downloadIndex.models)){
+  const model=models.find(m=>m.id===id);
+  assert(model&&ghAvailable(model,status),id);
+  const validated=Direct.cachedIndex(downloadIndex,id,status.models[id].ref);
+  assert(validated,id);
+  const plan=Direct.plan(validated);
+  assert(plan.files.length>0&&plan.bytes>0);
+  assert(plan.files.every(p=>p.size<2147483648&&Direct.assetUrl(index.tag,p.name).startsWith("https://github.com/danilfg/ai-models/releases/download/")));
+  assert.equal(Direct.cachedIndex(downloadIndex,id,"ghcr.io/danilfg/ai-models/"+id+"@sha256:"+"f".repeat(64)),null);
+  ready.add(id);
+}
+assert(ready.size>0);
+assert.deepEqual(select({source:"github",browserReady:ready}).map(m=>m.id).sort(),[...ready].sort());
+assert.equal(select({source:"github",browserReady:new Set()}).length,0);
+const p=Direct.plan({files:[{path:"test.gguf",parts:[{name:"test.gguf",size:5}]}]});
+assert.equal(p.kind,"single");
+assert.equal(Direct.plan({files:[{path:"folder/test.gguf",parts:[{name:"test.gguf",size:5}]}]}).kind,"parts");
+assert.equal(Direct.plan({archive:{name:"model.zip",size:2},files:[{parts:[{name:"file",size:3}]}]}).kind,"zip");
+assert(read("download.html").includes('class="advanced-download"'));
+assert(read("download.html").includes('id="manual-files"'));
+console.log("Verified release download plans and real availability checks passed");

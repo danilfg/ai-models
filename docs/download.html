@@ -9,11 +9,14 @@
 <p class="intro-text" data-i="directIntro">Download the actual model files from this repository. No installer or separate download application.</p>
 <section class="panel selected-model" id="model-context" hidden><h2 id="model-name"></h2><p id="model-mode"></p><div class="model-id" id="model-id"></div><div class="download-size" id="model-size"></div><div class="model-actions" id="model-actions"></div></section>
 <section class="panel" id="download" hidden>
-<h2 data-i="directFiles">Model files</h2><p id="direct-status" aria-live="polite"></p>
+<h2 data-i="directFiles">1. Download the model</h2><p id="direct-status" aria-live="polite"></p>
 <div id="direct-actions" class="model-actions"></div>
-<div id="direct-list"></div>
-<div id="assemble-panel" hidden><h3 data-i="assembleTitle">Assemble downloaded files</h3><p data-i="assembleInfo">If the model has parts or subfolders, download all its files above, then select the folder containing them. Chrome or Edge can check the hashes and restore the original model directory locally. Your files never leave your computer.</p><button class="small-button primary" type="button" id="assemble" data-i="assembleButton">Assemble downloaded files</button><p id="assemble-status" aria-live="polite"></p><p class="footnote" data-i="assembleFallback">For browsers without folder access, see the README for manually joining large file parts.</p></div>
-<div id="index-fallback" hidden><p data-i="indexHelp">If GitHub's API is unavailable, download download-index.json from the release and open it here.</p><input type="file" id="index-file" accept=".json,application/json"></div>
+<p id="download-help" class="download-help" hidden></p>
+<p id="download-progress" class="download-progress" aria-live="polite" hidden></p>
+<details id="manual-files" hidden><summary data-i="manualFiles">Download files individually</summary><div id="direct-list"></div></details>
+<div id="assemble-panel" hidden><h3 data-i="assembleTitle">2. Assemble downloaded files</h3><p data-i="assembleInfo">If the model has parts or subfolders, download all its files above, then select the folder containing them. Chrome or Edge can check the hashes and restore the original model directory locally. Your files never leave your computer.</p><button class="small-button primary" type="button" id="assemble" data-i="assembleButton">Assemble downloaded files</button><p id="assemble-status" aria-live="polite"></p><p class="footnote" data-i="assembleFallback">For browsers without folder access, see the README for manually joining large file parts.</p></div>
+<div id="finish-panel" hidden><h3 id="finish-title"></h3><p id="finish-info"></p><div id="finish-actions" class="model-actions"></div></div>
+<details class="advanced-download"><summary data-i="advancedDownload">Advanced: registry and release details</summary><p data-i="registryExplanation">Registry packages are intended for tools such as ORAS, not regular browser downloads.</p><div id="advanced-actions" class="model-actions"></div><div id="index-fallback" hidden><p data-i="indexHelp">If GitHub's API is unavailable, download download-index.json from the release and open it here.</p><input type="file" id="index-file" accept=".json,application/json"></div></details>
 </section>
 <section class="panel" id="download-unavailable" hidden><p data-i="downloadUnavailable">A publicly verified GitHub package is not available for this model. Use Hugging Face instead.</p><div class="model-actions" id="unavailable-actions"></div></section>
 <footer><a href="https://github.com/danilfg/ai-models" data-i="readme">README & advanced setup</a><a href="https://github.com/danilfg/ai-models/blob/main/LICENSES.md" data-i="licenses">Licenses</a></footer>
