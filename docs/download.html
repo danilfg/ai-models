@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Models Hub — Download model</title><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="setup.css"><script src="site.js" defer></script><script src="setup.js" defer></script></head><body data-page="download"><header><nav class="nav"><a class="brand" href="./" data-home>AI Models <span>Hub</span></a><div class="nav-links">
+<a href="openwebui.html" data-local data-site="interface">Download Open WebUI</a>
+<a href="https://github.com/danilfg/ai-models/releases" data-site="releases">Releases</a>
+<a href="https://github.com/danilfg/ai-models" target="_blank" rel="noopener noreferrer" class="star" id="star-link"><span aria-hidden="true">☆</span> <span data-site="star">Star on GitHub</span><span id="star-count" hidden></span></a>
+<div class="languages" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-lang="ru" aria-pressed="false" aria-label="Русский">RU</button></div>
+</div></nav></header>
+<main class="setup">
+<h1 data-i="downloadTitle">Download from GitHub</h1><p class="intro-text" data-i="downloadIntro">The model downloader saves verified weights from GitHub Registry. Choose your operating system and open the downloader.</p>
+<section class="panel selected-model" id="model-context" hidden><h2 id="model-name"></h2><p id="model-mode"></p><div class="model-id" id="model-id"></div><div class="model-actions" id="model-actions"></div></section>
+<section class="panel" id="download" hidden><h2 data-i="downloaderTitle">Download the model downloader</h2>
+<div class="setup-grid">
+<div class="device"><h3>macOS</h3><a class="small-button primary" href="https://github.com/danilfg/ai-models/releases/download/model-downloader-v0.5.0/model-downloader-macos-arm64.zip">Apple Silicon · ZIP</a><a class="small-button" href="https://github.com/danilfg/ai-models/releases/download/model-downloader-v0.5.0/model-downloader-macos-x64.zip">Intel · ZIP</a></div>
+<div class="device"><h3>Windows</h3><a class="small-button primary" href="https://github.com/danilfg/ai-models/releases/download/model-downloader-v0.5.0/model-downloader-windows-x64.zip">Intel / AMD · ZIP</a><p class="footnote" data-i="windowsArm">On ARM64, Windows x64 emulation is required.</p></div>
+<div class="device"><h3>Ubuntu / Linux</h3><a class="small-button primary" href="https://github.com/danilfg/ai-models/releases/download/model-downloader-v0.5.0/model-downloader-linux-x64.tar.gz">x64 · TAR.GZ</a><a class="small-button" href="https://github.com/danilfg/ai-models/releases/download/model-downloader-v0.5.0/model-downloader-linux-arm64.tar.gz">ARM64 · TAR.GZ</a></div>
+</div>
+<ol><li data-i="downloadStep1">Extract the archive and open Model Downloader.</li><li data-i="downloadStep2">Search for the selected model by name.</li><li id="download-step3" data-i="downloadStep3">Click Download model and wait for verification.</li></ol>
+<p class="footnote" data-i="unsigned">These independent downloader builds are unsigned. The model weights are verified on download. No separate Python or ORAS installation is required.</p>
+</section><section class="panel" id="download-unavailable" hidden><p data-i="downloadUnavailable">A publicly verified GitHub package is not available for this model. Use Hugging Face instead.</p><div class="model-actions" id="unavailable-actions"></div></section>
+<footer><a href="https://github.com/danilfg/ai-models" data-i="readme">README & advanced setup</a><a href="https://github.com/danilfg/ai-models/blob/main/LICENSES.md" data-i="licenses">Licenses</a></footer>
+</main></body></html>

@@ -6,16 +6,16 @@ A public catalog and independent GitHub Container Registry (GHCR) mirror of loca
 
 **[Browse and filter the catalog](https://danilfg.github.io/ai-models/)** · [Registry snapshots and exact download commands](https://github.com/danilfg/ai-models/releases) · [Packages](https://github.com/danilfg/ai-models/packages) · [Model manifest](models.json) · [License audit for every model](LICENSES.md)
 
-**97 model entries across 18 task categories, plus 11 video production tools.** Choose a task: text/reasoning, coding, translation, photo analysis, image generation/editing, video analysis/generation, audio analysis/generation, speech recognition/synthesis, music analysis/generation, browser agents, extraction, semantic search or OCR. Filter by system RAM, dedicated GPU VRAM, Apple unified memory, format and publication status. [Browse video production tools](https://danilfg.github.io/ai-models/tools.html) separately. English is the default language; switch to Russian using the **Русский** button. Your language choice is remembered on both catalog pages. Every model has a bilingual description, example uses and limitations.
+**97 model entries across 18 task categories, plus 11 video production tools.** Choose a task: text/reasoning, coding, translation, photo analysis, image generation/editing, video analysis/generation, audio analysis/generation, speech recognition/synthesis, music analysis/generation, browser agents, extraction, semantic search or OCR. Filter by system RAM, dedicated GPU VRAM, Apple unified memory, format, OS, download source, and Open WebUI compatibility. [Browse video production tools](https://danilfg.github.io/ai-models/?task=video_tools) directly in the main catalog. English is the default; switch languages using **EN / RU**. Your choice is remembered across pages. Dates are verified HF repository publication dates unless an official model release date is available. Every model has a bilingual description, example uses and limitations.
 
 [Model directory](#all-models-by-primary-task) · [Video production tools](#video-production-tools)
 
 ## Use models in Open WebUI (recommended)
 
-**[Download the interface and model downloader](https://danilfg.github.io/ai-models/openwebui.html)** — official Desktop installers for macOS (Intel and Apple Silicon), Windows and Linux.
+**[Download Open WebUI](https://danilfg.github.io/ai-models/openwebui.html)** — official Desktop installers for macOS (Intel and Apple Silicon), Windows and Linux.
 
 1. Install and open the original Open WebUI Desktop; select **Get Started** and enable its optional llama.cpp runtime.
-2. On the catalog, select a model and choose **Download & use in Open WebUI**. Download the separate AI Models Hub Model Downloader, choose the model, and click **Download & import into Open WebUI**. If prompted, select the existing folder shown in Desktop Settings → Models.
+2. In the catalog, select a model marked Open WebUI. Choose **Download from GitHub** (if available) to get the model downloader, then select that model and click **Download & import into Open WebUI**. Alternatively, download the checkpoint files from Hugging Face and copy them into the Desktop models folder. If prompted, select the existing folder shown in Desktop Settings → Models.
 3. When verified download and import are complete, quit and reopen Desktop, choose the model in a new chat, and start using it.
 
 The downloader imports compatible GGUF checkpoints from GHCR, including their shards and visual projectors, into the existing Desktop model directory. It does not modify Open WebUI, install a second chat, or require manually launching llama.cpp. Other formats are download-only and need their specific runtime; upstream-only entries remain linked to the publisher. Architecture support and memory requirements still apply.
@@ -114,7 +114,7 @@ No confirmed 8 GB system-RAM-only video generation profile is claimed. Experimen
 
 ## Video production tools
 
-[Searchable tool catalog](https://danilfg.github.io/ai-models/tools.html) · [Machine-readable tools](tools.json) · `ai-models tools --search subtitles`
+[Searchable tool catalog](https://danilfg.github.io/ai-models/?task=video_tools) · [Machine-readable tools](tools.json) · `ai-models tools --search subtitles`
 
 These are software/agent skills, not model checkpoints. They are listed with their official GitHub repositories rather than published as GGUF/weight packages. No RAM claim is made without a specific execution configuration. A coding agent, models, API credentials or media assets may still be required.
 
@@ -136,8 +136,6 @@ The catalog and downloader are generated from `models.json` and `tools.json`. To
 
 ## Local Playground — download and try a model
 
-**[Open the Playground setup guide](https://danilfg.github.io/ai-models/playground.html)**
-
 Install Python 3.10+ and the local runtimes once. On macOS with Homebrew:
 
 ```bash
@@ -146,7 +144,7 @@ python -m pip install --upgrade https://github.com/danilfg/ai-models/archive/ref
 ai-models playground
 ```
 
-On Windows or Linux, follow the linked setup guide for ORAS and the inference engines. If the CLI is not on PATH, use `python -m ai_models playground`.
+On Windows or Linux, install [ORAS](https://oras.land/docs/installation/), [llama.cpp](https://github.com/ggml-org/llama.cpp) and [whisper.cpp](https://github.com/ggml-org/whisper.cpp) as needed. If the CLI is not on PATH, use `python -m ai_models playground`.
 
 The browser opens a local dashboard: search models, select a memory tier, download verified files from GHCR, and launch the supported test interface. Cached files are reused after checksum validation. For direct launch:
 
@@ -160,7 +158,7 @@ ai-models try whisper-base-multilingual
 - **Speech recognition:** the [whisper.cpp server](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) with audio uploads and transcription.
 - **Other formats and generation pipelines:** downloads and upstream documentation are available where permitted; image/video/music generation and other specialist inference interfaces are not yet integrated.
 
-The automatic launch adapters cover 21 catalog entries by runtime/format, subject to package availability, hardware and engine architecture support. Memory tiers are guidance, not guarantees. GitHub Pages serves the setup instructions and catalog; inference runs on your own computer, not on GitHub. No hosted inference API or API key is required. Keep the terminal running, stop the runtime from the dashboard or press Ctrl+C to exit. Weights default to `~/.ai-models/models`.
+The automatic launch adapters cover 21 catalog entries by runtime/format, subject to package availability, hardware and engine architecture support. Memory tiers are guidance, not guarantees. GitHub Pages serves the model catalog; inference runs on your own computer, not on GitHub. No hosted inference API or API key is required. Keep the terminal running, stop the runtime from the dashboard or press Ctrl+C to exit. Weights default to `~/.ai-models/models`.
 
 <!-- BEGIN MODEL DIRECTORY -->
 ## All models by primary task
