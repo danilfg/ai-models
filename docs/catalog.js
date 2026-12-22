@@ -4,8 +4,8 @@ const Size=typeof module!=="undefined"?require("./download-size.js"):window.Down
 const ROOT = "https://github.com/danilfg/ai-models";
 const HF = "https://huggingface.co/";
 const TITLES = {
-  en:{hero:"Find your local AI model",intro:"Choose a task, select your memory and download a model that fits your computer.",interface:"Download Open WebUI",releases:"Releases",star:"Star on GitHub",models:"models",githubAvailable:"available from GitHub",tools:"tools",step1:"Download the interface",step1Text:"Get Open WebUI Desktop for your operating system.",step2:"Download a model",step2Text:"Find a model below and select a download source.",step3:"Select it in Open WebUI",step3Text:"Select a GGUF chat model, or connect a local media service.",browse:"Browse models",guide:"View instructions",filters:"Filters",task:"Task",memoryType:"Memory type",source:"Download source",availableMemory:"Available memory",custom:"Custom memory (GB)",os:"Operating system",format:"Format",guiOnly:"Compatible with Open WebUI (incl. local services)",experimental:"Include experimental configurations",memoryHint:"Memory estimates are not guarantees. GPU VRAM and system RAM are separate; Apple Silicon uses unified memory.",reset:"Reset filters",footer:"OS tags describe runtime support, not a guarantee of inference. Model size, GPU and dependencies matter. Repository publication dates may differ from original model release dates.",readme:"README & advanced setup",licenses:"Licenses",all:"All",any:"Any",ram:"System RAM (CPU)",vram:"GPU VRAM",unified:"Apple unified memory",general:"General estimate",newest:"Newest first",smallest:"Lowest memory",name:"Name A–Z",search:"Search models and tools…",loading:"Loading catalog…",error:"Could not load catalog data. Reload the page or open GitHub.",no:"No matches. Try changing the filters.",cpuVideo:"No documented CPU-only system-RAM profile matches this video-generation selection. An 8 GB VRAM result does not mean an 8 GB RAM computer can run it. Try GPU VRAM or Apple unified memory.",sourceGithub:"GitHub mirror",sourceHF:"Hugging Face",fromGithub:"Download from GitHub",fromHF:"Download from Hugging Face",describeHF:"Description on Hugging Face",useWebUI:"Use in Open WebUI",howToTest:"How to test",howToRun:"How to run",desc:"Description, use cases & limitations",technical:"Technical details",runtime:"Runtime",license:"License",hardware:"Hardware",dependencies:"Required models",examples:"Example uses",limitations:"Limitations",documented:"Documented",estimate:"Estimate",exp:"Experimental",dateHF:"HF repository date",dateRelease:"Released",dateYear:"Catalog year",osUnknown:"OS not verified",osTitle:"Runtime support only; model/hardware compatibility is not guaranteed.",hfMulti:"Multi-file checkpoint — download all required files. Individual links are below.",hfTree:"Download the checkpoint files from the publisher’s latest file list.",hfGated:"Publisher may require sign-in and acceptance of its terms.",files:"Required download files",toolTag:"Software tool",videoTools:"Video editing & production tools",toolOpen:"Open project on GitHub",toolNeeds:"Requirements",toolNote:"Software, not downloadable model weights.",publicAsOf:"GitHub availability checked",openRepo:"Open GitHub repository",osMac:"macOS",osWin:"Windows",osUbuntu:"Ubuntu",starCount:"GitHub stars"},
-  ru:{hero:"Выберите локальную AI-модель",intro:"Укажите задачу и память, затем скачайте модель, подходящую для вашего компьютера.",interface:"Скачать Open WebUI",releases:"Релизы",star:"Поставить звезду",models:"моделей",githubAvailable:"доступно с GitHub",tools:"инструментов",step1:"Скачайте интерфейс",step1Text:"Установите Open WebUI Desktop для вашей операционной системы.",step2:"Скачайте модель",step2Text:"Выберите модель ниже и источник загрузки.",step3:"Выберите модель в Open WebUI",step3Text:"Выберите GGUF для чата или подключите локальный сервер медиа.",browse:"Выбрать модель",guide:"Открыть инструкцию",filters:"Фильтры",task:"Задача",memoryType:"Тип памяти",source:"Откуда скачать",availableMemory:"Доступная память",custom:"Своя память (ГБ)",os:"Операционная система",format:"Формат",guiOnly:"Совместимо с Open WebUI (включая локальные серверы)",experimental:"Включать экспериментальные конфигурации",memoryHint:"Объём памяти — ориентир. VRAM видеокарты и системная RAM — разные вещи; Apple Silicon использует общую память.",reset:"Сбросить фильтры",footer:"Метки ОС относятся к поддержке среды запуска, а не гарантии работы модели. Важны размер, GPU и зависимости. Дата репозитория может отличаться от даты первоначального выпуска модели.",readme:"README и расширенная настройка",licenses:"Лицензии",all:"Все",any:"Любая",ram:"Системная RAM (CPU)",vram:"VRAM видеокарты",unified:"Общая память Apple",general:"Общий ориентир",newest:"Сначала новые",smallest:"Меньше памяти",name:"По названию",search:"Поиск моделей и инструментов…",loading:"Загрузка каталога…",error:"Не удалось загрузить каталог. Обновите страницу или откройте GitHub.",no:"Нет совпадений. Попробуйте изменить фильтры.",cpuVideo:"Для выбранного объёма системной RAM нет подтверждённого профиля генерации видео только на CPU. 8 ГБ VRAM не означают, что хватит 8 ГБ RAM. Попробуйте VRAM или общую память Apple.",sourceGithub:"GitHub",sourceHF:"Hugging Face",fromGithub:"Скачать с GitHub",fromHF:"Скачать с Hugging Face",describeHF:"Описание на Hugging Face",useWebUI:"Использовать в Open WebUI",howToTest:"Как протестировать",howToRun:"Как запустить",desc:"Описание, сценарии и ограничения",technical:"Технические подробности",runtime:"Среда запуска",license:"Лицензия",hardware:"Оборудование",dependencies:"Необходимые модели",examples:"Примеры применения",limitations:"Ограничения",documented:"Подтверждено",estimate:"Ориентир",exp:"Экспериментально",dateHF:"Дата репозитория HF",dateRelease:"Выпуск",dateYear:"Год по каталогу",osUnknown:"ОС не проверена",osTitle:"Поддержка среды запуска; работа конкретной модели зависит от оборудования.",hfMulti:"Модель из нескольких файлов — скачайте все необходимые части. Прямые ссылки ниже.",hfTree:"Откройте актуальный список файлов модели у автора.",hfGated:"Автор может потребовать вход и принятие условий.",files:"Необходимые файлы для скачивания",toolTag:"Программный инструмент",videoTools:"Монтаж и видеоинструменты",toolOpen:"Открыть проект на GitHub",toolNeeds:"Требования",toolNote:"Программа, а не веса модели.",publicAsOf:"Доступность GitHub проверена",openRepo:"Открыть GitHub-репозиторий",osMac:"macOS",osWin:"Windows",osUbuntu:"Ubuntu",starCount:"Звёзды GitHub"},
+  en:{viewList:"List",viewCards:"Cards",viewLabel:"Catalog view",closeDetails:"Close details",sizeUnknown:"Size not verified",hfRepo:"HF repo",downloadLabel:"Download size",hero:"Find your local AI model",intro:"Choose a task, select your memory and download a model that fits your computer.",interface:"Download Open WebUI",releases:"Releases",star:"Star on GitHub",models:"models",githubAvailable:"available from GitHub",tools:"tools",step1:"Download the interface",step1Text:"Get Open WebUI Desktop for your operating system.",step2:"Download a model",step2Text:"Find a model below and select a download source.",step3:"Select it in Open WebUI",step3Text:"Select a GGUF chat model, or connect a local media service.",browse:"Browse models",guide:"View instructions",filters:"Filters",task:"Task",memoryType:"Memory type",source:"Download source",availableMemory:"Available memory",custom:"Custom memory (GB)",os:"Operating system",format:"Format",guiOnly:"Compatible with Open WebUI (incl. local services)",experimental:"Include experimental configurations",memoryHint:"Memory estimates are not guarantees. GPU VRAM and system RAM are separate; Apple Silicon uses unified memory.",reset:"Reset filters",footer:"OS tags describe runtime support, not a guarantee of inference. Model size, GPU and dependencies matter. Repository publication dates may differ from original model release dates.",readme:"README & advanced setup",licenses:"Licenses",all:"All",any:"Any",ram:"System RAM (CPU)",vram:"GPU VRAM",unified:"Apple unified memory",general:"General estimate",newest:"Newest first",smallest:"Lowest memory",name:"Name A–Z",search:"Search models and tools…",loading:"Loading catalog…",error:"Could not load catalog data. Reload the page or open GitHub.",no:"No matches. Try changing the filters.",cpuVideo:"No documented CPU-only system-RAM profile matches this video-generation selection. An 8 GB VRAM result does not mean an 8 GB RAM computer can run it. Try GPU VRAM or Apple unified memory.",sourceGithub:"GitHub mirror",sourceHF:"Hugging Face",fromGithub:"Download from GitHub",fromHF:"Download from Hugging Face",describeHF:"Description on Hugging Face",useWebUI:"Use in Open WebUI",howToTest:"How to test",howToRun:"How to run",desc:"Description, use cases & limitations",technical:"Technical details",runtime:"Runtime",license:"License",hardware:"Hardware",dependencies:"Required models",examples:"Example uses",limitations:"Limitations",documented:"Documented",estimate:"Estimate",exp:"Experimental",dateHF:"HF repository date",dateRelease:"Released",dateYear:"Catalog year",osUnknown:"OS not verified",osTitle:"Runtime support only; model/hardware compatibility is not guaranteed.",hfMulti:"Multi-file checkpoint — download all required files. Individual links are below.",hfTree:"Download the checkpoint files from the publisher’s latest file list.",hfGated:"Publisher may require sign-in and acceptance of its terms.",files:"Required download files",toolTag:"Software tool",videoTools:"Video editing & production tools",toolOpen:"Open project on GitHub",toolNeeds:"Requirements",toolNote:"Software, not downloadable model weights.",publicAsOf:"GitHub availability checked",openRepo:"Open GitHub repository",osMac:"macOS",osWin:"Windows",osUbuntu:"Ubuntu",starCount:"GitHub stars"},
+  ru:{viewList:"Список",viewCards:"Карточки",viewLabel:"Вид каталога",closeDetails:"Закрыть подробности",sizeUnknown:"Размер не проверен",hfRepo:"Репозиторий HF",downloadLabel:"Объём скачивания",hero:"Выберите локальную AI-модель",intro:"Укажите задачу и память, затем скачайте модель, подходящую для вашего компьютера.",interface:"Скачать Open WebUI",releases:"Релизы",star:"Поставить звезду",models:"моделей",githubAvailable:"доступно с GitHub",tools:"инструментов",step1:"Скачайте интерфейс",step1Text:"Установите Open WebUI Desktop для вашей операционной системы.",step2:"Скачайте модель",step2Text:"Выберите модель ниже и источник загрузки.",step3:"Выберите модель в Open WebUI",step3Text:"Выберите GGUF для чата или подключите локальный сервер медиа.",browse:"Выбрать модель",guide:"Открыть инструкцию",filters:"Фильтры",task:"Задача",memoryType:"Тип памяти",source:"Откуда скачать",availableMemory:"Доступная память",custom:"Своя память (ГБ)",os:"Операционная система",format:"Формат",guiOnly:"Совместимо с Open WebUI (включая локальные серверы)",experimental:"Включать экспериментальные конфигурации",memoryHint:"Объём памяти — ориентир. VRAM видеокарты и системная RAM — разные вещи; Apple Silicon использует общую память.",reset:"Сбросить фильтры",footer:"Метки ОС относятся к поддержке среды запуска, а не гарантии работы модели. Важны размер, GPU и зависимости. Дата репозитория может отличаться от даты первоначального выпуска модели.",readme:"README и расширенная настройка",licenses:"Лицензии",all:"Все",any:"Любая",ram:"Системная RAM (CPU)",vram:"VRAM видеокарты",unified:"Общая память Apple",general:"Общий ориентир",newest:"Сначала новые",smallest:"Меньше памяти",name:"По названию",search:"Поиск моделей и инструментов…",loading:"Загрузка каталога…",error:"Не удалось загрузить каталог. Обновите страницу или откройте GitHub.",no:"Нет совпадений. Попробуйте изменить фильтры.",cpuVideo:"Для выбранного объёма системной RAM нет подтверждённого профиля генерации видео только на CPU. 8 ГБ VRAM не означают, что хватит 8 ГБ RAM. Попробуйте VRAM или общую память Apple.",sourceGithub:"GitHub",sourceHF:"Hugging Face",fromGithub:"Скачать с GitHub",fromHF:"Скачать с Hugging Face",describeHF:"Описание на Hugging Face",useWebUI:"Использовать в Open WebUI",howToTest:"Как протестировать",howToRun:"Как запустить",desc:"Описание, сценарии и ограничения",technical:"Технические подробности",runtime:"Среда запуска",license:"Лицензия",hardware:"Оборудование",dependencies:"Необходимые модели",examples:"Примеры применения",limitations:"Ограничения",documented:"Подтверждено",estimate:"Ориентир",exp:"Экспериментально",dateHF:"Дата репозитория HF",dateRelease:"Выпуск",dateYear:"Год по каталогу",osUnknown:"ОС не проверена",osTitle:"Поддержка среды запуска; работа конкретной модели зависит от оборудования.",hfMulti:"Модель из нескольких файлов — скачайте все необходимые части. Прямые ссылки ниже.",hfTree:"Откройте актуальный список файлов модели у автора.",hfGated:"Автор может потребовать вход и принятие условий.",files:"Необходимые файлы для скачивания",toolTag:"Программный инструмент",videoTools:"Монтаж и видеоинструменты",toolOpen:"Открыть проект на GitHub",toolNeeds:"Требования",toolNote:"Программа, а не веса модели.",publicAsOf:"Доступность GitHub проверена",openRepo:"Открыть GitHub-репозиторий",osMac:"macOS",osWin:"Windows",osUbuntu:"Ubuntu",starCount:"Звёзды GitHub"},
 };
 const TASK_RU={text:"Текст и рассуждения",code:"Программирование",translate:"Переводы",image_in:"Анализ фото",image_out:"Создание фото",image_edit:"Редактирование фото",video_in:"Анализ видео",video_out:"Создание видео",audio_in:"Анализ аудио",audio_out:"Создание аудио",speech_in:"Распознавание голоса",speech_out:"Синтез голоса",music_in:"Анализ музыки",music_out:"Создание музыки",web:"Браузер и веб-агенты",scrape:"Парсинг и извлечение данных",search:"Поиск, эмбеддинги и ранжирование",ocr:"OCR и документы"};
 const OS_LABELS={windows:"osWin",macos:"osMac",ubuntu:"osUbuntu"};
@@ -54,6 +54,10 @@ function startCatalog(){
   const params=new URLSearchParams(location.search);
   let lang=Site.lang();
   let models=[],tools=[],tasks={},metadata={models:{}},snapshot={models:{}},ram=Infinity,loaded=false;
+  const viewKey="ai-models-view";
+  let view="list",activeDetail=null;
+  try{if(localStorage.getItem(viewKey)==="cards")view="cards"}catch{/* Private browsing or disabled storage. */}
+  const dialog=$("detail-dialog");
   const t=k=>TITLES[lang][k]||k,taskLabel=k=>k==="video_tools"?t("videoTools"):(lang==="ru"?TASK_RU[k]:tasks[k])||k;
   const el=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!=null)a.textContent=txt;return a};
   const link=(text,url,cls="",external=false)=>{const a=el("a",cls,text);a.href=url;if(external){a.target="_blank";a.rel="noopener noreferrer"}return a};
@@ -77,7 +81,9 @@ function startCatalog(){
     opt("format",[["",t("all")],...[...new Set(models.map(m=>m.format))].sort().map(v=>[v,v])]);
     opt("sort",[["newest",t("newest")],["memory",t("smallest")],["name",t("name")]]);
     if(!loaded&&params.get("task")&&[...$("task").options].some(o=>o.value===params.get("task")))$("task").value=params.get("task");
-    memoryButtons();if(loaded)render();
+    $("view-switch").setAttribute("aria-label",t("viewLabel"));
+    $("detail-close").setAttribute("aria-label",t("closeDetails"));
+    memoryButtons();updateView();if(loaded){render();if(dialog.open)updateDetail();}
   }
   function memoryButtons(){
     $("memory").replaceChildren(...[Infinity,8,16,24,32,64,96,128,256].map(n=>{
@@ -156,6 +162,85 @@ function startCatalog(){
     const actions=el("div","download-actions");actions.append(link(t("toolOpen"),m.source,"primary",true));a.append(actions);
     const d=details(t("desc"));sectionText(d,t("desc"),lang==="ru"?m.useRu:m.use);sectionText(d,t("toolNeeds"),lang==="ru"?m.requirementsRu:m.requirements);sectionText(d,t("license"),m.license);a.append(d);return a;
   }
+  function updateView(){
+    $("grid").classList.toggle("compact-list",view==="list");
+    $("view-switch").querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
+  }
+  function compactSizes(m,f,meta,gh){
+    const box=el("span","compact-sizes");
+    box.setAttribute("aria-label",t("downloadLabel"));
+    const record=snapshot.models?.[m.id];
+    if(gh&&f.source!=="hf"){
+      box.append(el("span",null,"GitHub · "+(Size.format(Size.registry(meta,record),lang)||t("sizeUnknown"))));
+    }
+    if(f.source!=="github"){
+      const size=Size.format(meta.hfDownloadBytes,lang);
+      const label=meta.hfSizeKind==="selection"?"HF":t("hfRepo");
+      box.append(el("span",null,label+" · "+(size||t("sizeUnknown"))));
+    }
+    return box;
+  }
+  function makeCompact(m,f,isTool=false){
+    const row=el("button","compact-row");row.type="button";
+    row.dataset.entry=(isTool?"tool:":"model:")+m.id;
+    row.setAttribute("aria-haspopup","dialog");row.setAttribute("aria-controls","detail-dialog");
+    const main=el("span","compact-main"),title=el("span","compact-name",m.name);
+    const tags=el("span","compact-tags");
+    if(isTool){
+      tags.append(tag(t("toolTag"),"accent"),tag(t("videoTools")));
+    }else{
+      const meta=metaFor(m,metadata),gh=ghAvailable(m,snapshot);
+      tags.append(tag(m.format));
+      for(const k of m.tasks)tags.append(tag(taskLabel(k)));
+      for(const x of meta.platforms||[])tags.append(tag(t(OS_LABELS[x]),"platform-tag"));
+      if(isWebUI(m,metadata,snapshot,f.task))tags.append(tag("✓ Open WebUI","accent"));
+      const facts=el("span","compact-facts"),mem=el("span","compact-memory");
+      for(const [kind,p] of profiles(m,f.kind,f.experimental)){
+        const badge=tag(memType(kind)+" "+p.gb+" GB"+(p.evidence==="experimental"?" · "+t("exp"):""),p.evidence==="experimental"?"warn":"");
+        badge.title=evidence(p);mem.append(badge);
+      }
+      facts.append(mem,compactSizes(m,f,meta,gh));row.append(facts);
+    }
+    main.append(title,tags);row.prepend(main);
+    const arrow=el("span","compact-chevron");arrow.setAttribute("aria-hidden","true");row.append(arrow);
+    row.onclick=()=>openDetail(m,f,isTool,row);
+    return row;
+  }
+  function updateDetail(){
+    if(!activeDetail)return;
+    const {m,f,isTool}=activeDetail;
+    const content=$("detail-content");
+    const expanded=[...content.querySelectorAll("details")].map(d=>d.open);
+    const card=isTool?makeTool(m):makeCard(m,f);
+    card.querySelectorAll("details").forEach((d,i)=>{if(expanded[i])d.open=true});
+    const heading=card.querySelector("h2");heading.id="detail-title";
+    content.replaceChildren(card);
+    dialog.setAttribute("aria-labelledby","detail-title");
+  }
+  function openDetail(m,f,isTool,row){
+    activeDetail={m,f,isTool,entry:row.dataset.entry};
+    $("detail-content").replaceChildren();
+    updateDetail();dialog.showModal();document.body.classList.add("modal-open");
+    dialog.scrollTop=0;$("detail-close").focus({preventScroll:true});
+  }
+  $("detail-close").onclick=()=>dialog.close();
+  dialog.addEventListener("click",event=>{
+    if(event.target!==dialog)return;
+    const r=dialog.getBoundingClientRect();
+    if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();
+  });
+  dialog.addEventListener("close",()=>{
+    document.body.classList.remove("modal-open");
+    const entry=activeDetail?.entry;activeDetail=null;
+    $("detail-content").replaceChildren();dialog.removeAttribute("aria-labelledby");
+    const opener=[...$("grid").querySelectorAll("[data-entry]")].find(b=>b.dataset.entry===entry);
+    (opener||$("view-switch").querySelector('[aria-pressed="true"]'))?.focus({preventScroll:true});
+  });
+  $("view-switch").querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{
+    if(view===b.dataset.view)return;
+    view=b.dataset.view;try{localStorage.setItem(viewKey,view)}catch{/* Preference is optional. */}
+    updateView();render();
+  });
   function render(){
     if(!loaded)return;
     const f=filters(),order=$("sort").value;
@@ -164,8 +249,10 @@ function startCatalog(){
     const newer=(a,b)=>modelDate(b,metaFor(b,metadata)).localeCompare(modelDate(a,metaFor(a,metadata)));
     list.sort((a,b)=>order==="name"?a.name.localeCompare(b.name):order==="memory"?min(a)-min(b)||newer(a,b):newer(a,b)||a.name.localeCompare(b.name));
     const toolList=tools.filter(m=>toolMatches(m,f)).sort((a,b)=>a.name.localeCompare(b.name));
-    const nodes=[...list.map(m=>makeCard(m,f)),...toolList.map(makeTool)];
+    const nodes=view==="list"?[...list.map(m=>makeCompact(m,f)),...toolList.map(m=>makeCompact(m,f,true))]:[...list.map(m=>makeCard(m,f)),...toolList.map(makeTool)];
+    const focusedEntry=document.activeElement?.dataset?.entry;
     $("grid").replaceChildren(...(nodes.length?nodes:[el("p","empty",t("no"))]));
+    if(focusedEntry&&!dialog.open)nodes.find(n=>n.dataset.entry===focusedEntry)?.focus({preventScroll:true});
     const cpuWarn=f.task==="video_out"&&f.kind==="ram"&&list.length===0;
     const smallImage=f.task==="image_out"&&f.kind==="unified"&&f.ram<=8&&list.length===0;
     $("filter-note").hidden=!cpuWarn&&!smallImage;
@@ -177,7 +264,7 @@ function startCatalog(){
     $("updated").textContent=snapshot.checked?t("publicAsOf")+": "+dateString(snapshot.checked):"";
   }
   async function fetchJSON(url){const response=await fetch(url);if(!response.ok)throw Error(url);return response.json()}
-  async function refreshSnapshot(){try{const release=await fetchJSON("https://api.github.com/repos/danilfg/ai-models/releases/latest");const match=release.body?.match(/<!-- MODEL_STATUS\n([\s\S]*?)\n-->/);if(match){const fresh=JSON.parse(match[1]);if(fresh.checked>=snapshot.checked&&fresh.models){snapshot={...fresh,models:{...snapshot.models,...fresh.models}};render()}}}catch{/* Fresh, bundled snapshot stays available offline. */}}
+  async function refreshSnapshot(){try{const release=await fetchJSON("https://api.github.com/repos/danilfg/ai-models/releases/latest");const match=release.body?.match(/<!-- MODEL_STATUS\n([\s\S]*?)\n-->/);if(match){const fresh=JSON.parse(match[1]);if(fresh.checked>=snapshot.checked&&fresh.models){snapshot={...fresh,models:{...snapshot.models,...fresh.models}};render();if(dialog.open)updateDetail()}}}catch{/* Fresh, bundled snapshot stays available offline. */}}
   document.addEventListener("site:language",language);
   for(const id of ["search","task","memory-type","source","os","format","openwebui-only","experimental","sort"])$(id).addEventListener(id==="search"?"input":"change",render);
   $("custom").addEventListener("input",()=>{ram=Number($("custom").value)>0?Number($("custom").value):Infinity;memoryButtons();render()});

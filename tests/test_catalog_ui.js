@@ -49,3 +49,13 @@ assert.equal(models.filter(m=>Size.registry(metaFor(m,meta),status.models[m.id])
 assert.equal(Size.registry({registryRef:"old",registryBytes:123},{ref:"new",public:true}),null);
 for(const m of smallImages.filter(m=>["stable-diffusion-1.5-fp16","stable-diffusion-1.5-coreml-6bit","stable-diffusion-2.1-coreml-6bit","bk-sdm-tiny-coreml"].includes(m.id))){assert.equal(metaFor(m,meta).hfSizeKind,"selection"); assert.match(hfPath(m,metaFor(m,meta)),/resolve\/main\//);}
 console.log("8 GB image and download-size regression checks passed");
+
+// Both views use the same catalog and the dialog has a native close control.
+const index=read("index.html");
+assert.match(index,/id="view-switch"[^>]*role="group"/);
+assert.match(index,/data-view="list" aria-pressed="true"/);
+assert.match(index,/data-view="cards" aria-pressed="false"/);
+assert.match(index,/<dialog id="detail-dialog"/);
+assert.match(index,/id="detail-close"[^>]*aria-label=/);
+assert.match(index,/id="grid" class="model-grid compact-list"/);
+console.log("Compact-view controls and dialog checks passed");

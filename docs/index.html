@@ -40,13 +40,21 @@
 <button type="button" class="reset" id="reset" data-i="reset">Reset filters</button>
 </aside>
 <section class="results" aria-label="Catalog results">
-<div class="topbar"><input id="search" type="search" aria-label="Search models" placeholder="Search models and tools…"><select id="sort" aria-label="Sort models"></select></div>
+<div class="topbar"><input id="search" type="search" aria-label="Search models" placeholder="Search models and tools…"><select id="sort" aria-label="Sort models"></select>
+<div id="view-switch" class="view-switch" role="group" aria-label="Catalog view">
+<button type="button" data-view="list" aria-pressed="true"><span class="view-icon list-icon" aria-hidden="true"></span><span data-i="viewList">List</span></button>
+<button type="button" data-view="cards" aria-pressed="false"><span class="view-icon cards-icon" aria-hidden="true"></span><span data-i="viewCards">Cards</span></button>
+</div></div>
 <div class="results-line"><span id="count" aria-live="polite"></span><span id="updated" class="muted"></span></div>
 <div id="filter-note" class="filter-note" hidden></div>
-<div id="grid" class="model-grid" aria-live="polite"><p class="empty" data-i="loading">Loading catalog…</p></div>
+<div id="grid" class="model-grid compact-list" aria-live="polite"><p class="empty" data-i="loading">Loading catalog…</p></div>
 <p class="footer-note" data-i="footer">OS tags describe the runtime, not a guarantee of inference. Model size, GPU and dependencies matter. Repository publication dates may differ from original model release dates.</p>
 </section>
 </div>
 <footer><a href="https://github.com/danilfg/ai-models" data-i="readme">README & advanced setup</a><a href="https://github.com/danilfg/ai-models/blob/main/LICENSES.md" data-i="licenses">Licenses</a></footer>
 </main>
+<dialog id="detail-dialog" aria-label="Model details">
+<div class="detail-toolbar"><button type="button" id="detail-close" class="detail-close" aria-label="Close details" autofocus>×</button></div>
+<div id="detail-content" class="detail-content"></div>
+</dialog>
 </body></html>
