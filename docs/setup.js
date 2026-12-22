@@ -55,6 +55,11 @@
       $("model-name").textContent=m.name;
       $("model-mode").textContent=media?t("mediaMode")+media.label:t(compatible?"compatible":"notCompatible");
       $("model-id").textContent=t("modelName")+": "+m.id;
+      const lang=Site.lang(),sizeMeta={...meta};
+      if(direct.index&&direct.ref===record.ref){sizeMeta.registryBytes=direct.index.files.reduce((sum,f)=>sum+f.size,0);sizeMeta.registryRef=record.ref}
+      const lines=DownloadSize.lines(sizeMeta,record,lang,verified);
+      if(direct.index?.archive&&direct.ref===record.ref)lines.unshift("ZIP: "+DownloadSize.format(direct.index.archive.size,lang));
+      $("model-size").replaceChildren(node("strong",lang==="ru"?"Объём скачивания":"Download size"),...lines.map(line=>node("span",line)));
       const actions=$("model-actions");
       actions.replaceChildren();
       if(verified&&direct.index){

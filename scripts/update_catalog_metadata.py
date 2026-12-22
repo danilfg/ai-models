@@ -24,6 +24,10 @@ VLLM = "https://docs.vllm.ai/en/latest/getting_started/installation/gpu/"
 def platform_profile(m):
     """Platform of the named inference runtime, not a model benchmark."""
     runtime = m["runtime"]
+    if runtime.startswith("Apple Core ML"):
+        return ["macos"], "https://github.com/apple/ml-stable-diffusion"
+    if runtime.startswith("ComfyUI"):
+        return ALL_OS, COMFY
     if runtime.startswith("llama.cpp"):
         return ALL_OS, LLAMA
     if runtime == "whisper.cpp":
@@ -47,17 +51,27 @@ def platform_profile(m):
     return [], None
 
 
-def read_hf(repo, include_files):
-    params = [("expand[]", name) for name in ("createdAt", "gated")]
-    if include_files:
-        params.append(("expand[]", "siblings"))
-    url = HF + urllib.parse.quote(repo, safe="/") + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=20) as response:
+def read_hf(repo, include_files=True):
+    # All siblings are needed to distinguish the exact selected files from
+    # the complete upstream repository (which may contain multiple variants).
+    url = HF + urllib.parse.quote(repo, safe="/") + "?blobs=true"
+    with urllib.request.urlopen(url, timeout=30) as response:
         return json.load(response)
 
 
-def build(models, sources, checked):
+def download_metadata(source, verified, complete):
+    siblings = source.get("siblings", [])
+    sizes = {x["rfilename"]: x.get("size") for x in siblings}
+    names = verified if complete else list(sizes)
+    total = sum(sizes[n] for n in names) if names and all(type(sizes.get(n)) is int and sizes[n] >= 0 for n in names) else None
+    return {"hfDownloadBytes": total,
+            "hfSizeKind": ("selection" if complete else "repository") if total is not None else "unknown",
+            "hfFileBytes": {n: sizes[n] for n in verified if type(sizes.get(n)) is int}}
+
+
+def build(models, sources, checked, inventory=None):
     output = {"checked": checked, "models": {}}
+    inventory = (inventory or {}).get("models", {})
     for model in models:
         repo = model["source"]
         source = sources.get(repo, {})
@@ -79,6 +93,9 @@ def build(models, sources, checked):
             else:
                 released = "2022-09-21"
                 release_source = "https://openai.com/index/whisper/"
+        complete = bool(files and (len(verified) == len(files) or
+                model["id"] == "qwen3-coder-next" and len(verified) == 4))
+        mirror = inventory.get(model["id"], {})
         output["models"][model["id"]] = {
             "source": repo,
             "hfCreated": source.get("createdAt"),
@@ -86,8 +103,10 @@ def build(models, sources, checked):
             "releaseSource": release_source,
             "gated": source.get("gated"),
             "hfFiles": verified,
-            "hfCompleteSelection": bool(files and (len(verified) == len(files) or
-                model["id"] == "qwen3-coder-next" and len(verified) == 4)),
+            "hfCompleteSelection": complete,
+            **download_metadata(source, verified, complete),
+            "registryBytes": mirror.get("bytes"),
+            "registryRef": mirror.get("ref"),
             "platforms": platform,
             "platformSource": evidence,
         }
@@ -99,7 +118,9 @@ def main():
     repos = {m["source"]: any(x.get("files") for x in models if x["source"] == m["source"]) for m in models}
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
         results = dict(zip(repos, pool.map(lambda repo: read_hf(repo, repos[repo]), repos)))
-    output = build(models, results, datetime.now(timezone.utc).isoformat())
+    inventory_path = ROOT / "docs" / "download-inventory.json"
+    inventory = json.loads(inventory_path.read_text()) if inventory_path.exists() else {}
+    output = build(models, results, datetime.now(timezone.utc).isoformat(), inventory)
     (ROOT / "docs" / "catalog-meta.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Refreshed", len(output["models"]), "catalog entries")
 

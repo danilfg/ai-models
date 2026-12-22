@@ -2,6 +2,7 @@
 (() => {
   // Task-specific routes, not a claim that arbitrary weights load into llama.cpp.
   const routes={
+    "stable-diffusion-1.5-fp16":{tasks:["image_out"],route:"comfy-image",label:"ComfyUI",guide:"https://huggingface.co/Comfy-Org/stable-diffusion-1.5"},
     "z-image-turbo":{tasks:["image_out"],route:"image-api",label:"Image API",guide:"https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"},
     "qwen-image":{tasks:["image_out"],route:"image-api",label:"Image API",guide:"https://huggingface.co/Qwen/Qwen-Image"},
     "flux2-klein-4b":{tasks:["image_out"],route:"image-api",label:"Image API",guide:"https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"},

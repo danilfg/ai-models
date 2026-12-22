@@ -49,6 +49,22 @@ task_ru = {
 begin = "<!-- BEGIN MODEL DIRECTORY -->"
 end = "<!-- END MODEL DIRECTORY -->"
 
+meta = json.loads((root/"docs/catalog-meta.json").read_text()).get("models", {})
+snapshot = json.loads((root/"docs/status.json").read_text()).get("models", {})
+def download_size(m, ru):
+    d=meta.get(m["id"], {})
+    if d.get("source") != m["source"]:
+        return ""
+    def format_size(n):
+        return f"{n/1e9:.2f} " + ("ГБ" if ru else "GB") if n>=1e9 else f"{n/1e6:.1f} " + ("МБ" if ru else "MB")
+    labels=[]
+    record=snapshot.get(m["id"], {})
+    if m["mirror"] and record.get("public") and d.get("registryRef") == record.get("ref") and type(d.get("registryBytes")) is int:
+        labels.append("GitHub " + format_size(d["registryBytes"]))
+    if type(d.get("hfDownloadBytes")) is int:
+        scope = ("файлы" if ru else "files") if d.get("hfSizeKind")=="selection" else ("весь репозиторий" if ru else "whole repository")
+        labels.append("HF " + format_size(d["hfDownloadBytes"]) + f" ({scope})")
+    return "; ".join(labels)
 def directory(ru):
     title = "## Все модели по основному назначению" if ru else "## All models by primary task"
     intro = ("Каждая модель указана один раз, по основной задаче. В веб-каталоге можно фильтровать по всем поддерживаемым категориям. Память — документированный профиль, оценка или эксперимент, не гарантия запуска."
@@ -67,7 +83,8 @@ def directory(ru):
                 memory = "; ".join(f"{names[k]} {p['gb']} {'ГБ' if ru else 'GB'} ({evidence[p['evidence']] if ru else p['evidence']})" for k,p in profiles.items())
             else:
                 memory = f"{m['memory']} " + ("ГБ (общая оценка, тип не подтверждён)" if ru else "GB (general estimate, type unverified)")
-            lines.append(f"- **[{m['name']}](https://huggingface.co/{m['source']})** — {m['format']}; {memory}; {m['license']}. {m['useRu' if ru else 'use']}")
+            size = download_size(m,ru)
+            lines.append(f"- **[{m['name']}](https://huggingface.co/{m['source']})** — {m['format']}; {memory}; {size+'; ' if size else ''}{m['license']}. {m['useRu' if ru else 'use']}")
         lines.append("")
     return "\n".join(lines + [end])
 

@@ -36,3 +36,16 @@ assert(!fs.existsSync(path.join(docs,"playground.html")));
 assert(!/Download models from our registry|Alternative: download directly in Open WebUI/.test(read("openwebui.html")));
 assert(!header.includes("Playground")&&!header.includes("Video Tools"));
 console.log("Catalog UI regression checks passed");
+
+const Size=require("../docs/download-size.js");
+const smallImages=select({task:"image_out",kind:"unified",ram:8,os:"macos"});
+assert(smallImages.length>=4);
+assert(smallImages.some(m=>m.id==="stable-diffusion-1.5-fp16"));
+assert(select({task:"image_out",kind:"unified",ram:8,os:"macos",gui:true}).some(m=>m.id==="stable-diffusion-1.5-fp16"));
+assert(select({task:"image_out",kind:"unified",ram:8,os:"macos",experimental:false}).length>=3);
+assert(!select({task:"image_out",kind:"unified",ram:8,source:"github"}).some(m=>m.id==="stable-diffusion-1.5-fp16"));
+assert(models.every(m=>Size.valid(metaFor(m,meta).hfDownloadBytes)));
+assert.equal(models.filter(m=>Size.registry(metaFor(m,meta),status.models[m.id])!==null).length,models.filter(m=>data("download-inventory").models[m.id]?.ref===status.models[m.id]?.ref && status.models[m.id]?.public===true && data("download-inventory").models[m.id]).length);
+assert.equal(Size.registry({registryRef:"old",registryBytes:123},{ref:"new",public:true}),null);
+for(const m of smallImages.filter(m=>["stable-diffusion-1.5-fp16","stable-diffusion-1.5-coreml-6bit","stable-diffusion-2.1-coreml-6bit","bk-sdm-tiny-coreml"].includes(m.id))){assert.equal(metaFor(m,meta).hfSizeKind,"selection"); assert.match(hfPath(m,metaFor(m,meta)),/resolve\/main\//);}
+console.log("8 GB image and download-size regression checks passed");

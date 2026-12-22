@@ -1,6 +1,6 @@
 # Model weight license audit
 
-Reviewed: **2026-12-21**. This records the upstream declarations and the mirror policy, not legal advice or a guarantee of unrestricted downstream use. For previously approved standard-license checkpoints the Hugging Face license declaration was checked; for special licenses the binding terms linked below were reviewed when available. Model variants may have different licenses.
+Reviewed: **2026-12-21**; low-memory image entries added **2026-12-22**. This records the upstream declarations and the mirror policy, not legal advice or a guarantee of unrestricted downstream use. For previously approved standard-license checkpoints the Hugging Face license declaration was checked; for special licenses the binding terms linked below were reviewed when available. Model variants may have different licenses.
 
 A permitted mirror is not necessarily published or anonymously downloadable. Consult the live registry status before attempting a download. Original terms govern each checkpoint.
 
@@ -31,6 +31,10 @@ A permitted mirror is not necessarily published or anonymously downloadable. Con
 | [Stable Video Diffusion I2V](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid) | [stable-video-diffusion-community](https://stability.ai/license) | Upstream only — unverified-terms | Custom community license and usage conditions; keep upstream only until exact redistribution terms are reviewed. |
 | [LTX 2.3 MLX Q4](https://huggingface.co/dgrauet/ltx-2.3-mlx-q4) | [ltx-2-community-license-agreement](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2) | Upstream only — recipient-conditions | Source retains LTX community terms; recipient conditions cannot be enforced by an anonymous mirror. |
 | [FramePack I2V](https://huggingface.co/lllyasviel/FramePackI2V_HY) | [unverified](https://huggingface.co/lllyasviel/FramePackI2V_HY) | Upstream only — unverified-terms | No explicit weight license verified in the checkpoint repository. The software license alone cannot authorize redistribution of the weights. |
+| [SD 1.5 FP16](https://huggingface.co/Comfy-Org/stable-diffusion-1.5) | CreativeML OpenRAIL-M | Upstream only | Downstream use restrictions and terms apply; current mirror policy does not approve this license. |
+| [SD 1.5 Core ML 6-bit](https://huggingface.co/apple/coreml-stable-diffusion-v1-5-palettized) | CreativeML OpenRAIL-M (HF metadata `other`) | Upstream only | Original model card sets usage terms; current mirror policy does not approve this license. |
+| [SD 2.1 Core ML 6-bit](https://huggingface.co/apple/coreml-stable-diffusion-2-1-base-palettized) | OpenRAIL++ | Upstream only | Review original use and downstream conditions. |
+| [BK-SDM Tiny Core ML](https://huggingface.co/nota-ai/coreml-bk-sdm) | CreativeML OpenRAIL-M | Upstream only | Review original use and downstream conditions. |
 
 ## Standard-license checkpoints
 

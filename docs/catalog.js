@@ -1,5 +1,6 @@
 "use strict";
 const Media=typeof module!=="undefined"?require("./media-compat.js"):window.MediaCompat;
+const Size=typeof module!=="undefined"?require("./download-size.js"):window.DownloadSize;
 const ROOT = "https://github.com/danilfg/ai-models";
 const HF = "https://huggingface.co/";
 const TITLES = {
@@ -107,7 +108,11 @@ function startCatalog(){
     for(const [kind,p] of profiles(m,f.kind,f.experimental)){
       const badge=tag(memType(kind)+" "+p.gb+" GB"+(p.evidence==="experimental"?" · "+t("exp"):""),p.evidence==="experimental"?"warn":"");
       badge.title=evidence(p);mem.append(badge);
-    }a.append(mem,el("hr"));
+    }a.append(mem);
+    const sizes=el("div","download-size");
+    sizes.append(el("strong",null,lang==="ru"?"Объём скачивания":"Download size"));
+    for(const line of Size.lines(meta,snapshot.models?.[m.id],lang,gh))sizes.append(el("span",null,line));
+    a.append(sizes,el("hr"));
     const actions=el("div","download-actions"+(gh?"":" single-source"));
     if(gh)actions.append(link(t("fromGithub"),local("download.html?model="+encodeURIComponent(m.id)),"primary"));
     actions.append(link(t("fromHF"),hfPath(m,meta),gh?"":"primary",true),link(t("describeHF"),hf,"hf-description",true));
@@ -119,11 +124,11 @@ function startCatalog(){
     if(notes.length)a.append(el("p","notice",notes.join(" ")));
     if(meta.hfCompleteSelection&&meta.hfFiles?.length>1){
       const files=details(t("files")),ul=el("ul");
-      for(const path of meta.hfFiles){const li=el("li");li.append(link(path,hf+"/resolve/main/"+encodePath(path)+"?download=true","",true));ul.append(li)}files.append(ul);a.append(files);
+      for(const path of meta.hfFiles){const li=el("li");const size=Size.format(meta.hfFileBytes?.[path],lang);li.append(link(path+(size?" · "+size:""),hf+"/resolve/main/"+encodePath(path)+"?download=true","",true));ul.append(li)}files.append(ul);a.append(files);
     }
     const helpers=el("div","helpers");
     if(webui){helpers.append(link(t("useWebUI"),entryUrl(m,gh?"github":"hf",media?"#media-setup":"#choose-model")),link(t("howToTest"),ROOT+(lang==="ru"?"/blob/main/README.ru.md":"/blob/main/README.md")+"#"+(lang==="ru"?"локальная-песочница--скачать-и-попробовать-модель":"local-playground--download-and-try-a-model"),"",true))}
-    else helpers.append(link(t("howToRun"),hf,"",true));
+    else helpers.append(link(t("howToRun"),m.runtime.startsWith("Apple Core ML")?"https://github.com/MochiDiffusion/MochiDiffusion":hf,"",true));
     a.append(helpers);
     const info=details(t("desc"));
     sectionText(info,t("desc"),lang==="ru"?m.useRu:m.use);
@@ -161,7 +166,10 @@ function startCatalog(){
     const toolList=tools.filter(m=>toolMatches(m,f)).sort((a,b)=>a.name.localeCompare(b.name));
     const nodes=[...list.map(m=>makeCard(m,f)),...toolList.map(makeTool)];
     $("grid").replaceChildren(...(nodes.length?nodes:[el("p","empty",t("no"))]));
-    const cpuWarn=f.task==="video_out"&&f.kind==="ram"&&list.length===0;$("filter-note").hidden=!cpuWarn;$("filter-note").textContent=cpuWarn?t("cpuVideo"):"";
+    const cpuWarn=f.task==="video_out"&&f.kind==="ram"&&list.length===0;
+    const smallImage=f.task==="image_out"&&f.kind==="unified"&&f.ram<=8&&list.length===0;
+    $("filter-note").hidden=!cpuWarn&&!smallImage;
+    $("filter-note").textContent=cpuWarn?t("cpuVideo"):smallImage?(lang==="ru"?"Для Mac с 8 ГБ доступны компактные варианты Stable Diffusion и Core ML на Hugging Face. Для Open WebUI включите экспериментальные конфигурации (SD 1.5 через ComfyUI). Проверьте также источник, формат и ОС.":"Compact Stable Diffusion and Core ML builds for 8 GB Macs are available on Hugging Face. For Open WebUI, include experimental configurations (SD 1.5 via ComfyUI). Also check source, format and OS."):"";
     $("count").textContent=lang==="ru"?("Модели: "+list.length+" из "+models.length+(toolList.length?" · Инструменты: "+toolList.length:"")):(list.length+" of "+models.length+" models"+(toolList.length?" · "+toolList.length+" tools":""));
     $("total").textContent=models.length;
     $("tool-count").textContent=tools.length;

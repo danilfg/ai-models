@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T07:59:04.575817+00:00",
+  "checked": "2026-12-22T09:16:54.151211+00:00",
   "models": {
     "qwen3-1.7b-q8-0": {
       "source": "Qwen/Qwen3-1.7B-GGUF",
@@ -11,6 +11,13 @@
         "Qwen3-1.7B-Q8_0.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 1834426016,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-1.7B-Q8_0.gguf": 1834426016
+      },
+      "registryBytes": 1834445219,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-1.7b-q8-0@sha256:971cc09876693a7549c5ee02e00a1879284f0bf6565d59600ccc20d2fd453d76",
       "platforms": [
         "windows",
         "macos",
@@ -28,6 +35,13 @@
         "qwen2.5-coder-1.5b-instruct-q8_0.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 1894532160,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "qwen2.5-coder-1.5b-instruct-q8_0.gguf": 1894532160
+      },
+      "registryBytes": 1894549829,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen2.5-coder-1.5b-instruct-q8-0@sha256:31c85f001c4c1baf8cfb976a6376951f1853851a77c97a2d536da7f5a4731651",
       "platforms": [
         "windows",
         "macos",
@@ -45,6 +59,13 @@
         "ggml-base.bin"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 147951465,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "ggml-base.bin": 147951465
+      },
+      "registryBytes": 147957033,
+      "registryRef": "ghcr.io/danilfg/ai-models/whisper-base-multilingual@sha256:5e8cdadb26030e8aaf23081af0897aa267b4912a74bf65bf6f350df9a5a61821",
       "platforms": [
         "windows",
         "macos",
@@ -63,6 +84,14 @@
         "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 2774658784,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf": 1929901056,
+        "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf": 844757728
+      },
+      "registryBytes": 2774668116,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen2.5-vl-3b-instruct-q4-k-m@sha256:bf9677d30b646f74f404c9200f2ac2b7e34dda279bf380761b66cab80a370d87",
       "platforms": [
         "windows",
         "macos",
@@ -80,6 +109,13 @@
         "qwen2.5-1.5b-instruct-q4_k_m.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 1117320736,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "qwen2.5-1.5b-instruct-q4_k_m.gguf": 1117320736
+      },
+      "registryBytes": 1117338294,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen2.5-1.5b-instruct-q4-k-m@sha256:c38e261d323cf1a999ce29b3932b433522f8ebe43016a331655f9daa2fa58b90",
       "platforms": [
         "windows",
         "macos",
@@ -97,6 +133,13 @@
         "qwen2.5-coder-7b-instruct-q4_k_m.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 4683073536,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "qwen2.5-coder-7b-instruct-q4_k_m.gguf": 4683073536
+      },
+      "registryBytes": 4683091840,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen2.5-coder-7b-q4-k-m@sha256:1e3545ac512577434d0d073e2d2ce9cd792aca2adcd90c8f40e152ba9ea85207",
       "platforms": [
         "windows",
         "macos",
@@ -115,6 +158,14 @@
         "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 4683073632,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf": 3993201344,
+        "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf": 689872288
+      },
+      "registryBytes": 4683092259,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen2.5-7b-q4-k-m@sha256:e68ef51914ff029935396fc16533ec62c83312d608306bffecdcbef52dc6f56e",
       "platforms": [
         "windows",
         "macos",
@@ -132,6 +183,13 @@
         "Qwen3-4B-Q4_K_M.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 2497280256,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-4B-Q4_K_M.gguf": 2497280256
+      },
+      "registryBytes": 2497300589,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-4b-q4-k-m@sha256:baa5d1fa89a1f2d87ed65f2e6e40857b7c16d608dc8dbcb8c9636a82ce5e9b12",
       "platforms": [
         "windows",
         "macos",
@@ -149,6 +207,13 @@
         "Qwen3-8B-Q4_K_M.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 5027783488,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-8B-Q4_K_M.gguf": 5027783488
+      },
+      "registryBytes": 5027803824,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-8b-q4-k-m@sha256:0881156549fd987c79ca68394d476fad851e56d1b7c6a249b98fd5564d881235",
       "platforms": [
         "windows",
         "macos",
@@ -166,6 +231,13 @@
         "ggml-tiny.bin"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 77691713,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "ggml-tiny.bin": 77691713
+      },
+      "registryBytes": 77697199,
+      "registryRef": "ghcr.io/danilfg/ai-models/whisper-tiny@sha256:4f37a1e256f052951dfba4cb738f22bdd5eb48d2ac22d8efff11264691cd6303",
       "platforms": [
         "windows",
         "macos",
@@ -183,6 +255,13 @@
         "ggml-small.bin"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 487601967,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "ggml-small.bin": 487601967
+      },
+      "registryBytes": 487607459,
+      "registryRef": "ghcr.io/danilfg/ai-models/whisper-small@sha256:0e8f8cd2337422f3e8c7b4fe9a3dbc2f6152aec418b544d6753158b82369ba61",
       "platforms": [
         "windows",
         "macos",
@@ -200,6 +279,13 @@
         "ggml-medium.bin"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 1533763059,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "ggml-medium.bin": 1533763059
+      },
+      "registryBytes": 1533768557,
+      "registryRef": "ghcr.io/danilfg/ai-models/whisper-medium@sha256:26236401b235aec5778126d4fd756fb77ae0a9d13cb7b93d85ef6fda883305eb",
       "platforms": [
         "windows",
         "macos",
@@ -217,6 +303,13 @@
         "ggml-large-v3-turbo.bin"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 1624555275,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "ggml-large-v3-turbo.bin": 1624555275
+      },
+      "registryBytes": 1624560813,
+      "registryRef": "ghcr.io/danilfg/ai-models/whisper-large-v3-turbo@sha256:8bedb40b8a20e8a433b8f529b4d9267061e1c77fa228b642c64d2348c6181ba3",
       "platforms": [
         "windows",
         "macos",
@@ -234,6 +327,13 @@
         "Qwen3-0.6B-Q8_0.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 639446688,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-0.6B-Q8_0.gguf": 639446688
+      },
+      "registryBytes": 639464468,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-0.6b@sha256:6ed44003a28643ed3df5a31a5dc95ce5d972f979f1d46a3bc93e2c5ff4e447c6",
       "platforms": [
         "windows",
         "macos",
@@ -251,6 +351,13 @@
         "Qwen3-14B-Q4_K_M.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 9001752960,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-14B-Q4_K_M.gguf": 9001752960
+      },
+      "registryBytes": 9001773173,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-14b@sha256:a0644ac3e5e5186eeb6c2b79c43c52918480dda888cf11cec849536e65df7627",
       "platforms": [
         "windows",
         "macos",
@@ -268,6 +375,13 @@
         "Qwen3-32B-Q4_K_M.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 19762149024,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-32B-Q4_K_M.gguf": 19762149024
+      },
+      "registryBytes": 19762169238,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-32b@sha256:63fa5a66f758f89721222e766b1db0719eec2fee0970cbab1e3de2c4516c5cb1",
       "platforms": [
         "windows",
         "macos",
@@ -285,6 +399,13 @@
         "Qwen3-30B-A3B-Q4_K_M.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 18556685824,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-30B-A3B-Q4_K_M.gguf": 18556685824
+      },
+      "registryBytes": 18556706256,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-30b-a3b@sha256:67ee0baa3c7f918a60faf40a8a8fa2751a787d3222f26739d426385250b553a8",
       "platforms": [
         "windows",
         "macos",
@@ -305,6 +426,16 @@
         "mmproj-Qwen4-35B-A3B-Q8_0.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 33512032704,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf": 10948032,
+        "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf": 27989660224,
+        "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf": 4897230240,
+        "mmproj-Qwen4-35B-A3B-Q8_0.gguf": 614194208
+      },
+      "registryBytes": 33512045507,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen4-35b-a3b@sha256:96ef8ad54aa7346efa8e4beed9513df08f28b6edf5e20c1a97984aa68dfeb5e8",
       "platforms": [
         "windows",
         "macos",
@@ -320,6 +451,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 55586107015,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 55586105445,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3.8-27b@sha256:b9fb40fdae88d35bb9f4ea82f67894d475d97ed033a6409fd37712b221454de8",
       "platforms": [
         "windows",
         "macos",
@@ -338,6 +474,14 @@
         "mmproj-Qwen3.5-4B-Q8_0.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 3398986144,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3.5-4B-Q4_K_M.gguf": 3032091584,
+        "mmproj-Qwen3.5-4B-Q8_0.gguf": 366894560
+      },
+      "registryBytes": 3398998120,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3.5-4b@sha256:f699377dcb6c2d34892815dbab7e03f80944e3b6855b28318125ea98343210e8",
       "platforms": [
         "windows",
         "macos",
@@ -353,6 +497,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 19329393661,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 19329392091,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3.5-9b@sha256:3934cb2eb6933e8c04c1ea2f05be0468b4141852be32acf8efd9c770ffe4c8a8",
       "platforms": [
         "windows",
         "macos",
@@ -368,6 +517,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 55586168012,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 55586166442,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3.5-27b@sha256:6a67f69bbc7b83fda38a21f17ef6abeb09650f9cdf759e0de847e5b8dde19a49",
       "platforms": [
         "windows",
         "macos",
@@ -383,6 +537,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 250196472926,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 250196471356,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3.5-122b-a10b@sha256:a6a1306d68da6e141b49611e47b3f938504f94d5452294390c7b092f80adb043",
       "platforms": [
         "windows",
         "macos",
@@ -403,6 +562,16 @@
         "Qwen3-Coder-Next-Q4_K_M/Qwen3-Coder-Next-Q4_K_M-00004-of-00004.gguf"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 48410992032,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Qwen3-Coder-Next-Q4_K_M/Qwen3-Coder-Next-Q4_K_M-00001-of-00004.gguf": 15524827040,
+        "Qwen3-Coder-Next-Q4_K_M/Qwen3-Coder-Next-Q4_K_M-00002-of-00004.gguf": 14872168352,
+        "Qwen3-Coder-Next-Q4_K_M/Qwen3-Coder-Next-Q4_K_M-00003-of-00004.gguf": 14503294496,
+        "Qwen3-Coder-Next-Q4_K_M/Qwen3-Coder-Next-Q4_K_M-00004-of-00004.gguf": 3510702144
+      },
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "windows",
         "macos",
@@ -418,6 +587,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 61079826794,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 61079825275,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-coder-30b@sha256:d093b79d7fd75b46aa958a3c2bb577012e8f0b6eb65cd8ca75ea0e6b1e113946",
       "platforms": [
         "windows",
         "macos",
@@ -433,6 +607,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 51620251595,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 51620261335,
+      "registryRef": "ghcr.io/danilfg/ai-models/devstral-small-2@sha256:9acdc993ac8e3d29feae0d3c6483550dd32d0fbf529769a100d95ece3d2ce328",
       "platforms": [
         "windows",
         "macos",
@@ -448,6 +627,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 23951764514,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 23951774248,
+      "registryRef": "ghcr.io/danilfg/ai-models/gemma-4-12b@sha256:aa2aefb9e44835a33c19dbb8d5727c577d0d5e30d90ca79fb7ea67113bc1a3c1",
       "platforms": [
         "windows",
         "macos",
@@ -463,6 +647,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 2620992600,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 2621002388,
+      "registryRef": "ghcr.io/danilfg/ai-models/minicpm-v-4.6@sha256:8b50074a2f42d4a39c8e530648fa999ac64e7dd5554817d477235990d1a2632e",
       "platforms": [
         "windows",
         "macos",
@@ -483,6 +672,16 @@
         "USAGE_POLICY.md"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 19234552630,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf": 15686273440,
+        "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf": 1664293760,
+        "dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf": 1883980192,
+        "USAGE_POLICY.md": 5238
+      },
+      "registryBytes": 19234581520,
+      "registryRef": "ghcr.io/danilfg/ai-models/muse-glimmer@sha256:319d7c4e75b4b19d0f2f13941e40d062cbc716a80dd9517a888fb3519dc03545",
       "platforms": [
         "windows",
         "macos",
@@ -498,6 +697,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 19516590807,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 19516455792,
+      "registryRef": "ghcr.io/danilfg/ai-models/molmo3-4b@sha256:f90c0e23a6cef7491219a22817bb07b72cac8cfe7ff0cf886497c9f4357b8280",
       "platforms": [
         "windows",
         "macos",
@@ -513,6 +717,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 34792575860,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 34792440845,
+      "registryRef": "ghcr.io/danilfg/ai-models/molmo3-8b@sha256:ceb2eb0407b6fadf1250cfaf400d6bde7c9d6d9a6d73140b534feb50ac13167e",
       "platforms": [
         "windows",
         "macos",
@@ -528,6 +737,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 4446757066,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 4446595598,
+      "registryRef": "ghcr.io/danilfg/ai-models/molmoweb2-2b@sha256:1f16fed3dced21f1cf4e92313fcbeca9aebac90c4452bc6895242fe01390b7e2",
       "platforms": [
         "windows",
         "macos",
@@ -543,6 +757,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 9098819223,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 9098657578,
+      "registryRef": "ghcr.io/danilfg/ai-models/molmoweb2-4b@sha256:62af5f95c4baec0c40a110b3e6f04724aeb6eb1f1209503be186bc3804385832",
       "platforms": [
         "windows",
         "macos",
@@ -558,6 +777,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 933421079,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 916113286,
+      "registryRef": "ghcr.io/danilfg/ai-models/cohere-transcribe-2-nano@sha256:761e628fb6c4be327ccb1cc12632260c51a179d485d0f5af56cffb8c27f1b174",
       "platforms": [
         "windows",
         "macos",
@@ -573,6 +797,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 4316111418,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 4298803625,
+      "registryRef": "ghcr.io/danilfg/ai-models/cohere-transcribe-2@sha256:d5ac5255a24497ffedf47fea58439ae871af92ae5ae2227d27a12d7fa2738769",
       "platforms": [
         "windows",
         "macos",
@@ -588,6 +817,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 1880619678,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 1880629517,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-asr-0.6b@sha256:39002a4b917d5637434b1d584c3e179dd3c311509c3bdd25684a66da4938937e",
       "platforms": [],
       "platformSource": null
     },
@@ -599,6 +833,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 4703114308,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 4703124147,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-asr-1.7b@sha256:16ce340b1bf7643e0ba46cbbd34429f213bc87f2c7f80b4bcfd4c4c8d88c9c4e",
       "platforms": [],
       "platformSource": null
     },
@@ -610,6 +849,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 2516106051,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 2516115890,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-tts-0.6b@sha256:fe8063d092b5a680f247be6dbcaa62bd7d9039e75da84a6aaa4ade0fd1f0f02d",
       "platforms": [],
       "platformSource": null
     },
@@ -621,6 +865,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 363323757,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 355513669,
+      "registryRef": "ghcr.io/danilfg/ai-models/kokoro-82m@sha256:c1c823708ac4e2fb3ad5eee7d083116d4a1cda89e9d8ae64b15f72277ce61410",
       "platforms": [],
       "platformSource": null
     },
@@ -632,6 +881,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 13866212931,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 13866212479,
+      "registryRef": "ghcr.io/danilfg/ai-models/chatterbox@sha256:d99eda76f0d3a79f389b83cce3d3eba77165a07239838de07ad230de41c5d522",
       "platforms": [],
       "platformSource": null
     },
@@ -643,6 +897,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 23789921073,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 23789410367,
+      "registryRef": "ghcr.io/danilfg/ai-models/longcat-audiodit2-ar@sha256:a165c94af40cafddbaf905b22d275bc724beed408a6bdce09074c2fa3288b0ae",
       "platforms": [],
       "platformSource": null
     },
@@ -654,6 +913,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 30716011165,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 30715500459,
+      "registryRef": "ghcr.io/danilfg/ai-models/longcat-audiodit2-nar@sha256:0d00d0b4e47345d095ab5a75b1637e1b851b228d7a1b3243e3be300370f1e20a",
       "platforms": [],
       "platformSource": null
     },
@@ -665,6 +929,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 16806502013,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 16806511852,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen2-audio@sha256:32783c9e7708084a37cdce35d9fdf86f8b2bdb681b89a66b84cf30fbffb0229b",
       "platforms": [
         "windows",
         "macos",
@@ -680,6 +949,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 32899667397,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 32848330575,
+      "registryRef": "ghcr.io/danilfg/ai-models/z-image-turbo@sha256:4ea2ff4663b2a49f9f0d4a92d1ed2c3a45acbb64ef211b1abeecca2dcf6cbbe4",
       "platforms": [
         "windows",
         "macos",
@@ -695,6 +969,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 23740007447,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 23731257032,
+      "registryRef": "ghcr.io/danilfg/ai-models/flux2-klein-4b@sha256:0c66cd642c563ca41e5f3b0a5dc74bf968f96a59363ec4e70f4c6f2614d48a3a",
       "platforms": [
         "windows",
         "macos",
@@ -710,6 +989,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 57704594653,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 57704593134,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen-image@sha256:bcf64274e1042f3b9dec8ad44c302df98053dc73d3f6e3dba18f00829276be34",
       "platforms": [
         "windows",
         "macos",
@@ -725,6 +1009,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 57720467613,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 57720477391,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen-image-edit@sha256:793381605b7a33c9e0de56b79a76ae5967fd1e00eee7413337cf4306d7c671a7",
       "platforms": [
         "windows",
         "macos",
@@ -740,6 +1029,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 17573837064,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 17567083322,
+      "registryRef": "ghcr.io/danilfg/ai-models/wan2.1-1.3b@sha256:00705432c5adba27cd34cdb6f424784fb30420fcc627e35fe6dafbf62ef6c79e",
       "platforms": [
         "ubuntu"
       ],
@@ -753,6 +1047,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 34203123497,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 34201548505,
+      "registryRef": "ghcr.io/danilfg/ai-models/wan2.2-5b@sha256:5db6f52ae9529ff6b25edb796f681048241637f8de99b296730a0af2bcdd4efb",
       "platforms": [
         "windows",
         "ubuntu"
@@ -767,6 +1066,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 76601941175,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 76601939656,
+      "registryRef": "ghcr.io/danilfg/ai-models/sana-video-2.5@sha256:0eb5efcfd0e808f06e87522d5f454892b7fa507fa914184b79e92e8fd1aee4f7",
       "platforms": [],
       "platformSource": null
     },
@@ -778,6 +1082,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 10092102593,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 10092101917,
+      "registryRef": "ghcr.io/danilfg/ai-models/ace-step-1.5@sha256:592213de4d8aa3b9ab8cf62c8ee0b94440923d9d1439f09abad507c4d4459247",
       "platforms": [
         "windows",
         "macos",
@@ -793,6 +1102,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 8275795939,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 8275805717,
+      "registryRef": "ghcr.io/danilfg/ai-models/ace-step-v1@sha256:fc72a0ecd068b6658253029d9410c67162ae94128aba13fbb2b7396c3c797af9",
       "platforms": [
         "windows",
         "macos",
@@ -808,6 +1122,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 4571146510,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 4571156298,
+      "registryRef": "ghcr.io/danilfg/ai-models/index-translate-2b@sha256:9a8f899225108778701b0de38573628df167fad5b19054d754aeee1014896a0b",
       "platforms": [
         "windows",
         "macos",
@@ -823,6 +1142,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 1207489041,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 1207498829,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-embedding-0.6b@sha256:84457adf4d7b2aed0a81296cfeff77ec32129f4efd08815180150d7d5f51b2e1",
       "platforms": [
         "windows",
         "macos",
@@ -838,6 +1162,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 15150575778,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 15150574208,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-embedding-8b@sha256:589c851531487090b04650764adbac7e3e71e7cffac814189d5c6ce400fa5ab6",
       "platforms": [
         "windows",
         "macos",
@@ -853,6 +1182,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 1207488344,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 1207498132,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-reranker-0.6b@sha256:a50291ac9705710a38cf997a145d76ac67615cac2d88d01af5d4dade8ebf50b7",
       "platforms": [
         "windows",
         "macos",
@@ -868,6 +1202,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 16393071729,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 16393081517,
+      "registryRef": "ghcr.io/danilfg/ai-models/qwen3-reranker-8b@sha256:360c5639dadc6ac9a2ef6c9f55534282d1b8ef74148cf5a7d8938479f379c8a6",
       "platforms": [
         "windows",
         "macos",
@@ -883,6 +1222,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 2144164054,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 1930474852,
+      "registryRef": "ghcr.io/danilfg/ai-models/paddleocr-vl@sha256:dce8ae8174bd76d19debafc509cd8b4b72a02b5b748b5be6d958b46080c07fb3",
       "platforms": [],
       "platformSource": null
     },
@@ -894,6 +1238,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 6684381812,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 6683135286,
+      "registryRef": "ghcr.io/danilfg/ai-models/deepseek-ocr@sha256:16288bc78a212e075c0c34eca0241a39f9fb1b9889aac8e82394b243e31f2140",
       "platforms": [
         "windows",
         "macos",
@@ -909,6 +1258,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 360023343554,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -920,6 +1274,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 256533499302,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -931,6 +1290,11 @@
       "gated": "auto",
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 177640374691,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -942,6 +1306,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 50507934038,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -953,6 +1322,11 @@
       "gated": "auto",
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 37978447532,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -964,6 +1338,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 32493327348,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -975,6 +1354,11 @@
       "gated": "auto",
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 200853702458,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -986,6 +1370,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 17961809773,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1013,6 +1402,27 @@
         "resources/spectrostream/spectrostream_encoder_step_state.safetensors"
       ],
       "hfCompleteSelection": true,
+      "hfDownloadBytes": 13664932051,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "checkpoints/mrt3_base.safetensors": 9473004112,
+        "models/mrt3_base/mrt3_base.mlxfn": 2686966539,
+        "models/mrt3_base/mrt3_base_state.safetensors": 23084305,
+        "resources/musiccoca/audio_preprocessor.tflite": 8729640,
+        "resources/musiccoca/mapper.tflite": 86166664,
+        "resources/musiccoca/music_encoder.tflite": 370935584,
+        "resources/musiccoca/pretrained_vector_quantizer.tflite": 72422108,
+        "resources/musiccoca/spm.model": 517448,
+        "resources/musiccoca/text_encoder.tflite": 418674324,
+        "resources/spectrostream/decoder.safetensors": 209853216,
+        "resources/spectrostream/encoder.safetensors": 37013392,
+        "resources/spectrostream/quantizer.safetensors": 67108984,
+        "resources/spectrostream/spectrostream_encoder.mlxfn": 104319887,
+        "resources/spectrostream/spectrostream_encoder_step.mlxfn": 104484907,
+        "resources/spectrostream/spectrostream_encoder_step_state.safetensors": 1650941
+      },
+      "registryBytes": 13664961154,
+      "registryRef": "ghcr.io/danilfg/ai-models/magenta-realtime-3@sha256:13774a8dfbdef184ebf6080d13f84ec1b3d675721046da82f93730eb0a9f105f",
       "platforms": [],
       "platformSource": null
     },
@@ -1024,6 +1434,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 4086795383,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1035,6 +1450,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 16075608305,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1046,6 +1466,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 241889514561,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 241887392540,
+      "registryRef": "ghcr.io/danilfg/ai-models/mistral-small-4@sha256:afb2667ff789b287e8523412b3731485be66f6dc6ca916cb11d6410f30aed08b",
       "platforms": [
         "ubuntu"
       ],
@@ -1059,6 +1484,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 18839921082,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 18839759437,
+      "registryRef": "ghcr.io/danilfg/ai-models/molmoweb2-9b@sha256:8277aa6220caefb72b0b821780856d7030622aa39b2da2596521c406292e9845",
       "platforms": [
         "windows",
         "macos",
@@ -1074,6 +1504,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 54733923277,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 54733761632,
+      "registryRef": "ghcr.io/danilfg/ai-models/molmoweb2-27b@sha256:32b064596b31723aad6ed1590993812515fd1a8ba4a83666445406c8e05756e3",
       "platforms": [
         "windows",
         "macos",
@@ -1089,6 +1524,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 126201624837,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 126199361815,
+      "registryRef": "ghcr.io/danilfg/ai-models/wan2.2-14b@sha256:29b4a4c144808e0261152c29819525823c283f4c574d6156aba16794875f4f1c",
       "platforms": [
         "ubuntu"
       ],
@@ -1102,6 +1542,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 75149441326,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 75143460353,
+      "registryRef": "ghcr.io/danilfg/ai-models/wan-vace-14b@sha256:e94b68580e75cf6a107a70164f34752d2cde18a66908241a2ce5c120dbf1aa7e",
       "platforms": [
         "ubuntu"
       ],
@@ -1115,6 +1560,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 12451098732,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 12451068315,
+      "registryRef": "ghcr.io/danilfg/ai-models/yue-7b@sha256:b92f5cfc740d9a3e477a8bf6227291884180bbeb5e3258e654988ffb7492145c",
       "platforms": [],
       "platformSource": null
     },
@@ -1126,6 +1576,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 97062418158,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 97062427886,
+      "registryRef": "ghcr.io/danilfg/ai-models/voxtral-small@sha256:80dea8cb1b86752fd3c70ac0040833b892d1dfdfbe498a7d20af9889f0c8c275",
       "platforms": [
         "ubuntu"
       ],
@@ -1139,6 +1594,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 33184696626,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 33184706414,
+      "registryRef": "ghcr.io/danilfg/ai-models/ui-tars-1.5@sha256:7da6e2361ad68d08d97727d9199102c22a24c9db35b8068c4833a510e9c5bd6c",
       "platforms": [
         "windows",
         "macos",
@@ -1154,6 +1614,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 5956141526,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 5955717600,
+      "registryRef": "ghcr.io/danilfg/ai-models/granite-vision@sha256:c86e54467f6ca86087ebcd29fb8e5708a793450e133e6dfad56a3afe2e6db4ad",
       "platforms": [
         "windows",
         "macos",
@@ -1169,6 +1634,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 314346418525,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1180,6 +1650,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 20472885538,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1191,6 +1666,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 5252919316,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "windows",
         "macos",
@@ -1206,6 +1686,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 8956071747,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "windows",
         "macos",
@@ -1221,6 +1706,11 @@
       "gated": "auto",
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 15680736700,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1232,6 +1722,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 6742869756,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1243,6 +1738,11 @@
       "gated": "auto",
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 17135667560,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1254,6 +1754,11 @@
       "gated": "auto",
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 33695573,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [],
       "platformSource": null
     },
@@ -1265,6 +1770,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 29882808359,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "windows",
         "macos",
@@ -1280,6 +1790,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 13399968640,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 13399978418,
+      "registryRef": "ghcr.io/danilfg/ai-models/fastmetal-1.3b-qad@sha256:2122cce53f979aac3068cde3a23a81bab20e9075644f2921cac529a3b6912eb4",
       "platforms": [
         "macos"
       ],
@@ -1293,6 +1808,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 19516824253,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 19516834031,
+      "registryRef": "ghcr.io/danilfg/ai-models/fastmetal-5b-qad@sha256:7ef7d2efb5348a9145ba3e50433ee84c6bda8b6d399ace08aecc49665a58c5be",
       "platforms": [
         "macos"
       ],
@@ -1306,6 +1826,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 13775572738,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 13775571136,
+      "registryRef": "ghcr.io/danilfg/ai-models/cogvideox-2b@sha256:fa2357e7e1fbe2bd0947c8ea1f6984064a12ed4a0ed5da986d6018a11d6f2d8d",
       "platforms": [
         "ubuntu"
       ],
@@ -1319,6 +1844,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 32608937571,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "macos"
       ],
@@ -1332,6 +1862,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 59686427431,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "macos"
       ],
@@ -1345,6 +1880,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 25748917665,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": null,
+      "registryRef": null,
       "platforms": [
         "windows",
         "ubuntu"
@@ -1359,6 +1899,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 83309801928,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 83309796982,
+      "registryRef": "ghcr.io/danilfg/ai-models/longcat-video@sha256:28f43c3dfe6eefb70bb62cc5e67b49ee85e0e7afce75346672ef294ec66eb190",
       "platforms": [
         "ubuntu"
       ],
@@ -1372,6 +1917,11 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 77629036682,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 77401405881,
+      "registryRef": "ghcr.io/danilfg/ai-models/longcat-video-avatar-1.6@sha256:16172f8dafb470799891d8f2af6f9cc9cb049b46d16538b6b0bb5d8c47426580",
       "platforms": [
         "ubuntu"
       ],
@@ -1385,10 +1935,105 @@
       "gated": false,
       "hfFiles": [],
       "hfCompleteSelection": false,
+      "hfDownloadBytes": 51482771311,
+      "hfSizeKind": "repository",
+      "hfFileBytes": {},
+      "registryBytes": 51482770794,
+      "registryRef": "ghcr.io/danilfg/ai-models/longcat-video-avatar-1.6-mlx@sha256:1d52c5ba6d34c0f3b36381429e70ec84607480a4854d2439e28aff44f460267d",
       "platforms": [
         "macos"
       ],
       "platformSource": "https://github.com/ml-explore/mlx"
+    },
+    "stable-diffusion-1.5-fp16": {
+      "source": "Comfy-Org/stable-diffusion-1.5",
+      "hfCreated": "2024-08-29T20:40:43.000Z",
+      "released": null,
+      "releaseSource": null,
+      "gated": false,
+      "hfFiles": [
+        "v1-5-pruned-emaonly-fp16.safetensors"
+      ],
+      "hfCompleteSelection": true,
+      "hfDownloadBytes": 2132696762,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "v1-5-pruned-emaonly-fp16.safetensors": 2132696762
+      },
+      "registryBytes": null,
+      "registryRef": null,
+      "platforms": [
+        "windows",
+        "macos",
+        "ubuntu"
+      ],
+      "platformSource": "https://github.com/comfy-org/ComfyUI"
+    },
+    "stable-diffusion-1.5-coreml-6bit": {
+      "source": "apple/coreml-stable-diffusion-v1-5-palettized",
+      "hfCreated": "2023-06-14T10:31:25.000Z",
+      "released": null,
+      "releaseSource": null,
+      "gated": false,
+      "hfFiles": [
+        "coreml-stable-diffusion-v1-5-palettized_split_einsum_v2_compiled.zip"
+      ],
+      "hfCompleteSelection": true,
+      "hfDownloadBytes": 1565721769,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "coreml-stable-diffusion-v1-5-palettized_split_einsum_v2_compiled.zip": 1565721769
+      },
+      "registryBytes": null,
+      "registryRef": null,
+      "platforms": [
+        "macos"
+      ],
+      "platformSource": "https://github.com/apple/ml-stable-diffusion"
+    },
+    "stable-diffusion-2.1-coreml-6bit": {
+      "source": "apple/coreml-stable-diffusion-2-1-base-palettized",
+      "hfCreated": "2023-06-06T11:42:09.000Z",
+      "released": null,
+      "releaseSource": null,
+      "gated": false,
+      "hfFiles": [
+        "coreml-stable-diffusion-2-1-base-palettized_split_einsum_v2_compiled.zip"
+      ],
+      "hfCompleteSelection": true,
+      "hfDownloadBytes": 1141379936,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "coreml-stable-diffusion-2-1-base-palettized_split_einsum_v2_compiled.zip": 1141379936
+      },
+      "registryBytes": null,
+      "registryRef": null,
+      "platforms": [
+        "macos"
+      ],
+      "platformSource": "https://github.com/apple/ml-stable-diffusion"
+    },
+    "bk-sdm-tiny-coreml": {
+      "source": "nota-ai/coreml-bk-sdm",
+      "hfCreated": "2023-08-23T09:05:43.000Z",
+      "released": null,
+      "releaseSource": null,
+      "gated": false,
+      "hfFiles": [
+        "coreml-bk-sdm-tiny-2m.zip"
+      ],
+      "hfCompleteSelection": true,
+      "hfDownloadBytes": 1425243468,
+      "hfSizeKind": "selection",
+      "hfFileBytes": {
+        "coreml-bk-sdm-tiny-2m.zip": 1425243468
+      },
+      "registryBytes": null,
+      "registryRef": null,
+      "platforms": [
+        "macos"
+      ],
+      "platformSource": "https://github.com/apple/ml-stable-diffusion"
     }
   }
 }

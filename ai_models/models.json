@@ -3320,5 +3320,166 @@
     "examplesRu": "Говорящие или поющие персонажи на Apple Silicon",
     "limitations": "Community port; verify runtime and memory; use authorized likeness/audio.",
     "limitationsRu": "Сторонний порт; проверяйте среду и память; используйте разрешённые внешность и аудио."
+  },
+  {
+    "id": "stable-diffusion-1.5-fp16",
+    "name": "Stable Diffusion 1.5 FP16",
+    "source": "Comfy-Org/stable-diffusion-1.5",
+    "files": [
+      "v1-5-pruned-emaonly-fp16.safetensors"
+    ],
+    "license": "creativeml-openrail-m",
+    "size": "2.13 GB",
+    "ram": "8 GB Apple unified memory",
+    "runtime": "ComfyUI / MPS",
+    "use": "Compact original SD 1.5 checkpoint in ComfyUI-ready FP16 format; generates images from prompts and can be connected to Open WebUI through ComfyUI.",
+    "memory": 8,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Safetensors",
+    "mirror": false,
+    "hardware": "Apple Silicon (MPS), GPU",
+    "year": 2022,
+    "licenseReviewed": "2026-12-22",
+    "licensePolicy": "recipient-conditions",
+    "licensePage": "https://huggingface.co/Comfy-Org/stable-diffusion-1.5",
+    "licenseNote": "Upstream download only under the current mirror policy. OpenRAIL-style use restrictions and downstream terms apply; review the model card and original terms before use or redistribution.",
+    "licenseNoteRu": "Пока скачивание только у автора по действующей политике зеркала. Действуют ограничения использования и условия передачи OpenRAIL; проверьте карточку и исходные условия перед использованием или распространением.",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 8,
+        "evidence": "experimental",
+        "source": "https://vdaluz.com/blog/setting-up-stable-diffusion-on-apple-silicon-with-comfyui",
+        "note": "Published 8 GB Apple Silicon experience with SD 1.5 FP16, 512 px, batch 1 and --lowvram; close other apps. Not a guaranteed minimum.",
+        "noteRu": "Опубликован опыт запуска SD 1.5 FP16 на Apple Silicon с 8 ГБ: 512 пикселей, batch 1, --lowvram; закройте другие программы. Не гарантированный минимум."
+      }
+    },
+    "useRu": "Компактный чекпоинт SD 1.5 в FP16 для ComfyUI; генерирует изображения по тексту и подключается к Open WebUI через ComfyUI.",
+    "examples": "Illustrations, simple scenes and photorealistic drafts at 512 × 512",
+    "examplesRu": "Иллюстрации, простые сцены и фотореалистичные черновики 512 × 512",
+    "limitations": "Start with 512×512 and batch 1; on Mac 8 GB close other apps and use --lowvram. Running a chat model simultaneously may exceed memory. Older generation quality.",
+    "limitationsRu": "Начните с 512×512 и одного изображения; на Mac с 8 ГБ закройте другие приложения и включите --lowvram. Одновременная работа чат-модели может не поместиться в память. Качество уступает новым моделям."
+  },
+  {
+    "id": "stable-diffusion-1.5-coreml-6bit",
+    "name": "Stable Diffusion 1.5 Core ML 6-bit",
+    "source": "apple/coreml-stable-diffusion-v1-5-palettized",
+    "files": [
+      "coreml-stable-diffusion-v1-5-palettized_split_einsum_v2_compiled.zip"
+    ],
+    "license": "creativeml-openrail-m",
+    "size": "1.57 GB",
+    "ram": "8 GB Apple unified memory",
+    "runtime": "Apple Core ML / Mochi Diffusion",
+    "use": "Apple-optimized SD 1.5 with 6-bit palettization and split attention for Neural Engine inference.",
+    "memory": 8,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Core ML (ZIP)",
+    "mirror": false,
+    "hardware": "Apple Silicon / unified memory",
+    "year": 2023,
+    "licenseReviewed": "2026-12-22",
+    "licensePolicy": "recipient-conditions",
+    "licensePage": "https://huggingface.co/apple/coreml-stable-diffusion-v1-5-palettized",
+    "licenseNote": "Upstream download only under the current mirror policy. OpenRAIL-style use restrictions and downstream terms apply; review the model card and original terms before use or redistribution.",
+    "licenseNoteRu": "Пока скачивание только у автора по действующей политике зеркала. Действуют ограничения использования и условия передачи OpenRAIL; проверьте карточку и исходные условия перед использованием или распространением.",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "source": "https://huggingface.co/blog/fast-diffusers-coreml",
+        "note": "Planning tier for a 512 × 512 image, batch 1, macOS 14+ with Neural Engine. Published Core ML tests show the model family on M1 8 GB; the selected compressed archive was not independently measured here.",
+        "noteRu": "Ориентир для 512 × 512, одно изображение, macOS 14+ с Neural Engine. Семейство тестировалось с Core ML на M1 8 ГБ; выбранный сжатый архив отдельно нами не измерялся."
+      }
+    },
+    "useRu": "SD 1.5 с оптимизацией Core ML, 6-битным сжатием и разделённым attention для Neural Engine.",
+    "examples": "Illustrations, simple scenes and photorealistic drafts at 512 × 512",
+    "examplesRu": "Иллюстрации, простые сцены и фотореалистичные черновики 512 × 512",
+    "limitations": "Not a GGUF chat model. Unzip the selected Core ML archive and run in a compatible native app such as Mochi Diffusion. Reduced fidelity vs recent large image models; memory depends on OS and other apps.",
+    "limitationsRu": "Не чат-модель GGUF. Распакуйте архив Core ML и используйте совместимое приложение, например Mochi Diffusion. Уступает современным крупным моделям; расход памяти зависит от ОС и других приложений.",
+    "upstreamLicense": "other"
+  },
+  {
+    "id": "stable-diffusion-2.1-coreml-6bit",
+    "name": "Stable Diffusion 2.1 Base Core ML 6-bit",
+    "source": "apple/coreml-stable-diffusion-2-1-base-palettized",
+    "files": [
+      "coreml-stable-diffusion-2-1-base-palettized_split_einsum_v2_compiled.zip"
+    ],
+    "license": "openrail++",
+    "size": "1.14 GB",
+    "ram": "8 GB Apple unified memory",
+    "runtime": "Apple Core ML / Mochi Diffusion",
+    "use": "Quantized 512 px base model optimized for Apple Core ML and Neural Engine.",
+    "memory": 8,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Core ML (ZIP)",
+    "mirror": false,
+    "hardware": "Apple Silicon / unified memory",
+    "year": 2023,
+    "licenseReviewed": "2026-12-22",
+    "licensePolicy": "recipient-conditions",
+    "licensePage": "https://huggingface.co/apple/coreml-stable-diffusion-2-1-base-palettized",
+    "licenseNote": "Upstream download only under the current mirror policy. OpenRAIL-style use restrictions and downstream terms apply; review the model card and original terms before use or redistribution.",
+    "licenseNoteRu": "Пока скачивание только у автора по действующей политике зеркала. Действуют ограничения использования и условия передачи OpenRAIL; проверьте карточку и исходные условия перед использованием или распространением.",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "source": "https://huggingface.co/blog/fast-diffusers-coreml",
+        "note": "Planning tier for a 512 × 512 image, batch 1, macOS 14+ with Neural Engine. Published Core ML tests show the model family on M1 8 GB; the selected compressed archive was not independently measured here.",
+        "noteRu": "Ориентир для 512 × 512, одно изображение, macOS 14+ с Neural Engine. Семейство тестировалось с Core ML на M1 8 ГБ; выбранный сжатый архив отдельно нами не измерялся."
+      }
+    },
+    "useRu": "Базовая модель на 512 пикселей с квантизацией для Core ML и Neural Engine.",
+    "examples": "Illustrations, simple scenes and photorealistic drafts at 512 × 512",
+    "examplesRu": "Иллюстрации, простые сцены и фотореалистичные черновики 512 × 512",
+    "limitations": "Not a GGUF chat model. Unzip the selected Core ML archive and run in a compatible native app such as Mochi Diffusion. Reduced fidelity vs recent large image models; memory depends on OS and other apps.",
+    "limitationsRu": "Не чат-модель GGUF. Распакуйте архив Core ML и используйте совместимое приложение, например Mochi Diffusion. Уступает современным крупным моделям; расход памяти зависит от ОС и других приложений."
+  },
+  {
+    "id": "bk-sdm-tiny-coreml",
+    "name": "BK-SDM Tiny 2M Core ML",
+    "source": "nota-ai/coreml-bk-sdm",
+    "files": [
+      "coreml-bk-sdm-tiny-2m.zip"
+    ],
+    "license": "creativeml-openrail-m",
+    "size": "1.43 GB",
+    "ram": "8 GB Apple unified memory",
+    "runtime": "Apple Core ML / Mochi Diffusion",
+    "use": "Distilled Stable Diffusion with a compressed U-Net and palettized Core ML packaging for low-memory devices.",
+    "memory": 8,
+    "tasks": [
+      "image_out"
+    ],
+    "format": "Core ML (ZIP)",
+    "mirror": false,
+    "hardware": "Apple Silicon / unified memory",
+    "year": 2023,
+    "licenseReviewed": "2026-12-22",
+    "licensePolicy": "recipient-conditions",
+    "licensePage": "https://huggingface.co/nota-ai/coreml-bk-sdm",
+    "licenseNote": "Upstream download only under the current mirror policy. OpenRAIL-style use restrictions and downstream terms apply; review the model card and original terms before use or redistribution.",
+    "licenseNoteRu": "Пока скачивание только у автора по действующей политике зеркала. Действуют ограничения использования и условия передачи OpenRAIL; проверьте карточку и исходные условия перед использованием или распространением.",
+    "memoryProfiles": {
+      "unified": {
+        "gb": 8,
+        "evidence": "estimate",
+        "source": "https://huggingface.co/nota-ai/coreml-bk-sdm",
+        "note": "Publisher provides a compressed 1.43 GB pipeline for macOS 14/iOS 17; 8 GB unified is a conservative planning tier, not a measured floor.",
+        "noteRu": "Автор публикует сжатый конвейер 1,43 ГБ для macOS 14/iOS 17; 8 ГБ общей памяти — ориентир, а не измеренный минимум."
+      }
+    },
+    "useRu": "Дистиллированная Stable Diffusion с уменьшенной U-Net и сжатой упаковкой Core ML для устройств с небольшой памятью.",
+    "examples": "Illustrations, simple scenes and photorealistic drafts at 512 × 512",
+    "examplesRu": "Иллюстрации, простые сцены и фотореалистичные черновики 512 × 512",
+    "limitations": "Not a GGUF chat model. Unzip the selected Core ML archive and run in a compatible native app such as Mochi Diffusion. Reduced fidelity vs recent large image models; memory depends on OS and other apps.",
+    "limitationsRu": "Не чат-модель GGUF. Распакуйте архив Core ML и используйте совместимое приложение, например Mochi Diffusion. Уступает современным крупным моделям; расход памяти зависит от ОС и других приложений."
   }
 ]
