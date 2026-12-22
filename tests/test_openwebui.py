@@ -23,7 +23,7 @@ class OpenWebUITest(unittest.TestCase):
     def test_import_uses_verified_cache_and_preserves_notices(self):
         model = MODELS_BY_ID["qwen2.5-vl-3b-instruct-q4-k-m"]
         with tempfile.TemporaryDirectory() as tmp:
-            root = pathlib.Path(tmp)
+            root = pathlib.Path(tmp).resolve()
             models = root / "models"
             models.mkdir()
             cache = root / "cache"
@@ -43,7 +43,7 @@ class OpenWebUITest(unittest.TestCase):
 
     def test_unsupported_and_invalid_folder(self):
         with tempfile.TemporaryDirectory() as tmp:
-            root = pathlib.Path(tmp)
+            root = pathlib.Path(tmp).resolve()
             with self.assertRaisesRegex(ValueError, "supported"):
                 import_model("whisper-base-multilingual", root)
             with self.assertRaisesRegex(ValueError, "existing model folder"):

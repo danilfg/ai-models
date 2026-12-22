@@ -11,6 +11,7 @@ on:
       - pyproject.toml
       - scripts/build_downloader.py
       - scripts/downloader_main.py
+      - tests/**
       - .github/workflows/build-downloader.yml
 permissions:
   contents: read
