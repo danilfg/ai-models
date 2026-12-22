@@ -15,14 +15,32 @@
 **[Скачать Open WebUI](https://danilfg.github.io/ai-models/openwebui.html?lang=ru)** — официальные установщики Desktop для macOS, Windows и Linux.
 
 1. Установите оригинальный Open WebUI Desktop, нажмите **Get Started** и включите встроенную опцию llama.cpp.
-2. В каталоге выберите модель с меткой Open WebUI. Нажмите **Скачать с GitHub** (если доступно), откройте загрузчик, выберите модель и нажмите **Download & import into Open WebUI**. Если скачали файлы с Hugging Face, поместите их в папку моделей Desktop. При необходимости укажите существующую папку из Desktop Settings → Models.
-3. После проверки и импорта полностью перезапустите Desktop, выберите модель в новом чате и начните работу.
+2. Выберите совместимую GGUF-модель в каталоге, нажмите **Скачать с GitHub** и скачайте файл или архив. Для больших моделей скачайте все части и соберите оригинальные файлы на странице (Chrome/Edge). Альтернатива — Hugging Face.
+3. Поместите файлы одной модели в папку из Desktop Settings → Models. Перезапустите Desktop, выберите модель в чате. Для мультимодальных GGUF сохраните также визуальный проектор и все шарды.
 
-Загрузчик импортирует совместимые GGUF из GHCR с частями и визуальными проекторами в существующую папку моделей. Open WebUI не изменяется; отдельно запускать llama.cpp не нужно. Другие форматы можно скачать, но для них требуются собственные среды. Модели upstream-only остаются у автора. Учитывайте совместимость архитектуры и ограничения памяти.
+[Лицензия Open WebUI](https://docs.openwebui.com/license/) · [Исходники Desktop](https://github.com/open-webui/desktop). Генерация изображений, видео и звука требует отдельных локальных серверов; интерфейс чата остаётся один.
 
-[Лицензия Open WebUI](https://docs.openwebui.com/license/) · [Исходники Desktop](https://github.com/open-webui/desktop) · [Релиз загрузчика](https://github.com/danilfg/ai-models/releases/tag/model-downloader-v0.5.0) · [Статус сборки](https://github.com/danilfg/ai-models/actions/workflows/build-downloader.yml)
+## Скачивание напрямую из GitHub
 
-Независимые сборки загрузчика включают ORAS, но не нотарифицированы и не подписаны издателем. На странице выводятся только доступные файлы сборки. Альтернативный вариант: установить Python-клиент, ORAS и выполнить `ai-models-downloader` или `ai-models import-webui MODEL_ID --models-dir "PATH_TO_OPEN_WEBUI_MODELS"`.
+Публичные пакеты остаются в [GitHub Registry](https://github.com/danilfg/ai-models/packages). Браузер не может получить OCI-слои напрямую из GHCR из-за авторизации/CORS. [Публикация файлов](https://github.com/danilfg/ai-models/actions/workflows/publish-browser-models.yml) переносит проверенные исходные файлы в GitHub Releases. Если весь пакет помещается в лимит (менее 2 GiB на файл), скачайте один ZIP; одиночный файл доступен напрямую. Более крупные файлы разделяются на части до 1 GiB. После загрузки всех файлов кнопка сборки на странице восстанавливает исходное дерево и проверяет SHA-256 локально. Выберите отдельную выходную папку, с достаточным местом для второй копии. При ошибке удалите только неполную выходную папку перед повтором. Если браузер не поддерживает выбор папки, склейте части одного файла в числовом порядке через `cat part0001 part0002 > model.gguf` (macOS/Linux) или `copy /b part0001+part0002 model.gguf` (Windows cmd), восстановив пути по download-index.json. Для больших моделей одна физическая ссылка на целый файл в GitHub Releases невозможна. До публикации релиза страница показывает статус, а не нерабочую ссылку. Для продвинутых пользователей остаётся `ai-models pull MODEL_ID`.
+
+<a id="media-generation-in-chat"></a>
+## Генерация медиа в чате
+
+- **Изображения:** Z-Image Turbo, Qwen-Image, FLUX.2 Klein 4B — локальный API для полных скачанных папок Diffusers. Требуется Python 3.10+ и подходящая версия PyTorch / Diffusers.
+- **Видео и редактирование фото:** ComfyUI с подходящими API workflows (Wan 2.1 / 2.2, LTX-2, Qwen-Image-Edit). В Open WebUI включите генерацию в Settings → Images & Videos, добавьте ComfyUI, загрузите и сопоставьте узлы workflow. Версия Open WebUI должна поддерживать соответствующую функцию; для видео нужна чат-модель с Native function calling. Формат весов ComfyUI может отличаться от оригинального зеркала, используйте файлы или конвертацию из инструкции workflow.
+- **Речь:** Kokoro или Chatterbox через совместимый TTS-сервер в настройках Audio. Подробности см. инструкцию выбранной модели. Сервер может требовать дополнительные веса.
+- **Музыка и звуки:** ACE-Step 1.5 через его локальный API, AudioLDM2 через наш локальный OpenAPI-сервер. В Settings → Integrations → Tools добавьте сервер OpenAPI, проверьте соединение и включите инструмент в чате с моделью, умеющей вызов инструментов. Для ACE-Step используйте создание задачи и проверку результата; AudioLDM2 возвращает ссылку на WAV. Это не штатная кнопка Music.
+
+```bash
+python -m venv .media-venv
+# Активируйте окружение согласно инструкции вашей ОС.
+python -m pip install "diffusers>=0.37" transformers accelerate torch fastapi uvicorn pillow scipy sentencepiece protobuf
+python scripts/media_server.py z-image-turbo "/path/to/complete-model-folder"
+# или: python scripts/media_server.py audioldm2 "/path/to/complete-model-folder"
+```
+
+Сервер слушает только 127.0.0.1:7865, загружает локальные веса без обращения к HF. Для изображений включите Image Generation, добавьте OpenAI-compatible connection с базовым URL `http://127.0.0.1:7865/v1` и ID модели; для аудио добавьте OpenAPI server `http://127.0.0.1:7865`. Эти инструкции предназначены для локального Desktop, не контейнера на удалённом сервере. Зависимости устанавливаются отдельно. На полном наборе весов и реальном GPU интеграции ещё не протестированы. [ComfyUI](https://docs.openwebui.com/features/images/comfyui/) · [Видео](https://docs.openwebui.com/features/images/video/) · [OpenAPI](https://docs.openwebui.com/features/tools/openapi-servers/).
 
 ## Первый запуск без сети (тестовый комплект Apple Silicon)
 

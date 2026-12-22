@@ -14,7 +14,10 @@ assert.equal(select({source:"github"}).length,models.filter(m=>ghAvailable(m,sta
 assert(select({source:"github"}).every(m=>status.models[m.id].public===true));
 assert.equal(select({source:"hf"}).length,models.length);
 assert(select({gui:true}).length>0);
-assert(select({gui:true}).every(m=>isWebUI(m,meta,status)&&m.format==="GGUF"));
+assert(select({gui:true}).every(m=>isWebUI(m,meta,status)));
+for(const [task,min] of [["image_out",3],["video_out",4],["audio_out",3],["speech_out",2],["music_out",2]])assert(select({gui:true,task}).length>=min,task);
+assert(!select({gui:true,task:"audio_out"}).some(m=>m.id==="ltx-2"));
+assert(!read("download.html").includes("Download the model downloader"));
 assert.equal(select({task:"video_out",kind:"ram",ram:8}).length,0);
 assert.equal(select({task:"video_out",kind:"ram",ram:16}).length,0);
 assert(select({task:"video_out",kind:"vram",ram:8}).length>=4);

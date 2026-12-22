@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Models Hub — Open WebUI</title><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="setup.css"><script src="site.js" defer></script><script src="setup.js" defer></script></head><body data-page="interface"><header><nav class="nav"><a class="brand" href="./" data-home>AI Models <span>Hub</span></a><div class="nav-links">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Models Hub — Open WebUI</title><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="setup.css"><script src="site.js" defer></script><script src="media-compat.js" defer></script><script src="setup.js" defer></script></head><body data-page="interface"><header><nav class="nav"><a class="brand" href="./" data-home>AI Models <span>Hub</span></a><div class="nav-links">
 <a href="openwebui.html" data-local data-site="interface">Download Open WebUI</a>
 <a href="https://github.com/danilfg/ai-models/releases" data-site="releases">Releases</a>
 <a href="https://github.com/danilfg/ai-models" target="_blank" rel="noopener noreferrer" class="star" id="star-link"><span aria-hidden="true">☆</span> <span data-site="star">Star on GitHub</span><span id="star-count" hidden></span></a>
@@ -35,9 +35,20 @@
 </section>
 <section class="panel" id="choose-model"><h2 data-i="chooseTitle">Select a model in Open WebUI</h2>
 <div id="model-context" hidden><h3 id="model-name"></h3><p id="model-mode"></p></div>
-<div id="openwebui-guide"><ol><li data-i="guide1">Install and open Desktop. Click Get Started and enable llama.cpp in Desktop Settings.</li><li data-i="guide2">Go to the catalog, choose a GGUF model marked Open WebUI, and download it.</li><li data-i="guide3">Import it with the model downloader, or place the downloaded GGUF files together in the folder shown in Desktop Settings → Models.</li><li data-i="guide4">Quit and reopen Open WebUI Desktop. Start a new chat and select your model.</li></ol></div>
+<div id="openwebui-guide"><ol><li data-i="guide1">Install and open Desktop. Click Get Started and enable llama.cpp in Desktop Settings.</li><li data-i="guide2">Go to the catalog, choose a GGUF model marked Open WebUI, and download it.</li><li data-i="guide3">Place the downloaded GGUF files together in the folder shown in Desktop Settings → Models.</li><li data-i="guide4">Quit and reopen Open WebUI Desktop. Start a new chat and select your model.</li></ol></div>
 <div class="model-actions" id="guide-actions"><a class="small-button primary" href="./#catalog" data-local data-i="browseModels">Browse models</a></div>
 <p class="footnote" id="guide-note" data-i="guideNote">Only compatible GGUF models are imported automatically. Other models require their own runtime.</p>
+</section>
+<section class="panel" id="media-setup">
+<h2 data-i="mediaTitle">Create images, video and audio in chat</h2>
+<p data-i="mediaIntro">Open WebUI is the chat interface. A local media server generates the actual files; GGUF chat weights alone cannot do this.</p>
+<div id="media-selected" hidden><h3 id="media-name"></h3><p id="media-instructions"></p><div class="model-actions" id="media-actions"></div></div>
+<div class="setup-grid">
+<div class="device"><h3 data-i="mediaImages">Images</h3><p data-i="mediaImagesInfo">Connect our local Image API for supported Diffusers weights, or ComfyUI. Choose Images in the chat and describe the picture.</p><a class="small-button" href="./?task=image_out#catalog" data-local data-i="browseModels">Browse models</a></div>
+<div class="device"><h3 data-i="mediaVideo">Video</h3><p data-i="mediaVideoInfo">Connect ComfyUI using a matching video workflow. Use the video generation feature if your Open WebUI backend version provides it.</p><a class="small-button" href="./?task=video_out#catalog" data-local data-i="browseModels">Browse models</a></div>
+<div class="device"><h3 data-i="mediaAudio">Audio and music</h3><p data-i="mediaAudioInfo">Speech uses a TTS service. Music and sound generation can use OpenAPI tools; enable the tool in your chat and ask it to produce audio.</p><a class="small-button" href="./?task=audio_out#catalog" data-local data-i="browseModels">Browse models</a></div>
+</div><p class="footnote" data-i="mediaCaveat">These are documented integration paths, not tested one-click bundles. ComfyUI may require different checkpoint packaging. Runtime and initial dependencies must be installed separately.</p>
+<div class="model-actions"><a class="small-button" href="https://github.com/danilfg/ai-models/blob/main/README.md#media-generation-in-chat" id="media-readme" data-i="mediaDetails">Setup instructions</a><a class="small-button" href="https://docs.openwebui.com/features/tools/openapi-servers/">OpenAPI tools</a><a class="small-button" href="https://docs.openwebui.com/">Open WebUI docs</a></div>
 </section>
 <footer><a href="https://github.com/danilfg/ai-models" data-i="readme">README & advanced setup</a><a href="https://github.com/danilfg/ai-models/blob/main/LICENSES.md" data-i="licenses">Licenses</a></footer>
 </main></body></html>

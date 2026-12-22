@@ -7,7 +7,6 @@ version = "0.5.0"
 requires-python = ">=3.10"
 [project.scripts]
 ai-models = "ai_models:main"
-ai-models-downloader = "ai_models.openwebui:main"
 [tool.setuptools]
 packages = ["ai_models"]
 [tool.setuptools.package-data]

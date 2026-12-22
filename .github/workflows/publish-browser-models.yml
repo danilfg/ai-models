@@ -1,0 +1,62 @@
+name: Publish direct model downloads
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Model ID (empty = all public mirrors)
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - scripts/publish_browser_models.py
+      - .github/workflows/publish-browser-models.yml
+      - docs/status.json
+permissions:
+  contents: read
+concurrency:
+  group: publish-browser-models
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      models: ${{ steps.plan.outputs.models }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          SELECTED: ${{ inputs.model }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json,os
+          data=json.load(open("docs/status.json"))["models"]
+          ids=[k for k,v in data.items() if v.get("public") is True and "@sha256:" in v.get("ref","")]
+          priority=["qwen4-35b-a3b","qwen2.5-vl-3b-instruct-q4-k-m","z-image-turbo","kokoro-82m","whisper-base-multilingual","ace-step-1.5","wan2.1-1.3b"]
+          ids=sorted(ids,key=lambda x:(priority.index(x) if x in priority else len(priority),x))
+          if os.environ.get("SELECTED"):
+              ids=[x for x in ids if x==os.environ["SELECTED"]]
+          if not ids: raise SystemExit("No public mirror selected")
+          print("models="+json.dumps(ids,separators=(",",":")))
+          PY
+  publish:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        model: ${{ fromJSON(needs.plan.outputs.models) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Publish direct release files from the verified public registry
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODEL: ${{ matrix.model }}
+        run: python scripts/publish_browser_models.py --model "$MODEL"

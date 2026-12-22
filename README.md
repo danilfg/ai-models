@@ -15,14 +15,31 @@ A public catalog and independent GitHub Container Registry (GHCR) mirror of loca
 **[Download Open WebUI](https://danilfg.github.io/ai-models/openwebui.html)** — official Desktop installers for macOS (Intel and Apple Silicon), Windows and Linux.
 
 1. Install and open the original Open WebUI Desktop; select **Get Started** and enable its optional llama.cpp runtime.
-2. In the catalog, select a model marked Open WebUI. Choose **Download from GitHub** (if available) to get the model downloader, then select that model and click **Download & import into Open WebUI**. Alternatively, download the checkpoint files from Hugging Face and copy them into the Desktop models folder. If prompted, select the existing folder shown in Desktop Settings → Models.
-3. When verified download and import are complete, quit and reopen Desktop, choose the model in a new chat, and start using it.
+2. Select a compatible GGUF model. Click **Download from GitHub**, download its file or ZIP. For big models, download all parts and use the catalog's local browser assembly (Chrome/Edge). Alternatively use Hugging Face.
+3. Place the GGUF files together in the folder shown in Desktop Settings → Models, including any projector and shards. Restart Desktop and select your model in a new chat.
 
-The downloader imports compatible GGUF checkpoints from GHCR, including their shards and visual projectors, into the existing Desktop model directory. It does not modify Open WebUI, install a second chat, or require manually launching llama.cpp. Other formats are download-only and need their specific runtime; upstream-only entries remain linked to the publisher. Architecture support and memory requirements still apply.
+[Official Desktop source](https://github.com/open-webui/desktop) · [Open WebUI license](https://docs.openwebui.com/license/). Images, video and audio require local generation services; the chat interface remains the same.
 
-[Official Desktop source and license](https://github.com/open-webui/desktop) · [Open WebUI license](https://docs.openwebui.com/license/) · [Model Downloader release](https://github.com/danilfg/ai-models/releases/tag/model-downloader-v0.5.0) · [Build status](https://github.com/danilfg/ai-models/actions/workflows/build-downloader.yml)
+## Direct model downloads from GitHub
 
-The independent downloader builds bundle ORAS and are not notarized or publisher-signed. The catalog displays only available downloader assets. Advanced users can install the Python client, install ORAS, and run `ai-models-downloader` or `ai-models import-webui MODEL_ID --models-dir "PATH_TO_OPEN_WEBUI_MODELS"`. The official Desktop license and branding are unchanged.
+The original public packages stay in [GitHub Registry](https://github.com/danilfg/ai-models/packages). OCI layers cannot be fetched directly by the browser because of authorization/CORS. The [release publishing workflow](https://github.com/danilfg/ai-models/actions/workflows/publish-browser-models.yml) copies verified original files into GitHub Releases. Small complete packages get a single ZIP; single files below the limit download directly. GitHub allows less than 2 GiB per release asset, so larger files are split into up-to-1-GiB parts. Download the files and use the browser's assembly button to restore original paths and verify SHA-256 locally. Choose a separate output folder with space for a second copy; if assembly fails, remove only the incomplete output folder before retrying. Without folder access, concatenate parts of each original file in numerical order using `cat part0001 part0002 > model.gguf` (macOS/Linux) or `copy /b part0001+part0002 model.gguf` (Windows cmd), restoring paths using download-index.json. Large checkpoints cannot be hosted as one physical GitHub release asset. Until published, the catalog displays status rather than a broken download link. Advanced users can still run `ai-models pull MODEL_ID`.
+
+## Media generation in chat
+
+- **Images:** Z-Image Turbo, Qwen-Image, FLUX.2 Klein 4B — local Image API using the complete downloaded Diffusers checkpoint. Python 3.10+ and appropriate PyTorch / Diffusers versions are required.
+- **Video / image editing:** ComfyUI with a matching API workflow (Wan 2.1 / 2.2, LTX-2, Qwen-Image-Edit). Enable the feature in Settings → Images & Videos, connect ComfyUI, upload the API workflow and map its nodes. Your Open WebUI backend must support the feature; video needs a chat model with Native function calling. ComfyUI may require repackaged weights rather than the original mirrored files; follow the workflow's instructions.
+- **Speech:** Kokoro or Chatterbox via a compatible TTS server in Audio settings; use the model's runtime guide. The server may require additional model files.
+- **Music / sounds:** ACE-Step 1.5 via its local API, AudioLDM2 via our local OpenAPI audio server. In Settings → Integrations → Tools, add the OpenAPI server, verify the connection and enable the tools in chat with a tool-capable chat model. ACE-Step uses task creation and polling; AudioLDM2 returns a WAV download link. This is not a native Music button.
+
+```bash
+python -m venv .media-venv
+# Activate the environment according to your operating system.
+python -m pip install "diffusers>=0.37" transformers accelerate torch fastapi uvicorn pillow scipy sentencepiece protobuf
+python scripts/media_server.py z-image-turbo "/path/to/complete-model-folder"
+# or: python scripts/media_server.py audioldm2 "/path/to/complete-model-folder"
+```
+
+The service listens only on 127.0.0.1:7865 and loads local weights with Hugging Face offline mode enabled. For images enable Image Generation, add an OpenAI-compatible connection pointing to `http://127.0.0.1:7865/v1` and specify the model ID; for audio add `http://127.0.0.1:7865` as an OpenAPI tool server. These instructions target local Desktop, not a remote container. Dependencies install separately. Full checkpoint inference and end-to-end GPU integration have not been tested. [ComfyUI setup](https://docs.openwebui.com/features/images/comfyui/) · [Video](https://docs.openwebui.com/features/images/video/) · [OpenAPI tools](https://docs.openwebui.com/features/tools/openapi-servers/).
 
 ## Offline first launch (Apple Silicon test kit)
 
@@ -138,7 +155,7 @@ These are software/agent skills, not model checkpoints. They are listed with the
 
 See the tool catalog for dependency and asset-license qualifications; code licenses do not automatically license fonts, audio, templates or external provider outputs.
 
-The catalog and downloader are generated from `models.json` and `tools.json`. To edit the catalog, update the corresponding manifest and run `python scripts/build_catalog.py`. Model weights keep their original upstream licenses; the repository's software license does not override them.
+The catalog is generated from `models.json` and `tools.json`. To edit the catalog, update the corresponding manifest and run `python scripts/build_catalog.py`. Model weights keep their original upstream licenses; the repository's software license does not override them.
 
 ## Local Playground — download and try a model
 
