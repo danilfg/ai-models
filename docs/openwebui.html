@@ -6,6 +6,24 @@
 </div></nav></header>
 <main class="setup">
 <h1 data-i="interfaceTitle">Download Open WebUI</h1><p class="intro-text" data-i="interfaceIntro">Install the official Open WebUI Desktop application. Choose the installer for your operating system.</p>
+<section class="panel" id="offline-kit">
+<h2 data-i="offlineTitle">Offline kit for Apple Silicon (test release)</h2>
+<p data-i="offlineDescription">Independent companion package with the original signed Desktop DMG, local Python dependencies, llama.cpp, MiniLM and Whisper. Chat models are downloaded separately from our catalog.</p>
+<p data-i="offlineSizeEstimate">Estimated download: 0.8–1.6 GB. The published release reports the actual size; allow at least 8 GB of free storage during setup, excluding chat models.</p>
+<div class="model-actions"><a class="small-button primary" id="offline-download" hidden></a><a class="small-button" href="https://github.com/danilfg/ai-models/releases/tag/openwebui-offline-v0.1.0" data-i="offlineRelease">Check test release</a><a class="small-button" href="https://github.com/danilfg/ai-models/actions/workflows/build-openwebui-offline.yml" data-i="offlineBuild">Build status</a></div>
+<p class="footnote" id="offline-availability" data-i="offlinePending">The download button appears after the tested artifact is published.</p>
+<ol><li data-i="offlineStep1">Extract the archive and fully quit Desktop (Cmd+Q).</li><li data-i="offlineStep2">In Terminal, type /bin/bash followed by a space, drag install-offline.sh into Terminal, and press Enter. Confirm the setup.</li><li data-i="offlineStep3">Open Desktop, then choose a compatible model from this catalog and download it.</li></ol>
+<p class="footnote" data-i="offlineSignature">The original app's signature is unchanged; the independent setup script is not notarized. Do not disable macOS security. A clean GUI launch still needs testing on a user's Mac.</p>
+</section>
+<section class="panel" id="official-settings">
+<h2 data-i="settingsTitle">Before the first launch of the official installer</h2>
+<p data-i="settingsWarning">The official Desktop installer needs internet for Python and Open WebUI itself. It may also download MiniLM from Hugging Face before the chat opens, and slow connections can abort startup.</p>
+<ol><li data-i="settings1">Open Desktop Settings using the gear in the lower-left corner, before clicking Get Started or restarting after an error.</li><li data-i="settings2">Go to General → Advanced → Environment variables. Add the following key/value pairs.</li></ol>
+<table class="env-table"><thead><tr><th data-i="key">Key</th><th data-i="value">Value</th></tr></thead><tbody><tr><td><code>OFFLINE_MODE</code></td><td><code>true</code></td></tr><tr><td><code>HF_HUB_OFFLINE</code></td><td><code>1</code></td></tr></tbody></table>
+<ol start="3"><li data-i="settings3">In Settings → Open WebUI, turn off Auto Update. Restart Desktop.</li></ol>
+<p class="footnote" data-i="settingsCaveat">These settings prevent model-download attempts, not the initial installation of the Python/backend or llama.cpp. Without cached embedding and speech models, document and speech features may be unavailable. The offline kit prepares them separately. Remove the offline variables when you want to download missing components from their original source.</p>
+<p class="footnote"><a href="https://github.com/open-webui/desktop/issues/354" data-i="knownIssue">Known first-start error</a> · <a href="https://docs.openwebui.com/tutorials/maintenance/offline-mode/" data-i="offlineDocs">Official offline documentation</a></p>
+</section>
 <section class="panel">
 <h2 data-i="deviceTitle">Choose your operating system</h2>
 <div class="setup-grid">

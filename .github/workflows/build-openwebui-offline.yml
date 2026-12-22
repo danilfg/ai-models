@@ -1,0 +1,49 @@
+name: Build offline Open WebUI (Apple Silicon)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - offline/macos-arm64/**
+      - .github/workflows/build-openwebui-offline.yml
+permissions:
+  contents: read
+concurrency:
+  group: offline-openwebui-macos-arm64
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s offline/macos-arm64 -p 'test_*.py'
+      - run: /bin/bash offline/macos-arm64/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offline-macos-arm64
+          path: dist/offline/*
+          if-no-files-found: error
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: offline-macos-arm64
+          path: release
+      - name: Publish tested kit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd release
+          sha256sum -c SHA256SUMS
+          tag=openwebui-offline-v0.1.0
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace verified files. Bump the version."
+            exit 1
+          fi
+          gh release create "$tag" ./* --target "$GITHUB_SHA" --prerelease --latest=false --title "Offline Open WebUI kit for Apple Silicon v0.1.0" --notes "Independent companion kit with the untouched original signed Desktop DMG. Includes offline Python dependencies, llama.cpp and local support models; chat model not bundled. Offline service smoke checks passed on Apple Silicon. Setup script is not notarized. First-launch GUI/Gatekeeper smoke test on a user's Mac is still pending. Size report included."

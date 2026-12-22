@@ -1,0 +1,9 @@
+{
+  "desktop": {"version":"0.1.4","name":"open-webui-arm64.dmg","url":"https://github.com/open-webui/desktop/releases/download/v0.1.4/open-webui-arm64.dmg","sha256":"91265013455cc699f94adc4d8f91167ca411a770ff88e1e0792c19b50c2b4af3"},
+  "python": {"version":"3.12.13","name":"python.tar.gz","url":"https://github.com/astral-sh/python-build-standalone/releases/download/20260310/cpython-3.12.13%2B20260310-aarch64-apple-darwin-install_only.tar.gz","sha256":"58038f6643b0c51385aa8af1549d2f6d9598c7a48383b9c74fc65481b2b5e6d5"},
+  "llama": {"version":"b13598","name":"llama.tar.gz","url":"https://github.com/ggml-org/llama.cpp/releases/download/b13598/llama-b13598-bin-macos-arm64.tar.gz","sha256":"f01bef18b55019669e17deb988bbc14b56b5efb300d2a01c4774ded8579d39c6"},
+  "backend": "0.14.3",
+  "uv": "0.9.9",
+  "embedding": {"repo":"sentence-transformers/all-MiniLM-L6-v2","revision":"1110a243fdf4706b3f48f1d95db1a4f5529b4d41","files":["1_Pooling/config.json","README.md","config.json","config_sentence_transformers.json","model.safetensors","modules.json","sentence_bert_config.json","special_tokens_map.json","tokenizer.json","tokenizer_config.json","vocab.txt"]},
+  "whisper": {"repo":"Systran/faster-whisper-base","revision":"ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66","files":["README.md","config.json","model.bin","tokenizer.json","vocabulary.txt"]}
+}

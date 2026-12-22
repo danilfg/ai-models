@@ -24,6 +24,12 @@ The downloader imports compatible GGUF checkpoints from GHCR, including their sh
 
 The independent downloader builds bundle ORAS and are not notarized or publisher-signed. The catalog displays only available downloader assets. Advanced users can install the Python client, install ORAS, and run `ai-models-downloader` or `ai-models import-webui MODEL_ID --models-dir "PATH_TO_OPEN_WEBUI_MODELS"`. The official Desktop license and branding are unchanged.
 
+## Offline first launch (Apple Silicon test kit)
+
+The official Desktop installer requires internet for setup and may abort while downloading its default embedding model ([upstream issue #354](https://github.com/open-webui/desktop/issues/354)). Before clicking **Get Started** or retrying a failed startup, open Desktop **Settings → General → Advanced → Environment variables** and add `OFFLINE_MODE=true` and `HF_HUB_OFFLINE=1`. Under **Settings → Open WebUI**, disable **Auto Update**. This prevents model fetches but does not install missing Python/backend, llama.cpp or support-model files. See [the official offline instructions](https://docs.openwebui.com/tutorials/maintenance/offline-mode/).
+
+The independent [Apple Silicon offline test kit](https://danilfg.github.io/ai-models/openwebui.html#offline-kit) prepares those files separately and keeps the original signed Desktop DMG unchanged. [Build workflow](https://github.com/danilfg/ai-models/actions/workflows/build-openwebui-offline.yml) · [Test release and actual sizes](https://github.com/danilfg/ai-models/releases/tag/openwebui-offline-v0.1.0) · [Source and installation instructions](offline/macos-arm64/README.md). The kit uses an unsigned setup script, not a new Apple-signed installer; no macOS security settings need to be disabled. The release is published only after offline service smoke checks. A clean desktop GUI launch must still be validated on a user's Mac. Download chat model weights separately from our catalog.
+
 ## Download weights
 
 Install [ORAS](https://oras.land/docs/installation/) and the Python client:

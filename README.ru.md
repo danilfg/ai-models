@@ -24,6 +24,12 @@
 
 Независимые сборки загрузчика включают ORAS, но не нотарифицированы и не подписаны издателем. На странице выводятся только доступные файлы сборки. Альтернативный вариант: установить Python-клиент, ORAS и выполнить `ai-models-downloader` или `ai-models import-webui MODEL_ID --models-dir "PATH_TO_OPEN_WEBUI_MODELS"`.
 
+## Первый запуск без сети (тестовый комплект Apple Silicon)
+
+Официальному Desktop нужен интернет для установки. Первоначальная загрузка вспомогательной модели может прерваться ([ошибка #354](https://github.com/open-webui/desktop/issues/354)). Перед нажатием **Get Started** или повторным запуском откройте **Settings → General → Advanced → Environment variables** и добавьте `OFFLINE_MODE=true` и `HF_HUB_OFFLINE=1`. В **Settings → Open WebUI** отключите **Auto Update**. Это отключает попытки загрузки моделей, но не устанавливает недостающие Python/backend, llama.cpp и вспомогательные модели.
+
+Независимый [офлайн-комплект для Apple Silicon](https://danilfg.github.io/ai-models/openwebui.html?lang=ru#offline-kit) содержит необходимые компоненты отдельно от неизменённого оригинального подписанного DMG. [Статус сборки](https://github.com/danilfg/ai-models/actions/workflows/build-openwebui-offline.yml) · [Тестовый релиз и фактические размеры](https://github.com/danilfg/ai-models/releases/tag/openwebui-offline-v0.1.0) · [Инструкция и исходники](offline/macos-arm64/README.md). Скрипт установки не подписан Apple; отключать защиту macOS не нужно. Релиз публикуется только после автономных проверок сервисов. Первый запуск графического интерфейса ещё требуется проверить на пользовательском Mac. Чат-модели скачиваются отдельно из каталога.
+
 ## Загрузка весов
 
 Установите [ORAS](https://oras.land/docs/installation/) и Python-клиент:
