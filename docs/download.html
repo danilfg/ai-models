@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Models Hub — Download model</title><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="setup.css"><script src="site.js" defer></script><script src="direct-download.js" defer></script><script src="media-compat.js" defer></script><script src="download-size.js" defer></script><script src="setup.js" defer></script></head><body data-page="download"><header><nav class="nav"><a class="brand" href="./" data-home>AI Models <span>Hub</span></a><div class="nav-links">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Models Hub — Download model</title><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="setup.css"><script src="site.js" defer></script><script src="direct-download.js" defer></script><script src="registry-download.js" defer></script><script src="media-compat.js" defer></script><script src="download-size.js" defer></script><script src="setup.js" defer></script></head><body data-page="download"><header><nav class="nav"><a class="brand" href="./" data-home>AI Models <span>Hub</span></a><div class="nav-links">
 <a href="openwebui.html" data-local data-site="interface">Download Open WebUI</a>
 <a href="https://github.com/danilfg/ai-models/releases" data-site="releases">Releases</a>
 <a href="https://github.com/danilfg/ai-models" target="_blank" rel="noopener noreferrer" class="star" id="star-link"><span aria-hidden="true">☆</span> <span data-site="star">Star on GitHub</span><span id="star-count" hidden></span></a>
@@ -7,15 +7,22 @@
 <main class="setup">
 <h1 data-i="downloadTitle">Download from GitHub</h1>
 <p class="intro-text" data-i="directIntro">Download the actual model files from this repository. No installer or separate download application.</p>
-<section class="panel selected-model" id="model-context" hidden><h2 id="model-name"></h2><p id="model-mode"></p><div class="model-id" id="model-id"></div><div class="download-size" id="model-size"></div><div class="model-actions" id="model-actions"></div></section>
+<section class="panel selected-model" id="model-context" hidden><h2 id="model-name"></h2><p id="model-mode"></p><div class="model-id" id="model-id"></div><div class="model-id" id="model-version"></div><div class="download-size" id="model-size"></div><div class="model-actions" id="model-actions"></div></section>
 <section class="panel" id="download" hidden>
 <h2 data-i="directFiles">1. Download the model</h2><p id="direct-status" aria-live="polite"></p>
-<div id="direct-actions" class="model-actions"></div>
+<div id="registry-card" class="registry-card" hidden>
+<div class="registry-top"><div><strong id="registry-filename"></strong><p id="registry-size"></p></div><span class="tag accent" data-i="registryVerified">Verified registry</span></div>
+<div class="model-actions"><button type="button" class="small-button primary registry-primary" id="registry-save" data-i="registrySave">Download model</button><button type="button" class="small-button" id="registry-cancel" data-i="registryCancel" hidden>Cancel</button></div>
+<div id="registry-progress" hidden><progress id="registry-bar" max="100" value="0"></progress><p id="registry-progress-text" role="status" aria-live="polite"></p></div>
+<p class="footnote" id="registry-help"></p>
+</div>
+<p id="registry-notice" class="footnote" hidden></p>
+<details id="registry-legacy" open><summary data-i="registryFallbackLabel">Other download options</summary><div id="direct-actions" class="model-actions"></div>
 <p id="download-help" class="download-help" hidden></p>
 <p id="download-progress" class="download-progress" aria-live="polite" hidden></p>
 <details id="manual-files" hidden><summary data-i="manualFiles">Download files individually</summary><div id="direct-list"></div></details>
 <div id="assemble-panel" hidden><h3 data-i="assembleTitle">2. Assemble downloaded files</h3><p data-i="assembleInfo">If the model has parts or subfolders, download all its files above, then select the folder containing them. Chrome or Edge can check the hashes and restore the original model directory locally. Your files never leave your computer.</p><button class="small-button primary" type="button" id="assemble" data-i="assembleButton">Assemble downloaded files</button><p id="assemble-status" aria-live="polite"></p><p class="footnote" data-i="assembleFallback">For browsers without folder access, see the README for manually joining large file parts.</p></div>
-<div id="finish-panel" hidden><h3 id="finish-title"></h3><p id="finish-info"></p><div id="finish-actions" class="model-actions"></div></div>
+</details><div id="finish-panel" hidden><h3 id="finish-title"></h3><p id="finish-info"></p><div id="finish-actions" class="model-actions"></div></div>
 <details class="advanced-download"><summary data-i="advancedDownload">Advanced: registry and release details</summary><p data-i="registryExplanation">Registry packages are intended for tools such as ORAS, not regular browser downloads.</p><div id="advanced-actions" class="model-actions"></div><div id="index-fallback" hidden><p data-i="indexHelp">If GitHub's API is unavailable, download download-index.json from the release and open it here.</p><input type="file" id="index-file" accept=".json,application/json"></div></details>
 </section>
 <section class="panel" id="download-unavailable" hidden><p data-i="downloadUnavailable">A publicly verified GitHub package is not available for this model. Use Hugging Face instead.</p><div class="model-actions" id="unavailable-actions"></div></section>

@@ -50,6 +50,9 @@
     mediaMode:"Работает с Open WebUI через отдельный локальный сервер (не прямой импорт): ",
     directInventory:"Исходные файлы в Registry (ещё не доступны для загрузки через браузер)"
   });
+  Object.assign(strings.en,{registryVerified:"Verified registry",registrySave:"Download model",registryCancel:"Cancel",registryHint:"One file, written directly to disk and verified. Keep this tab open. A ZIP includes the original model and its license; extract it before importing.",registryPreparing:"Checking the registry model…",registryBrowser:"One-file registry downloads require desktop Chrome or Edge. Use the existing downloads below in other browsers.",registryFallback:"Direct registry download is not available yet. Use the existing downloads below.",registryError:"Registry download failed. Try again or use the fallback below: ",registryDone:"Download complete. Checksums verified.",registryCanceled:"Download canceled.",registryChoose:"Choose where to save the model…",registryFallbackLabel:"Other download options",registryRevision:"Registry revision",registryReady:"Download the verified model directly from GitHub Registry."});
+  Object.assign(strings.ru,{registryVerified:"Проверенный Registry",registrySave:"Скачать модель",registryCancel:"Отменить",registryHint:"Один файл сохраняется сразу на диск с проверкой целостности. Не закрывайте вкладку. ZIP включает исходные файлы и лицензию; распакуйте его перед подключением.",registryPreparing:"Проверяем модель в Registry…",registryBrowser:"Для скачивания одним файлом из Registry потребуется Chrome или Edge на компьютере. В других браузерах используйте варианты ниже.",registryFallback:"Прямая загрузка из Registry пока недоступна. Используйте существующие варианты ниже.",registryError:"Не удалось скачать модель из Registry. Повторите попытку или используйте вариант ниже: ",registryDone:"Модель скачана. Контрольные суммы проверены.",registryCanceled:"Загрузка отменена.",registryChoose:"Выберите место сохранения модели…",registryFallbackLabel:"Другие способы скачивания",registryRevision:"Версия Registry",registryReady:"Скачайте проверенную модель напрямую из GitHub Registry."});
+  let registry={ref:null,state:"idle",plan:null,controller:null,progress:""};
   let offlineAsset=null;
   let direct={ref:null,state:"idle",index:null,inventory:null};
   const id=new URLSearchParams(location.search).get("model"),page=document.body.dataset.page;
@@ -93,15 +96,19 @@
       $("model-name").textContent=m.name;
       $("model-mode").textContent=media?t("mediaMode")+media.label:t(compatible?"compatible":"notCompatible");
       $("model-id").textContent=t("modelName")+": "+m.id;
+      const version=RegistryDownload.revision(record.ref);
+      $("model-version").textContent=version?t("registryRevision")+": "+version:"";
+      $("model-version").title=version?record.ref:"";
       const lang=Site.lang(),sizeMeta={...meta};
-      if(direct.index&&direct.ref===record.ref){sizeMeta.registryBytes=direct.index.files.reduce((sum,f)=>sum+f.size,0);sizeMeta.registryRef=record.ref}
+      if(registry.plan&&registry.ref===record.ref){sizeMeta.registryBytes=registry.plan.bytes;sizeMeta.registryRef=record.ref}
+      else if(direct.index&&direct.ref===record.ref){sizeMeta.registryBytes=direct.index.files.reduce((sum,f)=>sum+f.size,0);sizeMeta.registryRef=record.ref}
       const lines=DownloadSize.lines(sizeMeta,record,lang,verified);
       if(direct.index?.archive&&direct.ref===record.ref)lines.unshift("ZIP: "+DownloadSize.format(direct.index.archive.size,lang));
       $("model-size").replaceChildren(node("strong",lang==="ru"?"Объём скачивания":"Download size"),...lines.map(line=>node("span",line)));
       const actions=$("model-actions");
       actions.replaceChildren();
       if(compatible)actions.append(link(Site.lang()==="ru"?"Как подключить к Open WebUI":"How to connect to Open WebUI","openwebui.html?model="+encodeURIComponent(m.id)+(media?"#media-setup":"#choose-model")));
-      if(verified)renderDirect(gguf,media);
+      if(verified){renderDirect(gguf,media);renderRegistry(gguf,media)}
       else actions.append(link(t("hfDownload"),hfUrl(),true));
       $("unavailable-actions").replaceChildren(link(t("hfDownload"),hfUrl(),true,true),link(t("browseModels"),"./#catalog"));
     }
@@ -162,6 +169,63 @@
       if(direct.state==="api"||direct.state==="external")advanced.append(link(t("releaseFiles"),DirectDownload.ROOT+"/tag/"+tag,true));
       if(direct.inventory?.ref===ref){const details=node("details");details.append(node("summary",t("directInventory")+" · "+size(direct.inventory.bytes)));const ul=node("ul");direct.inventory.files.forEach(([name,bytes])=>ul.append(node("li",name+" · "+size(bytes))));details.append(ul);advanced.append(details)}
     }
+  }
+  function renderRegistry(gguf,media){
+    const ref=record.ref;
+    // Do not replace the pinned version of a download already in progress.
+    if(registry.ref!==ref&&!registry.controller){
+      registry={ref,state:"checking",plan:null,controller:null,progress:""};
+      const current=registry;
+      get("registry-download-config.json").then(c=>RegistryDownload.available(c)).then(async base=>{
+        if(!base){current.state="unavailable";return}
+        if(typeof window.showSaveFilePicker!=="function"){current.state="browser";return}
+        current.plan=await RegistryDownload.load(base,m,ref,fetch,AbortSignal.timeout(30000));current.state="ready";
+      }).catch(()=>{current.state="unavailable"}).finally(()=>{if(registry===current)render()});
+    }
+    const card=$("registry-card"),notice=$("registry-notice"),plan=registry.plan;
+    card.hidden=!plan;
+    notice.hidden=!!plan;
+    notice.textContent=t(registry.state==="checking"?"registryPreparing":registry.state==="browser"?"registryBrowser":"registryFallback");
+    if(!plan)return;
+    $("direct-status").textContent=t("registryReady");
+    $("registry-filename").textContent=plan.name;
+    $("registry-size").textContent=size(plan.bytes)+(plan.single?"":" · ZIP");
+    $("registry-help").textContent=t("registryHint");
+    $("registry-save").disabled=!!registry.controller;
+    $("registry-cancel").hidden=!registry.controller;
+    $("registry-progress").hidden=!registry.progress;
+    $("registry-progress-text").textContent=registry.progress;
+    // Preserve all previously published downloads as a collapsed fallback.
+    const manual=$("registry-legacy");
+    if(manual){manual.querySelector("summary").textContent=t("registryFallbackLabel");if(!manual.dataset.collapsed){manual.open=false;manual.dataset.collapsed="true"}}
+    $("finish-panel").hidden=false;
+    $("finish-title").textContent=t("finishTitle");
+    $("finish-info").textContent=t(media?"finishMedia":gguf?"finishGGUF":"finishOther");
+    $("finish-actions").replaceChildren(media||gguf?link(t("useWebUI"),"openwebui.html?model="+encodeURIComponent(m.id)+(media?"#media-setup":"#choose-model"),false,true):link(t("hfDescribe"),href(),true,true));
+  }
+  async function saveRegistry(){
+    const current=registry,plan=current.plan;if(!plan||current.controller)return;
+    const controller=new AbortController();current.controller=controller;
+    current.progress=t("registryChoose");render();
+    const update=(message,percent)=>{current.progress=message;$("registry-progress").hidden=false;$("registry-progress-text").textContent=message;if(percent!==undefined)$("registry-bar").value=percent};
+    const started=performance.now();let last=0;
+    try{
+      // Call the save picker from this click before any network awaits.
+      const handle=await window.showSaveFilePicker({suggestedName:plan.name,id:"ai-models-registry"});
+      if(controller.signal.aborted)throw new DOMException("Canceled","AbortError");
+      const writer=await handle.createWritable();
+      await RegistryDownload.save(plan,writer,{signal:controller.signal,onProgress:(done,total)=>{
+        const now=performance.now();if(now-last<200&&done!==total)return;last=now;
+        const percent=Math.min(100,done/total*100),speed=done/Math.max(1,(now-started)/1000);
+        update(percent.toFixed(1)+"% · "+size(done)+" / "+size(total)+" · "+size(speed)+"/s",percent);
+      }});
+      update(t("registryDone"),100);
+    }catch(e){update(e.name==="AbortError"?t("registryCanceled"):t("registryError")+e.message,0)}
+    finally{current.controller=null;if(registry===current)render()}
+  }
+  if(page==="download"){
+    $("registry-save").onclick=saveRegistry;
+    $("registry-cancel").onclick=()=>registry.controller?.abort();
   }
   let requesting=false;
   async function requestDownloads(tag,files,button){

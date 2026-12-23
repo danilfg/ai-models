@@ -57,12 +57,15 @@ function startCatalog(){
   const viewKey="ai-models-view";
   let view="list",activeDetail=null;
   const readyTags=new Set();
+  let registryBase=null;
+  const revision=m=>RegistryDownload.revision(snapshot.models?.[m.id]?.ref);
+  const revisionBadge=m=>{const r=revision(m);if(!r)return null;const b=tag((lang==="ru"?"Версия: ":"Revision: ")+r);b.title=snapshot.models[m.id].ref;return b};
   function releaseTag(m){
     const ref=snapshot.models?.[m.id]?.ref;
     const digest=ref?.match(/@sha256:([a-f0-9]{64})$/)?.[1];
     return digest?"model-files-"+m.id+"-"+digest.slice(0,12):"";
   }
-  function browserReady(m){return ghAvailable(m,snapshot)&&readyTags.has(releaseTag(m))}
+  function browserReady(m){return ghAvailable(m,snapshot)&&(readyTags.has(releaseTag(m))||!!registryBase)}
   function ingestDownloads(data){for(const [id,index] of Object.entries(data?.models||{})){const m=models.find(x=>x.id===id);if(m&&index.ref===snapshot.models?.[id]?.ref&&index.tag===releaseTag(m)&&Array.isArray(index.files)&&index.files.length)readyTags.add(index.tag)}}
   try{if(localStorage.getItem(viewKey)==="cards")view="cards"}catch{/* Private browsing or disabled storage. */}
   const dialog=$("detail-dialog");
@@ -110,7 +113,7 @@ function startCatalog(){
     const head=el("div");head.append(el("h2",null,m.name));
     const date=meta.released||meta.hfCreated||String(m.year||"");
     const dateLabel=meta.released?t("dateRelease"):meta.hfCreated?t("dateHF"):t("dateYear");
-    const sub=el("div","meta");sub.append(el("span",null,dateLabel+": "+dateString(date)),tag(m.format));head.append(sub);a.append(head);
+    const sub=el("div","meta");sub.append(el("span",null,dateLabel+": "+dateString(date)),tag(m.format));const version=revisionBadge(m);if(version)sub.append(version);head.append(sub);a.append(head);
     const categories=el("div","tags");m.tasks.forEach(k=>categories.append(tag(taskLabel(k))));a.append(categories);
     const platforms=el("div","platforms");
     if(meta.platforms?.length){for(const x of meta.platforms){const badge=tag(t(OS_LABELS[x]));badge.title=t("osTitle");platforms.append(badge)}}else platforms.append(tag(t("osUnknown")));
@@ -198,7 +201,7 @@ function startCatalog(){
       tags.append(tag(t("toolTag"),"accent"),tag(t("videoTools")));
     }else{
       const meta=metaFor(m,metadata),gh=ghAvailable(m,snapshot);
-      tags.append(tag(m.format));
+      tags.append(tag(m.format));const version=revisionBadge(m);if(version)tags.append(version);
       for(const k of m.tasks)tags.append(tag(taskLabel(k)));
       for(const x of meta.platforms||[])tags.append(tag(t(OS_LABELS[x]),"platform-tag"));
       if(isWebUI(m,metadata,snapshot,f.task))tags.append(tag("✓ Open WebUI","accent"));
@@ -287,5 +290,5 @@ function startCatalog(){
   $("custom").addEventListener("input",()=>{ram=Number($("custom").value)>0?Number($("custom").value):Infinity;memoryButtons();render()});
   $("reset").onclick=()=>{ram=Infinity;for(const id of ["task","source","os","format","search","custom"])$(id).value="";$("memory-type").value="any";$("openwebui-only").checked=false;$("experimental").checked=true;$("sort").value="newest";memoryButtons();render()};
   language();
-  (async()=>{try{[models,tasks,tools,metadata,snapshot]=await Promise.all(["models.json","tasks.json","tools.json","catalog-meta.json","status.json"].map(fetchJSON));ingestDownloads(await fetchJSON("browser-downloads.json").catch(()=>({models:{}})));language();loaded=true;render();refreshSnapshot();refreshDownloads()}catch{$("grid").replaceChildren(el("p","empty",t("error")))}})();
+  (async()=>{try{[models,tasks,tools,metadata,snapshot]=await Promise.all(["models.json","tasks.json","tools.json","catalog-meta.json","status.json"].map(fetchJSON));ingestDownloads(await fetchJSON("browser-downloads.json").catch(()=>({models:{}})));language();loaded=true;render();refreshSnapshot();refreshDownloads();fetchJSON("registry-download-config.json").then(c=>RegistryDownload.available(c)).then(base=>{registryBase=typeof window.showSaveFilePicker==="function"?base:null;render();if(dialog.open)updateDetail()}).catch(()=>{})}catch{$("grid").replaceChildren(el("p","empty",t("error")))}})();
 }

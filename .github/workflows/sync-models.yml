@@ -8,8 +8,6 @@ on:
     paths:
       - models.json
       - scripts/sync.py
-      - scripts/release.py
-      - .github/workflows/sync-models.yml
 permissions:
   contents: read
 concurrency:
@@ -22,7 +20,7 @@ jobs:
       models: ${{ steps.plan.outputs.models }}
     steps:
       - uses: actions/checkout@v4
-      - run: python scripts/build_catalog.py --check && python -m unittest discover -s tests
+      - run: python scripts/build_catalog.py --check && python -m unittest discover -s tests && node tests/test_registry_download.js
       - id: plan
         run: |
           python -c 'import json; print("models="+json.dumps([m["id"] for m in json.load(open("models.json")) if m["mirror"]], separators=(",",":")))' >> "$GITHUB_OUTPUT"
